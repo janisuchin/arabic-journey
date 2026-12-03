@@ -1,9 +1,10 @@
 import { router } from 'expo-router';
 import { useEffect, useState, type ReactNode } from 'react';
-import { Pressable, Switch, View } from 'react-native';
+import { Platform, Pressable, Switch, View } from 'react-native';
 
 import { DONATE_URL, VERSION } from '@/base/config';
 import { THEME_NAMES, paletteFor } from '@/base/palette';
+import { openPrivacyPolicy } from '@/base/privacy';
 import { AppText, Button, Card, Row, Screen, SectionTitle } from '@/components/ui';
 import { contentIssues } from '@/content';
 import { arabicVoices, type ArabicVoice } from '@/services/tts';
@@ -46,8 +47,10 @@ function VoicePicker({ value, onChange }: { value: string | null; onChange: (v: 
           </Row>
           {best && best.rank < 10 && (
             <AppText size={12} muted>
-              Only basic Arabic voices were found. They often skip the short vowels (بُنِيَتْ may sound like “bunī”). For clearer
-              vowels, open the app in Microsoft Edge (Natural voices) or Chrome (Google voice).
+              Only basic Arabic voices were found. They often skip the short vowels (بُنِيَتْ may sound like “bunī”).{' '}
+              {Platform.OS === 'web'
+                ? 'For clearer vowels, open the app in Microsoft Edge (Natural voices) or Chrome (Google voice).'
+                : 'For clearer vowels, try another Arabic voice here or in your phone’s text-to-speech settings.'}
             </AppText>
           )}
         </>
@@ -317,6 +320,13 @@ export default function SettingsScreen() {
       </Section>
       <Section title="Privacy" id="privacy">
         <AppText size={14}>Everything stays on this device: no account, no tracking, no uploads.</AppText>
+        <Button
+          kind="secondary"
+          label="Privacy policy"
+          icon="document-text-outline"
+          onPress={openPrivacyPolicy}
+          testID="privacy-policy"
+        />
         <Button kind="ghost" label="Reset this learner's progress" icon="trash-outline" onPress={reset} />
       </Section>
       <Section title="About">

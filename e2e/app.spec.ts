@@ -1,4 +1,5 @@
 import { expect, test } from '@playwright/test';
+import app from '../app.json';
 import course from '../content/course/course.json';
 import day1 from '../content/days/day01.json';
 import { buildFinalExam } from '../src/core/finalExam';
@@ -176,8 +177,11 @@ test('dictionary list scrolls inside the screen down to the footer', async ({ pa
       return footer.isVisible();
     })
     .toBe(true);
-  await footer.scrollIntoViewIfNeeded();
-  await expect(footer).toBeInViewport();
+  // FlatList renders and measures rows in windows, so the footer can move while it scrolls: retry until it settles
+  await expect(async () => {
+    await footer.scrollIntoViewIfNeeded();
+    await expect(footer).toBeInViewport({ timeout: 1000 });
+  }).toPass({ timeout: 15_000 });
 });
 
 test('settings: dark theme and transliteration toggle', async ({ page }) => {
@@ -527,4 +531,59 @@ test('final exam: locked until week 13 is passed, open with unlock-all, result f
   await page.goto('/final-exam');
   await expect(page.getByTestId('final-best')).toContainText('passed');
   await expect(page.getByTestId('final-best')).toContainText('1 attempt');
+});
+
+test('privacy policy: /privacy is the hosted page; Settings and About open it', async ({ page, context }) => {
+  await page.goto('/privacy');
+  await expect(page.locator('h1')).toHaveText('Privacy Policy');
+  await expect(page.locator('body')).toContainText('Arabic Journey · Effective 3 December 2026');
+  await newLearner(page);
+  for (const [route, id] of [
+    ['/settings', 'privacy-policy'],
+    ['/about', 'about-privacy'],
+  ]) {
+    await page.goto(route);
+    const [policy] = await Promise.all([context.waitForEvent('page'), page.getByTestId(id).click()]);
+    await policy.waitForLoadState();
+    expect(new URL(policy.url()).pathname).toBe('/privacy');
+    await expect(policy.locator('h1')).toHaveText('Privacy Policy');
+    await policy.close();
+  }
+});
+
+test('About shows the app.json version and the real course counts', async ({ page }) => {
+  await newLearner(page);
+  await page.goto('/about');
+  await expect(page.getByTestId('about')).toContainText(`Arabic Journey ${app.expo.version}`);
+  await expect(page.getByTestId('about-counts')).toContainText('90 days in 13 weeks');
+  await expect(page.getByTestId('about-counts')).toContainText('32 real-life scenarios, each with a branching role-play');
+  await expect(page.getByTestId('about')).not.toContainText('planned');
+});
+
+test('removing a learner erases their saved progress from the device', async ({ page }) => {
+  await newLearner(page, 'Sara');
+  const stateKeys = () => page.evaluate(() => Object.keys(localStorage).filter((k) => k.startsWith('arabic-journey/state/l')));
+  await expect.poll(stateKeys).toHaveLength(1);
+  await page.goto('/profiles');
+  await page.getByRole('button', { name: 'Remove Sara' }).click();
+  await expect(page.getByTestId('learner-Sara')).toHaveCount(0);
+  await expect.poll(stateKeys).toHaveLength(0);
+});
+
+test('a word keeps its punctuation on its line at 360 px (no lone "!" starting a line)', async ({ page }) => {
+  await page.setViewportSize({ width: 360, height: 640 });
+  await newLearner(page);
+  await page.goto('/day/1');
+  for (let i = 0; i < 6; i++) await page.getByTestId('next-page').click();
+  await expect(page.getByTestId('page-caption')).toContainText('Dialogue · 7 / 10');
+  const lonePunct = await page.evaluate(
+    () =>
+      [...document.querySelectorAll('button[data-testid^="tap-word-"]')].filter((b) => {
+        const next = b.nextElementSibling;
+        if (!next || !/^[!?.,:;؟،؛]+$/.test(next.textContent ?? '')) return false;
+        const word = b.getBoundingClientRect();
+        return word.width > 0 && next.getBoundingClientRect().top >= word.bottom - 4;
+      }).length,
+  );
+  expect(lonePunct).toBe(0);
 });

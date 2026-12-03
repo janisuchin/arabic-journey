@@ -3,7 +3,7 @@
 
 import { router } from 'expo-router';
 import { createContext, useContext, useMemo, useState, type ReactNode } from 'react';
-import { Modal, Platform, Pressable, ScrollView, Text, View, type LayoutChangeEvent } from 'react-native';
+import { Modal, Platform, Pressable, ScrollView, Text, View, type LayoutChangeEvent, type TextStyle } from 'react-native';
 
 import { AR_START, START, webLang } from '../base/rtl';
 import { isolateLtr, isolateRtl, stripHarakat } from '../core/arabic';
@@ -274,6 +274,20 @@ function FormLine({ label, ar }: { label: string; ar: string }) {
 
 // ------------------------------------------------------------------ TapText
 
+/** Web: a tappable word is an inline-block button, so the browser may wrap a lone "!" or "؟" onto the next line.
+ *  A word and the punctuation right after it share one no-wrap group. */
+const NO_WRAP = Platform.OS === 'web' ? ({ whiteSpace: 'nowrap' } as unknown as TextStyle) : undefined;
+
+function withTrailingPunct<T extends { kind: string }>(tokens: T[]): { t: T; i: number }[][] {
+  const groups: { t: T; i: number }[][] = [];
+  tokens.forEach((t, i) => {
+    const last = groups[groups.length - 1];
+    if (t.kind === 'punct' && last && last[last.length - 1].t.kind !== 'space' && last[0].t.kind === 'ar') last.push({ t, i });
+    else groups.push([{ t, i }]);
+  });
+  return groups;
+}
+
 interface TapTextProps {
   text: string;
   size?: number;
@@ -337,21 +351,30 @@ export function TapText({
           writingDirection: 'rtl',
           textAlign: arAlign,
         }}>
-        {indexed.map((t, i) =>
-          t.kind === 'ar' ? (
-            <Text
-              key={i}
-              testID={interactive ? `tap-word-${t.k}` : undefined}
-              accessibilityRole={interactive ? 'button' : undefined}
-              accessibilityLabel={interactive ? `${t.tr}${gloss(t.k) ? ', ' + gloss(t.k) : ''}` : undefined}
-              onPress={interactive ? () => tapWord(t.k, t.text) : undefined}
-              style={sel === t.k ? { backgroundColor: c.highlight, borderRadius: 4 } : undefined}>
-              {settings.showHarakat ? t.text : stripHarakat(t.text)}
+        {withTrailingPunct(indexed).map((g) => {
+          const parts = g.map(({ t, i }) =>
+            t.kind === 'ar' ? (
+              <Text
+                key={i}
+                testID={interactive ? `tap-word-${t.k}` : undefined}
+                accessibilityRole={interactive ? 'button' : undefined}
+                accessibilityLabel={interactive ? `${t.tr}${gloss(t.k) ? ', ' + gloss(t.k) : ''}` : undefined}
+                onPress={interactive ? () => tapWord(t.k, t.text) : undefined}
+                style={sel === t.k ? { backgroundColor: c.highlight, borderRadius: 4 } : undefined}>
+                {settings.showHarakat ? t.text : stripHarakat(t.text)}
+              </Text>
+            ) : (
+              <Text key={i}>{t.text}</Text>
+            ),
+          );
+          return g.length > 1 ? (
+            <Text key={`g${g[0].i}`} style={NO_WRAP}>
+              {parts}
             </Text>
           ) : (
-            <Text key={i}>{t.text}</Text>
-          ),
-        )}
+            parts[0]
+          );
+        })}
       </Text>
       {wantTranslit && (
         <Text

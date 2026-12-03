@@ -20,6 +20,8 @@ const TYPES = {
 createServer((req, res) => {
   const url = decodeURIComponent((req.url ?? '/').split('?')[0]);
   let file = normalize(join(root, url));
+  // like Cloudflare's static assets: /privacy serves privacy.html
+  if (!existsSync(file) && extname(file) === '' && existsSync(file + '.html')) file += '.html';
   if (!file.startsWith(normalize(root)) || !existsSync(file) || statSync(file).isDirectory()) file = join(root, 'index.html');
   res.writeHead(200, { 'content-type': TYPES[extname(file)] ?? 'application/octet-stream' });
   createReadStream(file).pipe(res);

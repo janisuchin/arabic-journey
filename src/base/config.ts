@@ -13,4 +13,7 @@ export const DONATE_URL: string | null = null;
 export const ACCENT = '#0B7A5C';
 export const TOTAL_DAYS = 90;
 export const UNLOCK_ALL_EDITION = process.env.EXPO_PUBLIC_UNLOCK_ALL === '1';
-export const VERSION = '0.1.0';
+/** The app's version, from app.json (bumped with package.json at every release). */
+export const VERSION: string = require('../../app.json').expo.version;
+/** The hosted privacy policy (public/privacy.html; both web editions serve their own copy at /privacy). */
+export const PRIVACY_URL = 'https://ar-journey.german-journey.workers.dev/privacy';

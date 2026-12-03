@@ -1,7 +1,8 @@
 import { APP_NAME, VERSION } from '@/base/config';
+import { openPrivacyPolicy } from '@/base/privacy';
 import { TapText } from '@/components/tap';
-import { AppText, Card, Screen } from '@/components/ui';
-import { days, scenarios, vocabulary } from '@/content';
+import { AppText, Button, Card, Screen } from '@/components/ui';
+import { course, culture, days, grammar, roleplays, scenarios, vocabulary } from '@/content';
 
 export default function About() {
   return (
@@ -18,15 +19,30 @@ export default function About() {
         size={26}
       />
       <AppText>
-        A structured, local-first course in Modern Standard Arabic for English speakers. Everything reads right to left, every
-        Arabic word can be tapped, heard and understood, and nothing leaves your device.
+        A structured, local-first course in Modern Standard Arabic for English speakers. Arabic always reads right to left, every
+        Arabic word can be tapped, heard and understood, and your progress never leaves your device.
       </AppText>
       <Card>
         <AppText weight="800">What is in this version</AppText>
-        <AppText size={14}>
-          {days.length} of 90 days are written ({vocabulary.length} words, the whole alphabet). The other days are outlined on the
-          Path. {scenarios.length} of 27 planned scenarios.
+        <AppText size={14} testID="about-counts">
+          {days.length} days in {course?.weeks.length ?? 13} weeks, each week with a test, and a final exam. {vocabulary.length}{' '}
+          course words, the whole alphabet, {grammar.length} grammar guides, {scenarios.length} real-life scenarios
+          {roleplays.length === scenarios.length
+            ? ', each with a branching role-play'
+            : ` (${roleplays.length} with a role-play)`}
+          , {culture.length} culture chapters and a 5,000-word dictionary.
         </AppText>
+      </Card>
+      <Card>
+        <AppText weight="800">Privacy</AppText>
+        <AppText size={14}>No account, no ads, no analytics. Your progress stays on this device; nothing is sent to us.</AppText>
+        <Button
+          kind="secondary"
+          label="Privacy policy"
+          icon="document-text-outline"
+          onPress={openPrivacyPolicy}
+          testID="about-privacy"
+        />
       </Card>
       <Card>
         <AppText weight="800">Known limitations</AppText>

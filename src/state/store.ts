@@ -19,6 +19,9 @@ export interface Learner {
   createdAt: number;
 }
 
+/** Storage key of one learner's progress, settings and cards. */
+export const learnerKey = (id: string | null) => `${STORAGE_PREFIX}/state/${id ?? 'none'}`;
+
 interface ProfilesState {
   learners: Learner[];
   currentId: string | null;
@@ -37,8 +40,11 @@ export const useProfiles = create<ProfilesState>()(
         set((s) => ({ learners: [...s.learners, { ...l, id, createdAt: Date.now() }], currentId: id }));
         return id;
       },
-      removeLearner: (id) =>
-        set((s) => ({ learners: s.learners.filter((x) => x.id !== id), currentId: s.currentId === id ? null : s.currentId })),
+      // removing a learner also erases their saved progress (the privacy page promises this)
+      removeLearner: (id) => {
+        set((s) => ({ learners: s.learners.filter((x) => x.id !== id), currentId: s.currentId === id ? null : s.currentId }));
+        void AsyncStorage.removeItem(learnerKey(id));
+      },
       setCurrent: (id) => set({ currentId: id }),
     }),
     { name: `${STORAGE_PREFIX}/profiles`, storage: createJSONStorage(() => AsyncStorage), version: 1 },
@@ -221,7 +227,7 @@ export const useLearner = create<LearnerState>()(
         }),
     }),
     {
-      name: `${STORAGE_PREFIX}/state/none`,
+      name: learnerKey(null),
       storage: learnerStorage,
       version: 1,
       skipHydration: true,
@@ -247,7 +253,7 @@ export async function loadLearner(id: string | null) {
   writesPaused = true;
   try {
     useLearner.setState({ ...freshData(), hydrated: false });
-    useLearner.persist.setOptions({ name: `${STORAGE_PREFIX}/state/${id ?? 'none'}` });
+    useLearner.persist.setOptions({ name: learnerKey(id) });
     if (id) await useLearner.persist.rehydrate();
   } finally {
     writesPaused = false;
