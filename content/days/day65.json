@@ -24,7 +24,7 @@
       "segs": [["عِنْدِي", "I have (lit. at me)", "prep"], ["امْتِحَان", "an exam", "noun"], ["فِي", "in", "prep"], ["الْأَدَبِ", "the literature", "noun"], ["الْعَرَبِيّ", "the Arabic (m)", "adj"]], "grammar": ["inda-li", "adjectives"] },
     { "id": "d65s6", "ar": "أُحِبُّ أَنْ أَقْرَأَ الشِّعْر.", "en": "I like to read poetry.", "literal": "I love that I read the poetry",
       "segs": [["أُحِبُّ", "I love, I like", "verb"], ["أَنْ", "to, that", "particle"], ["أَقْرَأَ", "I read (after an)", "verb"], ["الشِّعْر", "poetry", "noun"]], "grammar": ["an-subjunctive", "masdar"],
-      "mistakes": [{ "wrong": "أُحِبُّ أَقْرَأُ الشِّعْر.", "right": "أُحِبُّ أَنْ أَقْرَأَ الشِّعْر.", "why": "Two verbs cannot stand side by side: put an between them (the second ends in -a), or use the verbal noun: uḥibbu qirāʾata sh-shiʿr." }] }
+      "mistakes": [{ "wrong": "أُحِبُّ أَقْرَأُ الشِّعْر.", "right": "أُحِبُّ أَنْ أَقْرَأَ الشِّعْر.", "why": "A second verb cannot follow uḥibbu directly: put an between them (the second ends in -a), or use the verbal noun: uḥibbu qirāʾata sh-shiʿr." }] }
   ],
   "dialogue": {
     "title": "A lecture on Arabic poetry",

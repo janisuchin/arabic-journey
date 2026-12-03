@@ -1,0 +1,438 @@
+{
+ "group": "S2",
+ "ops": [
+  {
+   "chunk": "C01",
+   "ids": [
+    "C01-F1"
+   ],
+   "op": "scoped",
+   "word": "يَعْمَلُ",
+   "scope": "day:13",
+   "gloss": "he works"
+  },
+  {
+   "chunk": "C05",
+   "ids": [
+    "C05-F8"
+   ],
+   "op": "scoped",
+   "word": "يَعْمَلُ",
+   "scope": "grammar:negation-la",
+   "gloss": "he works"
+  },
+  {
+   "chunk": "C07",
+   "ids": [
+    "C07-F2"
+   ],
+   "op": "scoped",
+   "word": "يَعْمَلُ",
+   "scope": "vocab:yamalu",
+   "gloss": "(he/it) works"
+  },
+  {
+   "chunk": "C05",
+   "ids": [
+    "C05-F7"
+   ],
+   "op": "scoped",
+   "word": "طَوِيلَةً",
+   "scope": "week:5",
+   "gloss": "tall (f, after 'is not')"
+  },
+  {
+   "chunk": "C05",
+   "ids": [
+    "C05-F7"
+   ],
+   "op": "scoped",
+   "word": "طَوِيلَةً",
+   "scope": "grammar:laysa",
+   "gloss": "tall (f, after 'is not')"
+  },
+  {
+   "chunk": "C06",
+   "ids": [
+    "C06-F3"
+   ],
+   "op": "hand",
+   "word": "تَأْخُذُ",
+   "gloss": "you take (to a man); she, it (f) takes"
+  },
+  {
+   "chunk": "C07",
+   "ids": [
+    "C07-F1"
+   ],
+   "op": "scoped",
+   "word": "عَلَيَّ",
+   "scope": "vocab:yaruddu",
+   "gloss": "to me (lit. on me)"
+  },
+  {
+   "chunk": "C07",
+   "ids": [
+    "C07-F1"
+   ],
+   "op": "scoped",
+   "word": "عَلَيَّ",
+   "scope": "vocab:yantiqu",
+   "gloss": "for me (lit. on me)"
+  },
+  {
+   "chunk": "C07",
+   "ids": [
+    "C07-F1"
+   ],
+   "op": "scoped",
+   "word": "عَلَيَّ",
+   "scope": "vocab:yuhawilu",
+   "gloss": "for me (lit. on me)"
+  },
+  {
+   "chunk": "C07",
+   "ids": [
+    "C07-F3"
+   ],
+   "op": "scoped",
+   "word": "لَبِسَ",
+   "scope": "vocab:yalbasu",
+   "gloss": "(he) wore, put on"
+  },
+  {
+   "chunk": "C07",
+   "ids": [
+    "C07-F4"
+   ],
+   "op": "scoped",
+   "word": "أَنَّهَا",
+   "scope": "vocab:ughniya",
+   "gloss": "that she"
+  },
+  {
+   "chunk": "C07",
+   "ids": [
+    "C07-F5"
+   ],
+   "op": "scoped",
+   "word": "هِيَ",
+   "scope": "vocab:allati",
+   "gloss": "it (f); she"
+  },
+  {
+   "chunk": "C07",
+   "ids": [
+    "C07-F5"
+   ],
+   "op": "scoped",
+   "word": "هِيَ",
+   "scope": "vocab:riwaya",
+   "gloss": "it (f); she"
+  },
+  {
+   "chunk": "C07",
+   "ids": [
+    "C07-F5"
+   ],
+   "op": "scoped",
+   "word": "هِيَ",
+   "scope": "scenario:directions",
+   "gloss": "she, it (f)"
+  },
+  {
+   "chunk": "C07",
+   "ids": [
+    "C07-F5"
+   ],
+   "op": "scoped",
+   "word": "هِيَ",
+   "scope": "scenario:lost-luggage",
+   "gloss": "she, it (f)"
+  },
+  {
+   "chunk": "C07",
+   "ids": [
+    "C07-F5"
+   ],
+   "op": "scoped",
+   "word": "هِيَ",
+   "scope": "scenario:clothes-shop",
+   "gloss": "she, it; they (for things)"
+  },
+  {
+   "chunk": "C08",
+   "ids": [
+    "C08-F1"
+   ],
+   "op": "scoped",
+   "word": "تَخْرُجُ",
+   "scope": "scenario:morning-routine",
+   "gloss": "you leave (to a man); she leaves"
+  },
+  {
+   "chunk": "C08",
+   "ids": [
+    "C08-F2"
+   ],
+   "op": "scoped",
+   "word": "كَعْك",
+   "scope": "scenario:cafe",
+   "gloss": "cake (kaʿk)"
+  },
+  {
+   "chunk": "C09",
+   "ids": [
+    "C09-F3"
+   ],
+   "op": "scoped",
+   "word": "حَارًّا",
+   "scope": "scenario:holiday-story",
+   "gloss": "hot (after 'was')"
+  },
+  {
+   "chunk": "C09",
+   "ids": [
+    "C09-F4"
+   ],
+   "op": "scoped",
+   "word": "سَلَطَةً",
+   "scope": "scenario:restaurant",
+   "gloss": "a salad (object)"
+  },
+  {
+   "chunk": "C10",
+   "ids": [
+    "C10-F3"
+   ],
+   "op": "scoped",
+   "word": "لٰكِنَّهُ",
+   "scope": "scenario:cinema",
+   "gloss": "but he"
+  },
+  {
+   "chunk": "C10",
+   "ids": [
+    "C10-F4"
+   ],
+   "op": "scoped",
+   "word": "أَنَّهُ",
+   "scope": "scenario:lost-phone-help",
+   "gloss": "that it (m)"
+  },
+  {
+   "chunk": "LEAD",
+   "ids": [
+    "LEAD-3"
+   ],
+   "op": "scoped",
+   "word": "زَارَ",
+   "scope": "*",
+   "gloss": "(he) visited"
+  },
+  {
+   "chunk": "LEAD",
+   "ids": [
+    "LEAD-3"
+   ],
+   "op": "scoped",
+   "word": "أَكَلَ",
+   "scope": "*",
+   "gloss": "(he) ate"
+  }
+ ],
+ "checks": [
+  {
+   "chunk": "C01",
+   "ids": [
+    "C01-F1"
+   ],
+   "expect": "يَعْمَلُ=he works",
+   "kind": "gloss"
+  },
+  {
+   "chunk": "C05",
+   "ids": [
+    "C05-F8"
+   ],
+   "expect": "يَعْمَلُ=he works",
+   "kind": "gloss"
+  },
+  {
+   "chunk": "C07",
+   "ids": [
+    "C07-F2"
+   ],
+   "expect": "يَعْمَلُ=(he/it) works",
+   "kind": "gloss"
+  },
+  {
+   "chunk": "C05",
+   "ids": [
+    "C05-F7"
+   ],
+   "expect": "طَوِيلَةً=tall (f, after 'is not')",
+   "kind": "gloss"
+  },
+  {
+   "chunk": "C05",
+   "ids": [
+    "C05-F7"
+   ],
+   "expect": "طَوِيلَةً=tall (f, after 'is not')",
+   "kind": "gloss"
+  },
+  {
+   "chunk": "C06",
+   "ids": [
+    "C06-F3"
+   ],
+   "expect": "تَأْخُذُ=you take (to a man); she, it (f) takes",
+   "kind": "gloss"
+  },
+  {
+   "chunk": "C07",
+   "ids": [
+    "C07-F1"
+   ],
+   "expect": "عَلَيَّ=to me (lit. on me)",
+   "kind": "gloss"
+  },
+  {
+   "chunk": "C07",
+   "ids": [
+    "C07-F1"
+   ],
+   "expect": "عَلَيَّ=for me (lit. on me)",
+   "kind": "gloss"
+  },
+  {
+   "chunk": "C07",
+   "ids": [
+    "C07-F1"
+   ],
+   "expect": "عَلَيَّ=for me (lit. on me)",
+   "kind": "gloss"
+  },
+  {
+   "chunk": "C07",
+   "ids": [
+    "C07-F3"
+   ],
+   "expect": "لَبِسَ=(he) wore, put on",
+   "kind": "gloss"
+  },
+  {
+   "chunk": "C07",
+   "ids": [
+    "C07-F4"
+   ],
+   "expect": "أَنَّهَا=that she",
+   "kind": "gloss"
+  },
+  {
+   "chunk": "C07",
+   "ids": [
+    "C07-F5"
+   ],
+   "expect": "هِيَ=it (f); she",
+   "kind": "gloss"
+  },
+  {
+   "chunk": "C07",
+   "ids": [
+    "C07-F5"
+   ],
+   "expect": "هِيَ=it (f); she",
+   "kind": "gloss"
+  },
+  {
+   "chunk": "C07",
+   "ids": [
+    "C07-F5"
+   ],
+   "expect": "هِيَ=she, it (f)",
+   "kind": "gloss"
+  },
+  {
+   "chunk": "C07",
+   "ids": [
+    "C07-F5"
+   ],
+   "expect": "هِيَ=she, it (f)",
+   "kind": "gloss"
+  },
+  {
+   "chunk": "C07",
+   "ids": [
+    "C07-F5"
+   ],
+   "expect": "هِيَ=she, it; they (for things)",
+   "kind": "gloss"
+  },
+  {
+   "chunk": "C08",
+   "ids": [
+    "C08-F1"
+   ],
+   "expect": "تَخْرُجُ=you leave (to a man); she leaves",
+   "kind": "gloss"
+  },
+  {
+   "chunk": "C08",
+   "ids": [
+    "C08-F2"
+   ],
+   "expect": "كَعْك=cake (kaʿk)",
+   "kind": "gloss"
+  },
+  {
+   "chunk": "C09",
+   "ids": [
+    "C09-F3"
+   ],
+   "expect": "حَارًّا=hot (after 'was')",
+   "kind": "gloss"
+  },
+  {
+   "chunk": "C09",
+   "ids": [
+    "C09-F4"
+   ],
+   "expect": "سَلَطَةً=a salad (object)",
+   "kind": "gloss"
+  },
+  {
+   "chunk": "C10",
+   "ids": [
+    "C10-F3"
+   ],
+   "expect": "لٰكِنَّهُ=but he",
+   "kind": "gloss"
+  },
+  {
+   "chunk": "C10",
+   "ids": [
+    "C10-F4"
+   ],
+   "expect": "أَنَّهُ=that it (m)",
+   "kind": "gloss"
+  },
+  {
+   "chunk": "LEAD",
+   "ids": [
+    "LEAD-3"
+   ],
+   "expect": "زَارَ=(he) visited",
+   "kind": "gloss"
+  },
+  {
+   "chunk": "LEAD",
+   "ids": [
+    "LEAD-3"
+   ],
+   "expect": "أَكَلَ=(he) ate",
+   "kind": "gloss"
+  }
+ ]
+}

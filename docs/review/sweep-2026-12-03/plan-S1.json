@@ -1,0 +1,749 @@
+{
+ "group": "S1",
+ "ops": [
+  {
+   "chunk": "C02",
+   "ids": [
+    "C02-F1"
+   ],
+   "op": "text",
+   "file": "content/days/day30.json",
+   "old": "\"ar\": \"غُرْفَةُ فَيْصَل صَغِيرَة، لٰكِنَّهَا نَظِيفَة. فِيهَا سَرِير وَمَكْتَب وَكُرْسِيّ وَخِزَانَة. عَلَى الْمَكْتَب مِصْبَاح جَدِيد، وَعَلَى الْجِدَار صُورَة لِعَائِلَتِهِ.\",\n    \"en\": \"Faisal's room is small, but it is clean. In it there is a bed, a desk, a chair and a wardrobe. On the desk there is a new lamp, and on the wall there is a photo of his family.\",\n    \"segs\": [\n      [\n        \"غُرْفَةُ\",\n        \"room (of)\"\n      ],\n      [\n        \"فَيْصَل\",\n        \"Faisal (first name)\",\n        \"name\"\n      ],\n      [\n        \"صَغِيرَة\",\n        \"small (f)\"\n      ],\n      [\n        \"لٰكِنَّهَا\",\n        \"but it (f)\"\n      ],\n      [\n        \"نَظِيفَة\",\n        \"clean (f)\"\n      ],\n      [\n        \"فِيهَا\",\n        \"in it (f)\"\n      ],\n      [\n        \"سَرِير\",\n        \"bed\"\n      ],\n      [\n        \"وَمَكْتَب\",\n        \"and a desk\"\n      ],\n      [\n        \"وَكُرْسِيّ\",\n        \"and a chair\"\n      ],\n      [\n        \"وَخِزَانَة\",\n        \"and a wardrobe\"\n      ],\n      [\n        \"عَلَى\",\n        \"on\"\n      ],\n      [\n        \"الْمَكْتَب\",\n        \"the desk\"\n      ],\n      [\n        \"مِصْبَاح\",\n        \"lamp\"\n      ],\n      [\n        \"جَدِيد\",\n        \"new\"\n      ],\n      [\n        \"وَعَلَى\",\n        \"and on\"\n      ],\n      [\n        \"الْجِدَار\",\n        \"the wall\"\n      ],\n      [\n        \"صُورَة\",\n        \"picture, photo\"\n      ],\n      [\n        \"لِعَائِلَتِهِ\",\n        \"of (lit. for) his family\"\n      ]\n    ]",
+   "new": "\"ar\": \"غُرْفَةُ فَيْصَل كَبِيرَة، وَهِيَ نَظِيفَة. فِيهَا سَرِير وَمَكْتَب وَكُرْسِيّ وَخِزَانَة. عَلَى الْمَكْتَب مِصْبَاح جَدِيد، وَعَلَى الْجِدَار صُورَة لِعَائِلَتِهِ.\",\n    \"en\": \"Faisal's room is big, and it is clean. In it there is a bed, a desk, a chair and a wardrobe. On the desk there is a new lamp, and on the wall there is a photo of his family.\",\n    \"segs\": [\n      [\n        \"غُرْفَةُ\",\n        \"room (of)\"\n      ],\n      [\n        \"فَيْصَل\",\n        \"Faisal (first name)\",\n        \"name\"\n      ],\n      [\n        \"كَبِيرَة\",\n        \"big (f)\"\n      ],\n      [\n        \"وَهِيَ\",\n        \"and it (f)\"\n      ],\n      [\n        \"نَظِيفَة\",\n        \"clean (f)\"\n      ],\n      [\n        \"فِيهَا\",\n        \"in it (f)\"\n      ],\n      [\n        \"سَرِير\",\n        \"bed\"\n      ],\n      [\n        \"وَمَكْتَب\",\n        \"and a desk\"\n      ],\n      [\n        \"وَكُرْسِيّ\",\n        \"and a chair\"\n      ],\n      [\n        \"وَخِزَانَة\",\n        \"and a wardrobe\"\n      ],\n      [\n        \"عَلَى\",\n        \"on\"\n      ],\n      [\n        \"الْمَكْتَب\",\n        \"the desk\"\n      ],\n      [\n        \"مِصْبَاح\",\n        \"lamp\"\n      ],\n      [\n        \"جَدِيد\",\n        \"new\"\n      ],\n      [\n        \"وَعَلَى\",\n        \"and on\"\n      ],\n      [\n        \"الْجِدَار\",\n        \"the wall\"\n      ],\n      [\n        \"صُورَة\",\n        \"picture, photo\"\n      ],\n      [\n        \"لِعَائِلَتِهِ\",\n        \"of (lit. for) his family\"\n      ]\n    ]",
+   "count": 1
+  },
+  {
+   "chunk": "C05",
+   "ids": [
+    "C05-F1"
+   ],
+   "op": "text",
+   "file": "content/days/day88.json",
+   "old": "\"ar\": \"نَعَمْ، سِتَّةُ حُرُوفٍ لَا تَتَّصِلُ بِمَا بَعْدَهَا: الْأَلِف وَالدَّال وَالذَّال وَالرَّاء وَالزَّاي وَالْوَاو. لِذٰلِكَ فِي اسْمِكَ «فَيْصَل» مَسَافَات صَغِيرَة بَيْنَ الْحُرُوف.\",\n        \"en\": \"Yes, six letters don't join to the letter after them: alif, dal, dhal, ra, zay and waw. That's why there are small gaps between the letters in your name, 'Faisal'.\",\n        \"segs\": [\n          [\n            \"نَعَمْ\",\n            \"yes\"\n          ],\n          [\n            \"سِتَّةُ\",\n            \"six\"\n          ],\n          [\n            \"حُرُوفٍ\",\n            \"letters\"\n          ],\n          [\n            \"لَا\",\n            \"not\"\n          ],\n          [\n            \"تَتَّصِلُ\",\n            \"(she) joins ('join')\"\n          ],\n          [\n            \"بِمَا\",\n            \"to what ('to the letter')\"\n          ],\n          [\n            \"بَعْدَهَا\",\n            \"after it ('after them')\"\n          ],\n          [\n            \"الْأَلِف\",\n            \"the alif\"\n          ],\n          [\n            \"وَالدَّال\",\n            \"and the dal\"\n          ],\n          [\n            \"وَالذَّال\",\n            \"and the dhal\"\n          ],\n          [\n            \"وَالرَّاء\",\n            \"and the ra\"\n          ],\n          [\n            \"وَالزَّاي\",\n            \"and the zay\"\n          ],\n          [\n            \"وَالْوَاو\",\n            \"and the waw\"\n          ],\n          [\n            \"لِذٰلِكَ\",\n            \"that's why, so\"\n          ],\n          [\n            \"فِي\",\n            \"in\"\n          ],\n          [\n            \"اسْمِكَ\",\n            \"your name (to a man)\"\n          ],\n          [\n            \"فَيْصَل\",\n            \"Faisal (first name)\",\n            \"name\"\n          ],\n          [\n            \"مَسَافَات\",\n            \"gaps, spaces\"\n          ],\n          [\n            \"صَغِيرَة\",\n            \"small (f)\"\n          ],\n          [\n            \"بَيْنَ\",\n            \"between\"\n          ],\n          [\n            \"الْحُرُوف\",\n            \"the letters\"\n          ]\n        ]",
+   "new": "\"ar\": \"نَعَمْ، سِتَّةُ حُرُوفٍ لَا تَتَّصِلُ بِمَا بَعْدَهَا: الْأَلِف وَالدَّال وَالذَّال وَالرَّاء وَالزَّاي وَالْوَاو. لِذٰلِكَ فِي كَلِمَةِ «شِيكَاغُو» مَسَافَة صَغِيرَة بَعْدَ الْأَلِف.\",\n        \"en\": \"Yes, six letters don't join to the letter after them: alif, dal, dhal, ra, zay and waw. That's why there is a small gap after the alif in the word 'Chicago'.\",\n        \"segs\": [\n          [\n            \"نَعَمْ\",\n            \"yes\"\n          ],\n          [\n            \"سِتَّةُ\",\n            \"six\"\n          ],\n          [\n            \"حُرُوفٍ\",\n            \"letters\"\n          ],\n          [\n            \"لَا\",\n            \"not\"\n          ],\n          [\n            \"تَتَّصِلُ\",\n            \"(she) joins ('join')\"\n          ],\n          [\n            \"بِمَا\",\n            \"to what ('to the letter')\"\n          ],\n          [\n            \"بَعْدَهَا\",\n            \"after it ('after them')\"\n          ],\n          [\n            \"الْأَلِف\",\n            \"the alif\"\n          ],\n          [\n            \"وَالدَّال\",\n            \"and the dal\"\n          ],\n          [\n            \"وَالذَّال\",\n            \"and the dhal\"\n          ],\n          [\n            \"وَالرَّاء\",\n            \"and the ra\"\n          ],\n          [\n            \"وَالزَّاي\",\n            \"and the zay\"\n          ],\n          [\n            \"وَالْوَاو\",\n            \"and the waw\"\n          ],\n          [\n            \"لِذٰلِكَ\",\n            \"that's why, so\"\n          ],\n          [\n            \"فِي\",\n            \"in\"\n          ],\n          [\n            \"كَلِمَةِ\",\n            \"word (of) ('the word')\"\n          ],\n          [\n            \"شِيكَاغُو\",\n            \"Chicago (city)\",\n            \"name\"\n          ],\n          [\n            \"مَسَافَة\",\n            \"a gap, a space\"\n          ],\n          [\n            \"صَغِيرَة\",\n            \"small (f)\"\n          ],\n          [\n            \"بَعْدَ\",\n            \"after\"\n          ],\n          [\n            \"الْأَلِف\",\n            \"the alif\"\n          ]\n        ]",
+   "count": 1
+  },
+  {
+   "chunk": "C05",
+   "ids": [
+    "C05-F3"
+   ],
+   "op": "text",
+   "file": "content/days/day88.json",
+   "old": "\"ar\": \"صَحِيح، دَائِمًا أَنْسَى ذٰلِكَ! وَفِي الْجُمْلَةِ الثَّانِيَةِ نَسِيتُ النُّقْطَتَيْنِ عَلَى التَّاءِ الْمَرْبُوطَةِ فِي كَلِمَةِ «مَدْرَسَة»، فَصَارَتْ هَاءً.\",\n        \"en\": \"That's right, I always forget that! And in the second sentence I forgot the two dots on the ta marbuta in the word 'school', so it turned into a haa.\",\n        \"segs\": [\n          [\n            \"صَحِيح\",\n            \"right, correct\"\n          ],\n          [\n            \"دَائِمًا\",\n            \"always\"\n          ],\n          [\n            \"أَنْسَى\",\n            \"I forget\"\n          ],\n          [\n            \"ذٰلِكَ\",\n            \"that\"\n          ],\n          [\n            \"وَفِي\",\n            \"and in\"\n          ],\n          [\n            \"الْجُمْلَةِ\",\n            \"the sentence\"\n          ],\n          [\n            \"الثَّانِيَةِ\",\n            \"the second (f)\"\n          ],\n          [\n            \"نَسِيتُ\",\n            \"I forgot\"\n          ],\n          [\n            \"النُّقْطَتَيْنِ\",\n            \"the two dots\"\n          ],\n          [\n            \"عَلَى\",\n            \"on\"\n          ],\n          [\n            \"التَّاءِ\",\n            \"the taa\"\n          ],\n          [\n            \"الْمَرْبُوطَةِ\",\n            \"the tied ('ta marbuta')\"\n          ],\n          [\n            \"فِي\",\n            \"in\"\n          ],\n          [\n            \"كَلِمَةِ\",\n            \"word (of) ('the word')\"\n          ],\n          [\n            \"مَدْرَسَة\",\n            \"school\"\n          ],\n          [\n            \"فَصَارَتْ\",\n            \"so (she) became ('turned into')\"\n          ],\n          [\n            \"هَاءً\",\n            \"a haa (the letter)\"\n          ]\n        ]",
+   "new": "\"ar\": \"صَحِيح، دَائِمًا أَنْسَى ذٰلِكَ! وَفِي الْجُمْلَةِ الثَّانِيَةِ نَسِيتُ النُّقْطَتَيْنِ عَلَى التَّاءِ الْمَرْبُوطَةِ فِي كَلِمَةِ «اللُّغَة»، فَصَارَتْ هَاءً.\",\n        \"en\": \"That's right, I always forget that! And in the second sentence I forgot the two dots on the ta marbuta in the word 'language', so it turned into a haa.\",\n        \"segs\": [\n          [\n            \"صَحِيح\",\n            \"right, correct\"\n          ],\n          [\n            \"دَائِمًا\",\n            \"always\"\n          ],\n          [\n            \"أَنْسَى\",\n            \"I forget\"\n          ],\n          [\n            \"ذٰلِكَ\",\n            \"that\"\n          ],\n          [\n            \"وَفِي\",\n            \"and in\"\n          ],\n          [\n            \"الْجُمْلَةِ\",\n            \"the sentence\"\n          ],\n          [\n            \"الثَّانِيَةِ\",\n            \"the second (f)\"\n          ],\n          [\n            \"نَسِيتُ\",\n            \"I forgot\"\n          ],\n          [\n            \"النُّقْطَتَيْنِ\",\n            \"the two dots\"\n          ],\n          [\n            \"عَلَى\",\n            \"on\"\n          ],\n          [\n            \"التَّاءِ\",\n            \"the taa\"\n          ],\n          [\n            \"الْمَرْبُوطَةِ\",\n            \"the tied ('ta marbuta')\"\n          ],\n          [\n            \"فِي\",\n            \"in\"\n          ],\n          [\n            \"كَلِمَةِ\",\n            \"word (of) ('the word')\"\n          ],\n          [\n            \"اللُّغَة\",\n            \"the language\"\n          ],\n          [\n            \"فَصَارَتْ\",\n            \"so (she) became ('turned into')\"\n          ],\n          [\n            \"هَاءً\",\n            \"a haa (the letter)\"\n          ]\n        ]",
+   "count": 1
+  },
+  {
+   "chunk": "C05",
+   "ids": [
+    "C05-F4"
+   ],
+   "op": "text",
+   "file": "content/days/day89.json",
+   "old": "\"ar\": \"وَصَلَ الطُّلَّابُ إِلَى الْمَدْرَسَةِ فِي السَّاعَةِ التَّاسِعَةِ صَبَاحًا لِلِامْتِحَانِ النِّهَائِيّ. كَانَ فَيْصَل مُتَوَتِّرًا قَلِيلًا. شَرَحَ الْأُسْتَاذ كَرِيم أَنَّ الِامْتِحَانَ فِيهِ أَرْبَعَةُ أَجْزَاء، وَأَنَّ مُدَّةَ الْأَجْزَاءِ الثَّلَاثَةِ الْأُولَى سَاعَتَانِ. كُتِبَتِ الْإِجَابَاتُ عَلَى الْوَرَقَةِ بِالْقَلَم. بَعْدَ الظُّهْرِ أُعْلِنَتِ النَّتَائِج: نَجَحَ الْجَمِيع، وَحَصَلَ فَيْصَل عَلَى عَلَامَة مُمْتَازَة.\",\n    \"en\": \"The students arrived at the school at nine o'clock in the morning for the final exam. Faisal was a little nervous. Mr Karim explained that the exam has four parts, and that the time allowed for the first three parts is two hours. The answers were written on the paper in pen. In the afternoon the results were announced: everyone passed, and Faisal got an excellent mark.\",\n    \"segs\": [\n      [\n        \"وَصَلَ\",\n        \"(he) arrived ('arrived')\"\n      ],\n      [\n        \"الطُّلَّابُ\",\n        \"the students\"\n      ],\n      [\n        \"إِلَى\",\n        \"to, at\"\n      ],\n      [\n        \"الْمَدْرَسَةِ\",\n        \"the school\"\n      ],\n      [\n        \"فِي\",\n        \"at\"\n      ],\n      [\n        \"السَّاعَةِ\",\n        \"the hour ('o'clock')\"\n      ],\n      [\n        \"التَّاسِعَةِ\",\n        \"the ninth ('nine')\"\n      ],\n      [\n        \"صَبَاحًا\",\n        \"in the morning\"\n      ],\n      [\n        \"لِلِامْتِحَانِ\",\n        \"for the exam\"\n      ],\n      [\n        \"النِّهَائِيّ\",\n        \"the final\"\n      ],\n      [\n        \"كَانَ\",\n        \"(he) was\"\n      ],\n      [\n        \"فَيْصَل\",\n        \"Faisal (first name)\",\n        \"name\"\n      ],\n      [\n        \"مُتَوَتِّرًا\",\n        \"nervous (-an after kāna)\"\n      ],\n      [\n        \"قَلِيلًا\",\n        \"a little\"\n      ],\n      [\n        \"شَرَحَ\",\n        \"(he) explained\"\n      ],\n      [\n        \"الْأُسْتَاذ\",\n        \"the teacher, Mr\"\n      ],\n      [\n        \"كَرِيم\",\n        \"Karim (first name)\",\n        \"name\"\n      ],\n      [\n        \"أَنَّ\",\n        \"that\"\n      ],\n      [\n        \"الِامْتِحَانَ\",\n        \"the exam (-a after anna)\"\n      ],\n      [\n        \"فِيهِ\",\n        \"in it ('has')\"\n      ],\n      [\n        \"أَرْبَعَةُ\",\n        \"four\"\n      ],\n      [\n        \"أَجْزَاء\",\n        \"parts\"\n      ],\n      [\n        \"وَأَنَّ\",\n        \"and that\"\n      ],\n      [\n        \"مُدَّةَ\",\n        \"length of time (of) (-a after anna)\"\n      ],\n      [\n        \"الْأَجْزَاءِ\",\n        \"the parts\"\n      ],\n      [\n        \"الثَّلَاثَةِ\",\n        \"the three\"\n      ],\n      [\n        \"الْأُولَى\",\n        \"the first\"\n      ],\n      [\n        \"سَاعَتَانِ\",\n        \"two hours\"\n      ],\n      [\n        \"كُتِبَتِ\",\n        \"(they) were written (f; -i links to the next word)\"\n      ],\n      [\n        \"الْإِجَابَاتُ\",\n        \"the answers\"\n      ],\n      [\n        \"عَلَى\",\n        \"on\"\n      ],\n      [\n        \"الْوَرَقَةِ\",\n        \"the paper, the sheet\"\n      ],\n      [\n        \"بِالْقَلَم\",\n        \"with the pen ('in pen')\"\n      ],\n      [\n        \"بَعْدَ\",\n        \"after\"\n      ],\n      [\n        \"الظُّهْرِ\",\n        \"noon ('in the afternoon')\"\n      ],\n      [\n        \"أُعْلِنَتِ\",\n        \"(they) were announced (f; -i links to the next word)\"\n      ],\n      [\n        \"النَّتَائِج\",\n        \"the results\"\n      ],\n      [\n        \"نَجَحَ\",\n        \"(he) passed ('passed')\"\n      ],\n      [\n        \"الْجَمِيع\",\n        \"everyone\"\n      ],\n      [\n        \"وَحَصَلَ\",\n        \"and (he) got\"\n      ],\n      [\n        \"فَيْصَل\",\n        \"Faisal (first name)\",\n        \"name\"\n      ],\n      [\n        \"عَلَى\",\n        \"on (ḥaṣala ʿalā: to get)\"\n      ],\n      [\n        \"عَلَامَة\",\n        \"a mark\"\n      ],\n      [\n        \"مُمْتَازَة\",\n        \"excellent (f)\"\n      ]\n    ]",
+   "new": "\"ar\": \"وَصَلَ الطُّلَّابُ إِلَى الْمَدْرَسَةِ فِي السَّاعَةِ التَّاسِعَةِ صَبَاحًا لِلِامْتِحَانِ النِّهَائِيّ. كَانَ فَيْصَل مُتَوَتِّرًا جِدًّا. شَرَحَ الْأُسْتَاذ كَرِيم أَنَّ الِامْتِحَانَ فِيهِ أَرْبَعَةُ أَجْزَاء، وَأَنَّ مُدَّةَ الْأَجْزَاءِ الثَّلَاثَةِ الْأُولَى سَاعَتَانِ. كُتِبَتِ الْإِجَابَاتُ عَلَى الْوَرَقَةِ بِالْقَلَم. بَعْدَ الظُّهْرِ أُعْلِنَتِ النَّتَائِج: نَجَحَ الْجَمِيع، وَحَصَلَ فَيْصَل عَلَى عَلَامَة مُمْتَازَة.\",\n    \"en\": \"The students arrived at the school at nine o'clock in the morning for the final exam. Faisal was very nervous. Mr Karim explained that the exam has four parts, and that the time allowed for the first three parts is two hours. The answers were written on the paper in pen. In the afternoon the results were announced: everyone passed, and Faisal got an excellent mark.\",\n    \"segs\": [\n      [\n        \"وَصَلَ\",\n        \"(he) arrived ('arrived')\"\n      ],\n      [\n        \"الطُّلَّابُ\",\n        \"the students\"\n      ],\n      [\n        \"إِلَى\",\n        \"to, at\"\n      ],\n      [\n        \"الْمَدْرَسَةِ\",\n        \"the school\"\n      ],\n      [\n        \"فِي\",\n        \"at\"\n      ],\n      [\n        \"السَّاعَةِ\",\n        \"the hour ('o'clock')\"\n      ],\n      [\n        \"التَّاسِعَةِ\",\n        \"the ninth ('nine')\"\n      ],\n      [\n        \"صَبَاحًا\",\n        \"in the morning\"\n      ],\n      [\n        \"لِلِامْتِحَانِ\",\n        \"for the exam\"\n      ],\n      [\n        \"النِّهَائِيّ\",\n        \"the final\"\n      ],\n      [\n        \"كَانَ\",\n        \"(he) was\"\n      ],\n      [\n        \"فَيْصَل\",\n        \"Faisal (first name)\",\n        \"name\"\n      ],\n      [\n        \"مُتَوَتِّرًا\",\n        \"nervous (-an after kāna)\"\n      ],\n      [\n        \"جِدًّا\",\n        \"very\"\n      ],\n      [\n        \"شَرَحَ\",\n        \"(he) explained\"\n      ],\n      [\n        \"الْأُسْتَاذ\",\n        \"the teacher, Mr\"\n      ],\n      [\n        \"كَرِيم\",\n        \"Karim (first name)\",\n        \"name\"\n      ],\n      [\n        \"أَنَّ\",\n        \"that\"\n      ],\n      [\n        \"الِامْتِحَانَ\",\n        \"the exam (-a after anna)\"\n      ],\n      [\n        \"فِيهِ\",\n        \"in it ('has')\"\n      ],\n      [\n        \"أَرْبَعَةُ\",\n        \"four\"\n      ],\n      [\n        \"أَجْزَاء\",\n        \"parts\"\n      ],\n      [\n        \"وَأَنَّ\",\n        \"and that\"\n      ],\n      [\n        \"مُدَّةَ\",\n        \"length of time (of) (-a after anna)\"\n      ],\n      [\n        \"الْأَجْزَاءِ\",\n        \"the parts\"\n      ],\n      [\n        \"الثَّلَاثَةِ\",\n        \"the three\"\n      ],\n      [\n        \"الْأُولَى\",\n        \"the first\"\n      ],\n      [\n        \"سَاعَتَانِ\",\n        \"two hours\"\n      ],\n      [\n        \"كُتِبَتِ\",\n        \"(they) were written (f; -i links to the next word)\"\n      ],\n      [\n        \"الْإِجَابَاتُ\",\n        \"the answers\"\n      ],\n      [\n        \"عَلَى\",\n        \"on\"\n      ],\n      [\n        \"الْوَرَقَةِ\",\n        \"the paper, the sheet\"\n      ],\n      [\n        \"بِالْقَلَم\",\n        \"with the pen ('in pen')\"\n      ],\n      [\n        \"بَعْدَ\",\n        \"after\"\n      ],\n      [\n        \"الظُّهْرِ\",\n        \"noon ('in the afternoon')\"\n      ],\n      [\n        \"أُعْلِنَتِ\",\n        \"(they) were announced (f; -i links to the next word)\"\n      ],\n      [\n        \"النَّتَائِج\",\n        \"the results\"\n      ],\n      [\n        \"نَجَحَ\",\n        \"(he) passed ('passed')\"\n      ],\n      [\n        \"الْجَمِيع\",\n        \"everyone\"\n      ],\n      [\n        \"وَحَصَلَ\",\n        \"and (he) got\"\n      ],\n      [\n        \"فَيْصَل\",\n        \"Faisal (first name)\",\n        \"name\"\n      ],\n      [\n        \"عَلَى\",\n        \"on (ḥaṣala ʿalā: to get)\"\n      ],\n      [\n        \"عَلَامَة\",\n        \"a mark\"\n      ],\n      [\n        \"مُمْتَازَة\",\n        \"excellent (f)\"\n      ]\n    ]",
+   "count": 1
+  },
+  {
+   "chunk": "C05",
+   "ids": [
+    "C05-F2"
+   ],
+   "op": "text",
+   "file": "content/days/day85.json",
+   "old": "Over the weekend he recorded three pieces of real Arabic in Cairo: the weather bulletin on the radio, an announcement at Ramses Station and a voicemail that Sami's brother Omar left this morning.",
+   "new": "Over the weekend he recorded two pieces of real Arabic in Cairo, the weather bulletin on the radio and an announcement at Ramses Station, and Sami has brought the third: a voicemail that his brother Omar left him this morning.",
+   "count": 1
+  },
+  {
+   "chunk": "C09",
+   "ids": [
+    "C09-F2"
+   ],
+   "op": "text",
+   "file": "content/course/scenarios.json",
+   "old": "\"ar\": \"عُمْرُهَا سِتّ سَنَوَات، وَلَيْسَ عِنْدَهَا حَرَارَة، الْحَمْدُ لِلّٰه.\",\n          \"en\": \"She is six years old, and she doesn't have a temperature, thank God.\",\n          \"segs\": [\n            [\n              \"عُمْرُهَا\",\n              \"her age\"\n            ],\n            [\n              \"سِتّ\",\n              \"six\"\n            ],\n            [\n              \"سَنَوَات\",\n              \"years\"\n            ],\n            [\n              \"وَلَيْسَ\",\n              \"and (there) is not\"\n            ],\n            [\n              \"عِنْدَهَا\",\n              \"she has (lit. at her)\"\n            ],\n            [\n              \"حَرَارَة\",\n              \"temperature, fever\"\n            ],\n            [\n              \"الْحَمْدُ\",\n              \"the praise\"\n            ],\n            [\n              \"لِلّٰه\",\n              \"to God\"\n            ]\n          ]",
+   "new": "\"ar\": \"عُمْرُهَا ثَمَانِي سَنَوَات، وَلَيْسَ عِنْدَهَا حَرَارَة، الْحَمْدُ لِلّٰه.\",\n          \"en\": \"She is eight years old, and she doesn't have a temperature, thank God.\",\n          \"segs\": [\n            [\n              \"عُمْرُهَا\",\n              \"her age\"\n            ],\n            [\n              \"ثَمَانِي\",\n              \"eight\"\n            ],\n            [\n              \"سَنَوَات\",\n              \"years\"\n            ],\n            [\n              \"وَلَيْسَ\",\n              \"and (there) is not\"\n            ],\n            [\n              \"عِنْدَهَا\",\n              \"she has (lit. at her)\"\n            ],\n            [\n              \"حَرَارَة\",\n              \"temperature, fever\"\n            ],\n            [\n              \"الْحَمْدُ\",\n              \"the praise\"\n            ],\n            [\n              \"لِلّٰه\",\n              \"to God\"\n            ]\n          ]",
+   "count": 1
+  },
+  {
+   "chunk": "C09",
+   "ids": [
+    "C09-F2"
+   ],
+   "op": "text",
+   "file": "content/course/roleplays.json",
+   "old": "\"ar\": \"عُمْرُهَا سِتّ سَنَوَات، وَلَيْسَ عِنْدَهَا حَرَارَة، الْحَمْدُ لِلّٰه.\",\n      \"en\": \"She is six years old, and she doesn't have a temperature, thank God.\",\n      \"segs\": [\n       [\n        \"عُمْرُهَا\",\n        \"her age\"\n       ],\n       [\n        \"سِتّ\",\n        \"six\"\n       ],\n       [\n        \"سَنَوَات\",\n        \"years\"\n       ],\n       [\n        \"وَلَيْسَ\",\n        \"and (there) is not\"\n       ],\n       [\n        \"عِنْدَهَا\",\n        \"she has (lit. at her)\"\n       ],\n       [\n        \"حَرَارَة\",\n        \"temperature, fever\"\n       ],\n       [\n        \"الْحَمْدُ\",\n        \"the praise\"\n       ],\n       [\n        \"لِلّٰه\",\n        \"to God\"\n       ]\n      ]",
+   "new": "\"ar\": \"عُمْرُهَا ثَمَانِي سَنَوَات، وَلَيْسَ عِنْدَهَا حَرَارَة، الْحَمْدُ لِلّٰه.\",\n      \"en\": \"She is eight years old, and she doesn't have a temperature, thank God.\",\n      \"segs\": [\n       [\n        \"عُمْرُهَا\",\n        \"her age\"\n       ],\n       [\n        \"ثَمَانِي\",\n        \"eight\"\n       ],\n       [\n        \"سَنَوَات\",\n        \"years\"\n       ],\n       [\n        \"وَلَيْسَ\",\n        \"and (there) is not\"\n       ],\n       [\n        \"عِنْدَهَا\",\n        \"she has (lit. at her)\"\n       ],\n       [\n        \"حَرَارَة\",\n        \"temperature, fever\"\n       ],\n       [\n        \"الْحَمْدُ\",\n        \"the praise\"\n       ],\n       [\n        \"لِلّٰه\",\n        \"to God\"\n       ]\n      ]",
+   "count": 1
+  },
+  {
+   "chunk": "C09",
+   "ids": [
+    "C09-F2"
+   ],
+   "op": "text",
+   "file": "content/course/roleplays.json",
+   "old": "\"ar\": \"عُمْرُهُ سِتّ سَنَوَات، وَلَيْسَ عِنْدَهُ حَرَارَة، الْحَمْدُ لِلّٰه.\",\n      \"en\": \"He is six years old, and he doesn't have a temperature, thank God. (wrong ending)\",\n      \"segs\": [\n       [\n        \"عُمْرُهُ\",\n        \"his age\"\n       ],\n       [\n        \"سِتّ\",\n        \"six\"\n       ],\n       [\n        \"سَنَوَات\",\n        \"years\"\n       ],\n       [\n        \"وَلَيْسَ\",\n        \"and (there) is not\"\n       ],\n       [\n        \"عِنْدَهُ\",\n        \"he has (lit. at him)\"\n       ],\n       [\n        \"حَرَارَة\",\n        \"temperature, fever\"\n       ],\n       [\n        \"الْحَمْدُ\",\n        \"the praise\"\n       ],\n       [\n        \"لِلّٰه\",\n        \"to God\"\n       ]\n      ]",
+   "new": "\"ar\": \"عُمْرُهُ ثَمَانِي سَنَوَات، وَلَيْسَ عِنْدَهُ حَرَارَة، الْحَمْدُ لِلّٰه.\",\n      \"en\": \"He is eight years old, and he doesn't have a temperature, thank God. (wrong ending)\",\n      \"segs\": [\n       [\n        \"عُمْرُهُ\",\n        \"his age\"\n       ],\n       [\n        \"ثَمَانِي\",\n        \"eight\"\n       ],\n       [\n        \"سَنَوَات\",\n        \"years\"\n       ],\n       [\n        \"وَلَيْسَ\",\n        \"and (there) is not\"\n       ],\n       [\n        \"عِنْدَهُ\",\n        \"he has (lit. at him)\"\n       ],\n       [\n        \"حَرَارَة\",\n        \"temperature, fever\"\n       ],\n       [\n        \"الْحَمْدُ\",\n        \"the praise\"\n       ],\n       [\n        \"لِلّٰه\",\n        \"to God\"\n       ]\n      ]",
+   "count": 1
+  },
+  {
+   "chunk": "C09",
+   "ids": [
+    "C09-F2"
+   ],
+   "op": "text",
+   "file": "content/course/roleplays.json",
+   "old": "and سِتّ has no ة because سَنَة (year) is feminine",
+   "new": "and ثَمَانِي has no ة because سَنَة (year) is feminine",
+   "count": 1
+  },
+  {
+   "chunk": "C10",
+   "ids": [
+    "C10-F1"
+   ],
+   "op": "text",
+   "file": "content/course/scenarios.json",
+   "old": "\"ar\": \"فَقَدْتُ هَاتِفِي فِي السُّوق قَبْلَ سَاعَة تَقْرِيبًا، قُرْبَ مَحَلِّ الْبَهَارَات. أَظُنُّ أَنَّهُ وَقَعَ مِنْ جَيْبِي.\",\n          \"en\": \"I lost my phone in the market about an hour ago, near the spice shop. I think it fell out of my pocket.\",\n          \"segs\": [\n            [\n              \"فَقَدْتُ\",\n              \"I lost\"\n            ],\n            [\n              \"هَاتِفِي\",\n              \"my phone\"\n            ],\n            [\n              \"فِي\",\n              \"in\"\n            ],\n            [\n              \"السُّوق\",\n              \"the market\"\n            ],\n            [\n              \"قَبْلَ\",\n              \"before, ago\"\n            ],\n            [\n              \"سَاعَة\",\n              \"an hour\"\n            ],\n            [\n              \"تَقْرِيبًا\",\n              \"about, approximately\"\n            ],\n            [\n              \"قُرْبَ\",\n              \"near\"\n            ],\n            [\n              \"مَحَلِّ\",\n              \"shop (of)\"\n            ],\n            [\n              \"الْبَهَارَات\",\n              \"the spices\"\n            ],\n            [\n              \"أَظُنُّ\",\n              \"I think\"\n            ],\n            [\n              \"أَنَّهُ\",\n              \"that it (m)\"\n            ],\n            [\n              \"وَقَعَ\",\n              \"(it) fell\"\n            ],\n            [\n              \"مِنْ\",\n              \"from, out of\"\n            ],\n            [\n              \"جَيْبِي\",\n              \"my pocket\"\n            ]\n          ]",
+   "new": "\"ar\": \"فَقَدْتُ هَاتِفِي فِي السُّوق قَبْلَ نِصْفِ سَاعَة تَقْرِيبًا، قُرْبَ مَحَلِّ الْبَهَارَات. أَظُنُّ أَنَّهُ وَقَعَ مِنْ جَيْبِي.\",\n          \"en\": \"I lost my phone in the market about half an hour ago, near the spice shop. I think it fell out of my pocket.\",\n          \"segs\": [\n            [\n              \"فَقَدْتُ\",\n              \"I lost\"\n            ],\n            [\n              \"هَاتِفِي\",\n              \"my phone\"\n            ],\n            [\n              \"فِي\",\n              \"in\"\n            ],\n            [\n              \"السُّوق\",\n              \"the market\"\n            ],\n            [\n              \"قَبْلَ\",\n              \"before, ago\"\n            ],\n            [\n              \"نِصْفِ\",\n              \"half (of)\"\n            ],\n            [\n              \"سَاعَة\",\n              \"an hour\"\n            ],\n            [\n              \"تَقْرِيبًا\",\n              \"about, approximately\"\n            ],\n            [\n              \"قُرْبَ\",\n              \"near\"\n            ],\n            [\n              \"مَحَلِّ\",\n              \"shop (of)\"\n            ],\n            [\n              \"الْبَهَارَات\",\n              \"the spices\"\n            ],\n            [\n              \"أَظُنُّ\",\n              \"I think\"\n            ],\n            [\n              \"أَنَّهُ\",\n              \"that it (m)\"\n            ],\n            [\n              \"وَقَعَ\",\n              \"(it) fell\"\n            ],\n            [\n              \"مِنْ\",\n              \"from, out of\"\n            ],\n            [\n              \"جَيْبِي\",\n              \"my pocket\"\n            ]\n          ]",
+   "count": 1
+  },
+  {
+   "chunk": "C10",
+   "ids": [
+    "C10-F1"
+   ],
+   "op": "text",
+   "file": "content/course/roleplays.json",
+   "old": "\"ar\": \"فَقَدَ هَاتِفِي فِي السُّوق قَبْلَ سَاعَة تَقْرِيبًا.\",\n      \"en\": \"He lost my phone in the market about an hour ago. (wrong ending)\",\n      \"segs\": [\n       [\n        \"فَقَدَ\",\n        \"(he) lost\"\n       ],\n       [\n        \"هَاتِفِي\",\n        \"my phone\"\n       ],\n       [\n        \"فِي\",\n        \"in\"\n       ],\n       [\n        \"السُّوق\",\n        \"the market\"\n       ],\n       [\n        \"قَبْلَ\",\n        \"before, ago\"\n       ],\n       [\n        \"سَاعَة\",\n        \"an hour\"\n       ],\n       [\n        \"تَقْرِيبًا\",\n        \"about, approximately\"\n       ]\n      ]",
+   "new": "\"ar\": \"فَقَدَ هَاتِفِي فِي السُّوق قَبْلَ نِصْفِ سَاعَة تَقْرِيبًا.\",\n      \"en\": \"He lost my phone in the market about half an hour ago. (wrong ending)\",\n      \"segs\": [\n       [\n        \"فَقَدَ\",\n        \"(he) lost\"\n       ],\n       [\n        \"هَاتِفِي\",\n        \"my phone\"\n       ],\n       [\n        \"فِي\",\n        \"in\"\n       ],\n       [\n        \"السُّوق\",\n        \"the market\"\n       ],\n       [\n        \"قَبْلَ\",\n        \"before, ago\"\n       ],\n       [\n        \"نِصْفِ\",\n        \"half (of)\"\n       ],\n       [\n        \"سَاعَة\",\n        \"an hour\"\n       ],\n       [\n        \"تَقْرِيبًا\",\n        \"about, approximately\"\n       ]\n      ]",
+   "count": 1
+  },
+  {
+   "chunk": "C10",
+   "ids": [
+    "C10-F1"
+   ],
+   "op": "text",
+   "file": "content/course/roleplays.json",
+   "old": "\"ar\": \"فَقَدْتُ هَاتِفِي فِي السُّوق قَبْلَ سَاعَة تَقْرِيبًا، قُرْبَ مَحَلِّ الْبَهَارَات. أَظُنُّ أَنَّهُ وَقَعَ مِنْ جَيْبِي.\",\n      \"en\": \"I lost my phone in the market about an hour ago, near the spice shop. I think it fell out of my pocket.\",\n      \"segs\": [\n       [\n        \"فَقَدْتُ\",\n        \"I lost\"\n       ],\n       [\n        \"هَاتِفِي\",\n        \"my phone\"\n       ],\n       [\n        \"فِي\",\n        \"in\"\n       ],\n       [\n        \"السُّوق\",\n        \"the market\"\n       ],\n       [\n        \"قَبْلَ\",\n        \"before, ago\"\n       ],\n       [\n        \"سَاعَة\",\n        \"an hour\"\n       ],\n       [\n        \"تَقْرِيبًا\",\n        \"about, approximately\"\n       ],\n       [\n        \"قُرْبَ\",\n        \"near\"\n       ],\n       [\n        \"مَحَلِّ\",\n        \"shop (of)\"\n       ],\n       [\n        \"الْبَهَارَات\",\n        \"the spices\"\n       ],\n       [\n        \"أَظُنُّ\",\n        \"I think\"\n       ],\n       [\n        \"أَنَّهُ\",\n        \"that it (m)\"\n       ],\n       [\n        \"وَقَعَ\",\n        \"(it) fell\"\n       ],\n       [\n        \"مِنْ\",\n        \"from, out of\"\n       ],\n       [\n        \"جَيْبِي\",\n        \"my pocket\"\n       ]\n      ]",
+   "new": "\"ar\": \"فَقَدْتُ هَاتِفِي فِي السُّوق قَبْلَ نِصْفِ سَاعَة تَقْرِيبًا، قُرْبَ مَحَلِّ الْبَهَارَات. أَظُنُّ أَنَّهُ وَقَعَ مِنْ جَيْبِي.\",\n      \"en\": \"I lost my phone in the market about half an hour ago, near the spice shop. I think it fell out of my pocket.\",\n      \"segs\": [\n       [\n        \"فَقَدْتُ\",\n        \"I lost\"\n       ],\n       [\n        \"هَاتِفِي\",\n        \"my phone\"\n       ],\n       [\n        \"فِي\",\n        \"in\"\n       ],\n       [\n        \"السُّوق\",\n        \"the market\"\n       ],\n       [\n        \"قَبْلَ\",\n        \"before, ago\"\n       ],\n       [\n        \"نِصْفِ\",\n        \"half (of)\"\n       ],\n       [\n        \"سَاعَة\",\n        \"an hour\"\n       ],\n       [\n        \"تَقْرِيبًا\",\n        \"about, approximately\"\n       ],\n       [\n        \"قُرْبَ\",\n        \"near\"\n       ],\n       [\n        \"مَحَلِّ\",\n        \"shop (of)\"\n       ],\n       [\n        \"الْبَهَارَات\",\n        \"the spices\"\n       ],\n       [\n        \"أَظُنُّ\",\n        \"I think\"\n       ],\n       [\n        \"أَنَّهُ\",\n        \"that it (m)\"\n       ],\n       [\n        \"وَقَعَ\",\n        \"(it) fell\"\n       ],\n       [\n        \"مِنْ\",\n        \"from, out of\"\n       ],\n       [\n        \"جَيْبِي\",\n        \"my pocket\"\n       ]\n      ]",
+   "count": 1
+  },
+  {
+   "chunk": "C09",
+   "ids": [
+    "C09-F1"
+   ],
+   "op": "text",
+   "file": "content/course/scenes.json",
+   "old": "\"االْمِفْرَش\"",
+   "new": "\"الْمِفْرَش\"",
+   "count": 1
+  },
+  {
+   "chunk": "C09",
+   "ids": [
+    "C09-F5"
+   ],
+   "op": "text",
+   "file": "content/course/roleplays.json",
+   "old": "تُحِبُّ (ta-) for Nour",
+   "new": "تُحِبُّ (tu-) for Nour",
+   "count": 1
+  },
+  {
+   "chunk": "C03",
+   "ids": [
+    "C03-F1"
+   ],
+   "op": "text",
+   "file": "content/days/day65.json",
+   "old": "\"why\": \"Two verbs cannot stand side by side: put an between them",
+   "new": "\"why\": \"A second verb cannot follow uḥibbu directly: put an between them",
+   "count": 1
+  },
+  {
+   "chunk": "C04",
+   "ids": [
+    "C04-F2"
+   ],
+   "op": "text",
+   "file": "content/days/day70.json",
+   "old": "\"en\": \"After a month of training,",
+   "new": "\"en\": \"After weeks of training,",
+   "count": 1
+  },
+  {
+   "chunk": "C04",
+   "ids": [
+    "C04-F3"
+   ],
+   "op": "text",
+   "file": "content/days/day79.json",
+   "old": "Two patterns you know from Week 10 help a lot today. Form VII, اِنْكَسَرَ, means",
+   "new": "Two patterns help a lot today. Form VII (new: in- before the root), اِنْكَسَرَ, means",
+   "count": 1
+  },
+  {
+   "chunk": "C05",
+   "ids": [
+    "C05-F5"
+   ],
+   "op": "text",
+   "file": "content/days/day87.json",
+   "old": "\"ar\": \"يَعْنِي… كَيْفَ أَقُولُ؟ فِي رَأْيِي، الْعَرَبِيَّةُ صَعْبَة فِي الْبِدَايَة، لٰكِنَّهَا جَمِيلَة. أَعْتَقِدُ أَنَّ لَهْجَتِي لَيْسَتْ مُشْكِلَة إِذَا فَهِمَنِي النَّاسُ.\",\n        \"en\": \"Well… how can I put it? In my opinion, Arabic is difficult at the beginning, but it's beautiful. I believe that my accent isn't a problem if people understand me.\",\n        \"segs\": [\n          [\n            \"يَعْنِي\",\n            \"I mean, well (a filler; it means)\"\n          ],\n          [\n            \"كَيْفَ\",\n            \"how\"\n          ],\n          [\n            \"أَقُولُ\",\n            \"I say ('can I put it')\"\n          ],\n          [\n            \"فِي\",\n            \"in\"\n          ],\n          [\n            \"رَأْيِي\",\n            \"my opinion\"\n          ],\n          [\n            \"الْعَرَبِيَّةُ\",\n            \"Arabic\"\n          ],\n          [\n            \"صَعْبَة\",\n            \"difficult (f)\"\n          ],\n          [\n            \"فِي\",\n            \"in, at\"\n          ],\n          [\n            \"الْبِدَايَة\",\n            \"the beginning\"\n          ],\n          [\n            \"لٰكِنَّهَا\",\n            \"but she, but it (f)\"\n          ],\n          [\n            \"جَمِيلَة\",\n            \"beautiful (f)\"\n          ],\n          [\n            \"أَعْتَقِدُ\",\n            \"I believe\"\n          ],\n          [\n            \"أَنَّ\",\n            \"that\"\n          ],\n          [\n            \"لَهْجَتِي\",\n            \"my accent\"\n          ],\n          [\n            \"لَيْسَتْ\",\n            \"(she) is not\"\n          ],\n          [\n            \"مُشْكِلَة\",\n            \"a problem\"\n          ],\n          [\n            \"إِذَا\",\n            \"if\"\n          ],\n          [\n            \"فَهِمَنِي\",\n            \"(he) understood me\"\n          ],\n          [\n            \"النَّاسُ\",\n            \"the people\"\n          ]\n        ]",
+   "new": "\"ar\": \"يَعْنِي… كَيْفَ أَقُولُ؟ فِي رَأْيِي، الْعَرَبِيَّةُ صَعْبَة فِي الْبِدَايَة، لٰكِنَّهَا جَمِيلَة. أَعْتَقِدُ أَنَّ لَهْجَتِي لَيْسَتْ مُشْكِلَةً إِذَا فَهِمَنِي النَّاسُ.\",\n        \"en\": \"Well… how can I put it? In my opinion, Arabic is difficult at the beginning, but it's beautiful. I believe that my accent isn't a problem if people understand me.\",\n        \"segs\": [\n          [\n            \"يَعْنِي\",\n            \"I mean, well (a filler; it means)\"\n          ],\n          [\n            \"كَيْفَ\",\n            \"how\"\n          ],\n          [\n            \"أَقُولُ\",\n            \"I say ('can I put it')\"\n          ],\n          [\n            \"فِي\",\n            \"in\"\n          ],\n          [\n            \"رَأْيِي\",\n            \"my opinion\"\n          ],\n          [\n            \"الْعَرَبِيَّةُ\",\n            \"Arabic\"\n          ],\n          [\n            \"صَعْبَة\",\n            \"difficult (f)\"\n          ],\n          [\n            \"فِي\",\n            \"in, at\"\n          ],\n          [\n            \"الْبِدَايَة\",\n            \"the beginning\"\n          ],\n          [\n            \"لٰكِنَّهَا\",\n            \"but she, but it (f)\"\n          ],\n          [\n            \"جَمِيلَة\",\n            \"beautiful (f)\"\n          ],\n          [\n            \"أَعْتَقِدُ\",\n            \"I believe\"\n          ],\n          [\n            \"أَنَّ\",\n            \"that\"\n          ],\n          [\n            \"لَهْجَتِي\",\n            \"my accent\"\n          ],\n          [\n            \"لَيْسَتْ\",\n            \"(she) is not\"\n          ],\n          [\n            \"مُشْكِلَةً\",\n            \"a problem\"\n          ],\n          [\n            \"إِذَا\",\n            \"if\"\n          ],\n          [\n            \"فَهِمَنِي\",\n            \"(he) understood me\"\n          ],\n          [\n            \"النَّاسُ\",\n            \"the people\"\n          ]\n        ]",
+   "count": 1
+  },
+  {
+   "chunk": "C05",
+   "ids": [
+    "C05-F5"
+   ],
+   "op": "text",
+   "file": "content/days/day90.json",
+   "old": "\"ar\": \"فِي آخِرِ يَوْمٍ مِنَ الدَّوْرَةِ أَقَامَ الْأُسْتَاذ كَرِيم حَفْلَةَ تَخَرُّجٍ، وَأَعْطَى كُلَّ طَالِبٍ شَهَادَة. قَالَ فَيْصَل إِنَّهُ سَيُسَافِرُ إِلَى الْأُرْدُنّ. وَهَدَفُ لَيْلَى أَنْ تَقْرَأَ رِوَايَةً كُلَّ شَهْر، وَسَامِي سَيَكْتُبُ قِصَّةً كُلَّ أُسْبُوع. وَنَصَحَهُمُ الْأُسْتَاذُ كَرِيم بِأَنْ يَقْرَؤُوا يَوْمِيًّا وَيَبْحَثُوا عَنْ شَرِيكِ مُحَادَثَة. هٰذِهِ لَيْسَتْ نِهَايَة، بَلْ بِدَايَة.\",\n    \"en\": \"On the last day of the course, Mr Karim held a graduation party and gave every student a certificate. Faisal said that he will travel to Jordan. Layla's goal is to read a novel every month, and Sami will write a story every week. Mr Karim advised them to read daily and to look for a conversation partner. This is not an end, but a beginning.\",\n    \"segs\": [\n      [\n        \"فِي\",\n        \"on, in\"\n      ],\n      [\n        \"آخِرِ\",\n        \"the last (of)\"\n      ],\n      [\n        \"يَوْمٍ\",\n        \"day\"\n      ],\n      [\n        \"مِنَ\",\n        \"of\"\n      ],\n      [\n        \"الدَّوْرَةِ\",\n        \"the course\"\n      ],\n      [\n        \"أَقَامَ\",\n        \"(he) held\"\n      ],\n      [\n        \"الْأُسْتَاذ\",\n        \"the teacher, Mr\"\n      ],\n      [\n        \"كَرِيم\",\n        \"Karim (first name)\",\n        \"name\"\n      ],\n      [\n        \"حَفْلَةَ\",\n        \"party (of)\"\n      ],\n      [\n        \"تَخَرُّجٍ\",\n        \"graduation\"\n      ],\n      [\n        \"وَأَعْطَى\",\n        \"and (he) gave\"\n      ],\n      [\n        \"كُلَّ\",\n        \"every\"\n      ],\n      [\n        \"طَالِبٍ\",\n        \"student\"\n      ],\n      [\n        \"شَهَادَة\",\n        \"a certificate\"\n      ],\n      [\n        \"قَالَ\",\n        \"(he) said\"\n      ],\n      [\n        \"فَيْصَل\",\n        \"Faisal (first name)\",\n        \"name\"\n      ],\n      [\n        \"إِنَّهُ\",\n        \"that he (after qāla)\"\n      ],\n      [\n        \"سَيُسَافِرُ\",\n        \"(he) will travel\"\n      ],\n      [\n        \"إِلَى\",\n        \"to\"\n      ],\n      [\n        \"الْأُرْدُنّ\",\n        \"Jordan (country)\",\n        \"name\"\n      ],\n      [\n        \"وَهَدَفُ\",\n        \"and the goal (of)\"\n      ],\n      [\n        \"لَيْلَى\",\n        \"Layla (first name)\",\n        \"name\"\n      ],\n      [\n        \"أَنْ\",\n        \"to (lit. that)\"\n      ],\n      [\n        \"تَقْرَأَ\",\n        \"she reads (-a after an)\"\n      ],\n      [\n        \"رِوَايَةً\",\n        \"a novel\"\n      ],\n      [\n        \"كُلَّ\",\n        \"every\"\n      ],\n      [\n        \"شَهْر\",\n        \"month\"\n      ],\n      [\n        \"وَسَامِي\",\n        \"and Sami (first name)\",\n        \"name\"\n      ],\n      [\n        \"سَيَكْتُبُ\",\n        \"(he) will write\"\n      ],\n      [\n        \"قِصَّةً\",\n        \"a story\"\n      ],\n      [\n        \"كُلَّ\",\n        \"every\"\n      ],\n      [\n        \"أُسْبُوع\",\n        \"week\"\n      ],\n      [\n        \"وَنَصَحَهُمُ\",\n        \"and (he) advised them\"\n      ],\n      [\n        \"الْأُسْتَاذُ\",\n        \"the teacher, Mr\"\n      ],\n      [\n        \"كَرِيم\",\n        \"Karim (first name)\",\n        \"name\"\n      ],\n      [\n        \"بِأَنْ\",\n        \"to (lit. with that)\"\n      ],\n      [\n        \"يَقْرَؤُوا\",\n        \"they read (after an)\"\n      ],\n      [\n        \"يَوْمِيًّا\",\n        \"daily, every day\"\n      ],\n      [\n        \"وَيَبْحَثُوا\",\n        \"and they look (after an)\"\n      ],\n      [\n        \"عَنْ\",\n        \"for (lit. about)\"\n      ],\n      [\n        \"شَرِيكِ\",\n        \"partner (of)\"\n      ],\n      [\n        \"مُحَادَثَة\",\n        \"conversation\"\n      ],\n      [\n        \"هٰذِهِ\",\n        \"this (f)\"\n      ],\n      [\n        \"لَيْسَتْ\",\n        \"(she) is not\"\n      ],\n      [\n        \"نِهَايَة\",\n        \"an end\"\n      ],\n      [\n        \"بَلْ\",\n        \"but rather\"\n      ],\n      [\n        \"بِدَايَة\",\n        \"a beginning\"\n      ]\n    ]",
+   "new": "\"ar\": \"فِي آخِرِ يَوْمٍ مِنَ الدَّوْرَةِ أَقَامَ الْأُسْتَاذ كَرِيم حَفْلَةَ تَخَرُّجٍ، وَأَعْطَى كُلَّ طَالِبٍ شَهَادَة. قَالَ فَيْصَل إِنَّهُ سَيُسَافِرُ إِلَى الْأُرْدُنّ. وَهَدَفُ لَيْلَى أَنْ تَقْرَأَ رِوَايَةً كُلَّ شَهْر، وَسَامِي سَيَكْتُبُ قِصَّةً كُلَّ أُسْبُوع. وَنَصَحَهُمُ الْأُسْتَاذُ كَرِيم بِأَنْ يَقْرَؤُوا يَوْمِيًّا وَيَبْحَثُوا عَنْ شَرِيكِ مُحَادَثَة. هٰذِهِ لَيْسَتْ نِهَايَةً، بَلْ بِدَايَة.\",\n    \"en\": \"On the last day of the course, Mr Karim held a graduation party and gave every student a certificate. Faisal said that he will travel to Jordan. Layla's goal is to read a novel every month, and Sami will write a story every week. Mr Karim advised them to read daily and to look for a conversation partner. This is not an end, but a beginning.\",\n    \"segs\": [\n      [\n        \"فِي\",\n        \"on, in\"\n      ],\n      [\n        \"آخِرِ\",\n        \"the last (of)\"\n      ],\n      [\n        \"يَوْمٍ\",\n        \"day\"\n      ],\n      [\n        \"مِنَ\",\n        \"of\"\n      ],\n      [\n        \"الدَّوْرَةِ\",\n        \"the course\"\n      ],\n      [\n        \"أَقَامَ\",\n        \"(he) held\"\n      ],\n      [\n        \"الْأُسْتَاذ\",\n        \"the teacher, Mr\"\n      ],\n      [\n        \"كَرِيم\",\n        \"Karim (first name)\",\n        \"name\"\n      ],\n      [\n        \"حَفْلَةَ\",\n        \"party (of)\"\n      ],\n      [\n        \"تَخَرُّجٍ\",\n        \"graduation\"\n      ],\n      [\n        \"وَأَعْطَى\",\n        \"and (he) gave\"\n      ],\n      [\n        \"كُلَّ\",\n        \"every\"\n      ],\n      [\n        \"طَالِبٍ\",\n        \"student\"\n      ],\n      [\n        \"شَهَادَة\",\n        \"a certificate\"\n      ],\n      [\n        \"قَالَ\",\n        \"(he) said\"\n      ],\n      [\n        \"فَيْصَل\",\n        \"Faisal (first name)\",\n        \"name\"\n      ],\n      [\n        \"إِنَّهُ\",\n        \"that he (after qāla)\"\n      ],\n      [\n        \"سَيُسَافِرُ\",\n        \"(he) will travel\"\n      ],\n      [\n        \"إِلَى\",\n        \"to\"\n      ],\n      [\n        \"الْأُرْدُنّ\",\n        \"Jordan (country)\",\n        \"name\"\n      ],\n      [\n        \"وَهَدَفُ\",\n        \"and the goal (of)\"\n      ],\n      [\n        \"لَيْلَى\",\n        \"Layla (first name)\",\n        \"name\"\n      ],\n      [\n        \"أَنْ\",\n        \"to (lit. that)\"\n      ],\n      [\n        \"تَقْرَأَ\",\n        \"she reads (-a after an)\"\n      ],\n      [\n        \"رِوَايَةً\",\n        \"a novel\"\n      ],\n      [\n        \"كُلَّ\",\n        \"every\"\n      ],\n      [\n        \"شَهْر\",\n        \"month\"\n      ],\n      [\n        \"وَسَامِي\",\n        \"and Sami (first name)\",\n        \"name\"\n      ],\n      [\n        \"سَيَكْتُبُ\",\n        \"(he) will write\"\n      ],\n      [\n        \"قِصَّةً\",\n        \"a story\"\n      ],\n      [\n        \"كُلَّ\",\n        \"every\"\n      ],\n      [\n        \"أُسْبُوع\",\n        \"week\"\n      ],\n      [\n        \"وَنَصَحَهُمُ\",\n        \"and (he) advised them\"\n      ],\n      [\n        \"الْأُسْتَاذُ\",\n        \"the teacher, Mr\"\n      ],\n      [\n        \"كَرِيم\",\n        \"Karim (first name)\",\n        \"name\"\n      ],\n      [\n        \"بِأَنْ\",\n        \"to (lit. with that)\"\n      ],\n      [\n        \"يَقْرَؤُوا\",\n        \"they read (after an)\"\n      ],\n      [\n        \"يَوْمِيًّا\",\n        \"daily, every day\"\n      ],\n      [\n        \"وَيَبْحَثُوا\",\n        \"and they look (after an)\"\n      ],\n      [\n        \"عَنْ\",\n        \"for (lit. about)\"\n      ],\n      [\n        \"شَرِيكِ\",\n        \"partner (of)\"\n      ],\n      [\n        \"مُحَادَثَة\",\n        \"conversation\"\n      ],\n      [\n        \"هٰذِهِ\",\n        \"this (f)\"\n      ],\n      [\n        \"لَيْسَتْ\",\n        \"(she) is not\"\n      ],\n      [\n        \"نِهَايَةً\",\n        \"an end\"\n      ],\n      [\n        \"بَلْ\",\n        \"but rather\"\n      ],\n      [\n        \"بِدَايَة\",\n        \"a beginning\"\n      ]\n    ]",
+   "count": 1
+  },
+  {
+   "chunk": "C05",
+   "ids": [
+    "C05-F5"
+   ],
+   "op": "text",
+   "file": "content/days/day84.json",
+   "old": "\"ar\": \"فِي آخِرِ يَوْمٍ مِنَ الْأُسْبُوعِ قَدَّمَتْ مَجْمُوعَةُ سَامِي تَقْدِيمًا عَنْ مَدِينَةٍ خَضْرَاء. قَالَتْ لَيْلَى إِنَّ الْمُشْكِلَةَ هِيَ التَّلَوُّث. وَعَرَضَ سَامِي شَرَائِحَ أُعِدَّتْ عَلَى الْحَاسُوب. وَفِي النِّقَاشِ قَالَ فَيْصَل إِنَّ الطُّرُقَ وَحْدَهَا لَيْسَتِ الْحَلّ. وَقَالَ الْأُسْتَاذ كَرِيم: إِذَا رَاجَعْتُمْ جَيِّدًا، نَجَحْتُمْ فِي الِامْتِحَان.\",\n    \"en\": \"On the last day of the week, Sami's group gave a presentation about a green city. Layla said that the problem is pollution. Sami showed slides that were prepared on the computer. In the debate, Faisal said that roads alone are not the solution. And Mr Karim said: If you revise well, you will pass the exam.\",\n    \"segs\": [\n      [\n        \"فِي\",\n        \"in\"\n      ],\n      [\n        \"آخِرِ\",\n        \"last (of)\"\n      ],\n      [\n        \"يَوْمٍ\",\n        \"day\"\n      ],\n      [\n        \"مِنَ\",\n        \"of ('of the')\"\n      ],\n      [\n        \"الْأُسْبُوعِ\",\n        \"the week\"\n      ],\n      [\n        \"قَدَّمَتْ\",\n        \"(she) presented ('gave')\"\n      ],\n      [\n        \"مَجْمُوعَةُ\",\n        \"group (of)\"\n      ],\n      [\n        \"سَامِي\",\n        \"Sami (first name)\",\n        \"name\"\n      ],\n      [\n        \"تَقْدِيمًا\",\n        \"a presentation\"\n      ],\n      [\n        \"عَنْ\",\n        \"about\"\n      ],\n      [\n        \"مَدِينَةٍ\",\n        \"a city\"\n      ],\n      [\n        \"خَضْرَاء\",\n        \"green (f)\"\n      ],\n      [\n        \"قَالَتْ\",\n        \"(she) said\"\n      ],\n      [\n        \"لَيْلَى\",\n        \"Layla (first name)\",\n        \"name\"\n      ],\n      [\n        \"إِنَّ\",\n        \"that (after qāla)\"\n      ],\n      [\n        \"الْمُشْكِلَةَ\",\n        \"the problem (-a after inna)\"\n      ],\n      [\n        \"هِيَ\",\n        \"she, it ('is')\"\n      ],\n      [\n        \"التَّلَوُّث\",\n        \"the pollution\"\n      ],\n      [\n        \"وَعَرَضَ\",\n        \"and (he) showed\"\n      ],\n      [\n        \"سَامِي\",\n        \"Sami (first name)\",\n        \"name\"\n      ],\n      [\n        \"شَرَائِحَ\",\n        \"slides\"\n      ],\n      [\n        \"أُعِدَّتْ\",\n        \"(they, f) were prepared\"\n      ],\n      [\n        \"عَلَى\",\n        \"on\"\n      ],\n      [\n        \"الْحَاسُوب\",\n        \"the computer\"\n      ],\n      [\n        \"وَفِي\",\n        \"and in\"\n      ],\n      [\n        \"النِّقَاشِ\",\n        \"the debate\"\n      ],\n      [\n        \"قَالَ\",\n        \"(he) said\"\n      ],\n      [\n        \"فَيْصَل\",\n        \"Faisal (first name)\",\n        \"name\"\n      ],\n      [\n        \"إِنَّ\",\n        \"that (after qāla)\"\n      ],\n      [\n        \"الطُّرُقَ\",\n        \"the roads (-a after inna)\"\n      ],\n      [\n        \"وَحْدَهَا\",\n        \"alone ('on their own')\"\n      ],\n      [\n        \"لَيْسَتِ\",\n        \"(she) is not ('are not')\"\n      ],\n      [\n        \"الْحَلّ\",\n        \"the solution\"\n      ],\n      [\n        \"وَقَالَ\",\n        \"and (he) said\"\n      ],\n      [\n        \"الْأُسْتَاذ\",\n        \"the teacher, Mr\"\n      ],\n      [\n        \"كَرِيم\",\n        \"Karim (first name)\",\n        \"name\"\n      ],\n      [\n        \"إِذَا\",\n        \"if\"\n      ],\n      [\n        \"رَاجَعْتُمْ\",\n        \"you (all) revised ('revise')\"\n      ],\n      [\n        \"جَيِّدًا\",\n        \"well\"\n      ],\n      [\n        \"نَجَحْتُمْ\",\n        \"you (all) succeeded ('you will pass': after idhā both verbs can be past)\"\n      ],\n      [\n        \"فِي\",\n        \"in\"\n      ],\n      [\n        \"الِامْتِحَان\",\n        \"the exam\"\n      ]\n    ]",
+   "new": "\"ar\": \"فِي آخِرِ يَوْمٍ مِنَ الْأُسْبُوعِ قَدَّمَتْ مَجْمُوعَةُ سَامِي تَقْدِيمًا عَنْ مَدِينَةٍ خَضْرَاء. قَالَتْ لَيْلَى إِنَّ الْمُشْكِلَةَ هِيَ التَّلَوُّث. وَعَرَضَ سَامِي شَرَائِحَ أُعِدَّتْ عَلَى الْحَاسُوب. وَفِي النِّقَاشِ قَالَ فَيْصَل إِنَّ الطُّرُقَ وَحْدَهَا لَيْسَتِ الْحَلَّ. وَقَالَ الْأُسْتَاذ كَرِيم: إِذَا رَاجَعْتُمْ جَيِّدًا، نَجَحْتُمْ فِي الِامْتِحَان.\",\n    \"en\": \"On the last day of the week, Sami's group gave a presentation about a green city. Layla said that the problem is pollution. Sami showed slides that were prepared on the computer. In the debate, Faisal said that roads alone are not the solution. And Mr Karim said: If you revise well, you will pass the exam.\",\n    \"segs\": [\n      [\n        \"فِي\",\n        \"in\"\n      ],\n      [\n        \"آخِرِ\",\n        \"last (of)\"\n      ],\n      [\n        \"يَوْمٍ\",\n        \"day\"\n      ],\n      [\n        \"مِنَ\",\n        \"of ('of the')\"\n      ],\n      [\n        \"الْأُسْبُوعِ\",\n        \"the week\"\n      ],\n      [\n        \"قَدَّمَتْ\",\n        \"(she) presented ('gave')\"\n      ],\n      [\n        \"مَجْمُوعَةُ\",\n        \"group (of)\"\n      ],\n      [\n        \"سَامِي\",\n        \"Sami (first name)\",\n        \"name\"\n      ],\n      [\n        \"تَقْدِيمًا\",\n        \"a presentation\"\n      ],\n      [\n        \"عَنْ\",\n        \"about\"\n      ],\n      [\n        \"مَدِينَةٍ\",\n        \"a city\"\n      ],\n      [\n        \"خَضْرَاء\",\n        \"green (f)\"\n      ],\n      [\n        \"قَالَتْ\",\n        \"(she) said\"\n      ],\n      [\n        \"لَيْلَى\",\n        \"Layla (first name)\",\n        \"name\"\n      ],\n      [\n        \"إِنَّ\",\n        \"that (after qāla)\"\n      ],\n      [\n        \"الْمُشْكِلَةَ\",\n        \"the problem (-a after inna)\"\n      ],\n      [\n        \"هِيَ\",\n        \"she, it ('is')\"\n      ],\n      [\n        \"التَّلَوُّث\",\n        \"the pollution\"\n      ],\n      [\n        \"وَعَرَضَ\",\n        \"and (he) showed\"\n      ],\n      [\n        \"سَامِي\",\n        \"Sami (first name)\",\n        \"name\"\n      ],\n      [\n        \"شَرَائِحَ\",\n        \"slides\"\n      ],\n      [\n        \"أُعِدَّتْ\",\n        \"(they, f) were prepared\"\n      ],\n      [\n        \"عَلَى\",\n        \"on\"\n      ],\n      [\n        \"الْحَاسُوب\",\n        \"the computer\"\n      ],\n      [\n        \"وَفِي\",\n        \"and in\"\n      ],\n      [\n        \"النِّقَاشِ\",\n        \"the debate\"\n      ],\n      [\n        \"قَالَ\",\n        \"(he) said\"\n      ],\n      [\n        \"فَيْصَل\",\n        \"Faisal (first name)\",\n        \"name\"\n      ],\n      [\n        \"إِنَّ\",\n        \"that (after qāla)\"\n      ],\n      [\n        \"الطُّرُقَ\",\n        \"the roads (-a after inna)\"\n      ],\n      [\n        \"وَحْدَهَا\",\n        \"alone ('on their own')\"\n      ],\n      [\n        \"لَيْسَتِ\",\n        \"(she) is not ('are not')\"\n      ],\n      [\n        \"الْحَلَّ\",\n        \"the solution\"\n      ],\n      [\n        \"وَقَالَ\",\n        \"and (he) said\"\n      ],\n      [\n        \"الْأُسْتَاذ\",\n        \"the teacher, Mr\"\n      ],\n      [\n        \"كَرِيم\",\n        \"Karim (first name)\",\n        \"name\"\n      ],\n      [\n        \"إِذَا\",\n        \"if\"\n      ],\n      [\n        \"رَاجَعْتُمْ\",\n        \"you (all) revised ('revise')\"\n      ],\n      [\n        \"جَيِّدًا\",\n        \"well\"\n      ],\n      [\n        \"نَجَحْتُمْ\",\n        \"you (all) succeeded ('you will pass': after idhā both verbs can be past)\"\n      ],\n      [\n        \"فِي\",\n        \"in\"\n      ],\n      [\n        \"الِامْتِحَان\",\n        \"the exam\"\n      ]\n    ]",
+   "count": 1
+  },
+  {
+   "chunk": "C05",
+   "ids": [
+    "C05-F5"
+   ],
+   "op": "text",
+   "file": "content/days/day84.json",
+   "old": "\"ar\": \"وَأَنَا لَا أُوَافِقُ تَمَامًا. فِي شِيكَاغُو بُنِيَتْ طُرُق كَثِيرَة لِلدَّرَّاجَات، لٰكِنَّ النَّاسَ مَا زَالُوا يُحِبُّونَ سَيَّارَاتِهِمْ. الطُّرُقُ وَحْدَهَا لَيْسَتِ الْحَلّ.\",\n        \"en\": \"And I don't completely agree. In Chicago many bike lanes were built, but people still love their cars. Roads on their own are not the solution.\",\n        \"segs\": [\n          [\n            \"وَأَنَا\",\n            \"and I\"\n          ],\n          [\n            \"لَا\",\n            \"not\"\n          ],\n          [\n            \"أُوَافِقُ\",\n            \"I agree\"\n          ],\n          [\n            \"تَمَامًا\",\n            \"completely\"\n          ],\n          [\n            \"فِي\",\n            \"in\"\n          ],\n          [\n            \"شِيكَاغُو\",\n            \"Chicago (city)\",\n            \"name\"\n          ],\n          [\n            \"بُنِيَتْ\",\n            \"(they, f) were built\"\n          ],\n          [\n            \"طُرُق\",\n            \"roads, lanes\"\n          ],\n          [\n            \"كَثِيرَة\",\n            \"many (f)\"\n          ],\n          [\n            \"لِلدَّرَّاجَات\",\n            \"for bicycles\"\n          ],\n          [\n            \"لٰكِنَّ\",\n            \"but (like inna: the noun after it ends in -a)\"\n          ],\n          [\n            \"النَّاسَ\",\n            \"the people\"\n          ],\n          [\n            \"مَا\",\n            \"not ('still', with zālū)\"\n          ],\n          [\n            \"زَالُوا\",\n            \"(they) stopped ('still', with mā)\"\n          ],\n          [\n            \"يُحِبُّونَ\",\n            \"(they) love\"\n          ],\n          [\n            \"سَيَّارَاتِهِمْ\",\n            \"their cars\"\n          ],\n          [\n            \"الطُّرُقُ\",\n            \"the roads\"\n          ],\n          [\n            \"وَحْدَهَا\",\n            \"alone ('on their own')\"\n          ],\n          [\n            \"لَيْسَتِ\",\n            \"(she) is not ('are not')\"\n          ],\n          [\n            \"الْحَلّ\",\n            \"the solution\"\n          ]\n        ]",
+   "new": "\"ar\": \"وَأَنَا لَا أُوَافِقُ تَمَامًا. فِي شِيكَاغُو بُنِيَتْ طُرُق كَثِيرَة لِلدَّرَّاجَات، لٰكِنَّ النَّاسَ مَا زَالُوا يُحِبُّونَ سَيَّارَاتِهِمْ. الطُّرُقُ وَحْدَهَا لَيْسَتِ الْحَلَّ.\",\n        \"en\": \"And I don't completely agree. In Chicago many bike lanes were built, but people still love their cars. Roads on their own are not the solution.\",\n        \"segs\": [\n          [\n            \"وَأَنَا\",\n            \"and I\"\n          ],\n          [\n            \"لَا\",\n            \"not\"\n          ],\n          [\n            \"أُوَافِقُ\",\n            \"I agree\"\n          ],\n          [\n            \"تَمَامًا\",\n            \"completely\"\n          ],\n          [\n            \"فِي\",\n            \"in\"\n          ],\n          [\n            \"شِيكَاغُو\",\n            \"Chicago (city)\",\n            \"name\"\n          ],\n          [\n            \"بُنِيَتْ\",\n            \"(they, f) were built\"\n          ],\n          [\n            \"طُرُق\",\n            \"roads, lanes\"\n          ],\n          [\n            \"كَثِيرَة\",\n            \"many (f)\"\n          ],\n          [\n            \"لِلدَّرَّاجَات\",\n            \"for bicycles\"\n          ],\n          [\n            \"لٰكِنَّ\",\n            \"but (like inna: the noun after it ends in -a)\"\n          ],\n          [\n            \"النَّاسَ\",\n            \"the people\"\n          ],\n          [\n            \"مَا\",\n            \"not ('still', with zālū)\"\n          ],\n          [\n            \"زَالُوا\",\n            \"(they) stopped ('still', with mā)\"\n          ],\n          [\n            \"يُحِبُّونَ\",\n            \"(they) love\"\n          ],\n          [\n            \"سَيَّارَاتِهِمْ\",\n            \"their cars\"\n          ],\n          [\n            \"الطُّرُقُ\",\n            \"the roads\"\n          ],\n          [\n            \"وَحْدَهَا\",\n            \"alone ('on their own')\"\n          ],\n          [\n            \"لَيْسَتِ\",\n            \"(she) is not ('are not')\"\n          ],\n          [\n            \"الْحَلَّ\",\n            \"the solution\"\n          ]\n        ]",
+   "count": 1
+  },
+  {
+   "chunk": "C07",
+   "ids": [
+    "C07-F7"
+   ],
+   "op": "text",
+   "file": "content/course/vocabulary.json",
+   "old": "\"ar\": \"الطُّرُقُ وَحْدَهَا لَيْسَتِ الْحَلّ.\"",
+   "new": "\"ar\": \"الطُّرُقُ وَحْدَهَا لَيْسَتِ الْحَلَّ.\"",
+   "count": 1
+  },
+  {
+   "chunk": "C05",
+   "ids": [
+    "C05-F5"
+   ],
+   "op": "text",
+   "file": "content/days/day89.json",
+   "old": "\"ar\": \"الْحَمْدُ لِلّٰه، انْتَهَى الِامْتِحَان! الْقِرَاءَةُ كَانَتْ سَهْلَة، لٰكِنَّ الِاسْتِمَاعَ كَانَ أَصْعَبَ مِمَّا تَوَقَّعْتُ. مَاذَا كَتَبْتُمْ فِي السُّؤَالِ الْأَخِير؟\",\n        \"en\": \"Thank God, the exam is over! The reading was easy, but the listening was harder than I expected. What did you write for the last question?\",\n        \"segs\": [\n          [\n            \"الْحَمْدُ\",\n            \"the praise ('thank')\"\n          ],\n          [\n            \"لِلّٰه\",\n            \"to God\"\n          ],\n          [\n            \"انْتَهَى\",\n            \"(he) ended ('is over')\"\n          ],\n          [\n            \"الِامْتِحَان\",\n            \"the exam\"\n          ],\n          [\n            \"الْقِرَاءَةُ\",\n            \"the reading\"\n          ],\n          [\n            \"كَانَتْ\",\n            \"(she) was\"\n          ],\n          [\n            \"سَهْلَة\",\n            \"easy (f)\"\n          ],\n          [\n            \"لٰكِنَّ\",\n            \"but (like inna: the noun after it ends in -a)\"\n          ],\n          [\n            \"الِاسْتِمَاعَ\",\n            \"the listening (-a after lākinna)\"\n          ],\n          [\n            \"كَانَ\",\n            \"(he) was\"\n          ],\n          [\n            \"أَصْعَبَ\",\n            \"harder (-a after kāna)\"\n          ],\n          [\n            \"مِمَّا\",\n            \"than what\"\n          ],\n          [\n            \"تَوَقَّعْتُ\",\n            \"I expected\"\n          ],\n          [\n            \"مَاذَا\",\n            \"what\"\n          ],\n          [\n            \"كَتَبْتُمْ\",\n            \"you (all) wrote\"\n          ],\n          [\n            \"فِي\",\n            \"in ('for')\"\n          ],\n          [\n            \"السُّؤَالِ\",\n            \"the question\"\n          ],\n          [\n            \"الْأَخِير\",\n            \"the last\"\n          ]\n        ]",
+   "new": "\"ar\": \"الْحَمْدُ لِلّٰه، انْتَهَى الِامْتِحَان! الْقِرَاءَةُ كَانَتْ سَهْلَةً، لٰكِنَّ الِاسْتِمَاعَ كَانَ أَصْعَبَ مِمَّا تَوَقَّعْتُ. مَاذَا كَتَبْتُمْ فِي السُّؤَالِ الْأَخِير؟\",\n        \"en\": \"Thank God, the exam is over! The reading was easy, but the listening was harder than I expected. What did you write for the last question?\",\n        \"segs\": [\n          [\n            \"الْحَمْدُ\",\n            \"the praise ('thank')\"\n          ],\n          [\n            \"لِلّٰه\",\n            \"to God\"\n          ],\n          [\n            \"انْتَهَى\",\n            \"(he) ended ('is over')\"\n          ],\n          [\n            \"الِامْتِحَان\",\n            \"the exam\"\n          ],\n          [\n            \"الْقِرَاءَةُ\",\n            \"the reading\"\n          ],\n          [\n            \"كَانَتْ\",\n            \"(she) was\"\n          ],\n          [\n            \"سَهْلَةً\",\n            \"easy (f)\"\n          ],\n          [\n            \"لٰكِنَّ\",\n            \"but (like inna: the noun after it ends in -a)\"\n          ],\n          [\n            \"الِاسْتِمَاعَ\",\n            \"the listening (-a after lākinna)\"\n          ],\n          [\n            \"كَانَ\",\n            \"(he) was\"\n          ],\n          [\n            \"أَصْعَبَ\",\n            \"harder (-a after kāna)\"\n          ],\n          [\n            \"مِمَّا\",\n            \"than what\"\n          ],\n          [\n            \"تَوَقَّعْتُ\",\n            \"I expected\"\n          ],\n          [\n            \"مَاذَا\",\n            \"what\"\n          ],\n          [\n            \"كَتَبْتُمْ\",\n            \"you (all) wrote\"\n          ],\n          [\n            \"فِي\",\n            \"in ('for')\"\n          ],\n          [\n            \"السُّؤَالِ\",\n            \"the question\"\n          ],\n          [\n            \"الْأَخِير\",\n            \"the last\"\n          ]\n        ]",
+   "count": 1
+  },
+  {
+   "chunk": "C09",
+   "ids": [
+    "C09-F6"
+   ],
+   "op": "text",
+   "file": "content/course/scenarios.json",
+   "old": "\"ar\": \"خُذْ قُبَّعَةً وَمَاءً كَثِيرًا، لِأَنَّ الشَّمْس قَوِيَّة هُنَاكَ. وَخُذْ مِعْطَفًا خَفِيفًا لِلْمَسَاء.\",\n          \"en\": \"Take a hat and lots of water, because the sun is strong there. And take a light jacket for the evening.\",\n          \"segs\": [\n            [\n              \"خُذْ\",\n              \"take! (to a man)\"\n            ],\n            [\n              \"قُبَّعَةً\",\n              \"a hat\"\n            ],\n            [\n              \"وَمَاءً\",\n              \"and water\"\n            ],\n            [\n              \"كَثِيرًا\",\n              \"a lot of, much\"\n            ],\n            [\n              \"لِأَنَّ\",\n              \"because\"\n            ],\n            [\n              \"الشَّمْس\",\n              \"the sun\"\n            ],\n            [\n              \"قَوِيَّة\",\n              \"strong (f)\"\n            ],\n            [\n              \"هُنَاكَ\",\n              \"there\"\n            ],\n            [\n              \"وَخُذْ\",\n              \"and take! (to a man)\"\n            ],\n            [\n              \"مِعْطَفًا\",\n              \"a coat, a jacket\"\n            ],\n            [\n              \"خَفِيفًا\",\n              \"light\"\n            ],\n            [\n              \"لِلْمَسَاء\",\n              \"for the evening\"\n            ]\n          ]",
+   "new": "\"ar\": \"خُذْ قُبَّعَةً وَمَاءً كَثِيرًا، لِأَنَّ الشَّمْسَ قَوِيَّة هُنَاكَ. وَخُذْ مِعْطَفًا خَفِيفًا لِلْمَسَاء.\",\n          \"en\": \"Take a hat and lots of water, because the sun is strong there. And take a light jacket for the evening.\",\n          \"segs\": [\n            [\n              \"خُذْ\",\n              \"take! (to a man)\"\n            ],\n            [\n              \"قُبَّعَةً\",\n              \"a hat\"\n            ],\n            [\n              \"وَمَاءً\",\n              \"and water\"\n            ],\n            [\n              \"كَثِيرًا\",\n              \"a lot of, much\"\n            ],\n            [\n              \"لِأَنَّ\",\n              \"because\"\n            ],\n            [\n              \"الشَّمْسَ\",\n              \"the sun\"\n            ],\n            [\n              \"قَوِيَّة\",\n              \"strong (f)\"\n            ],\n            [\n              \"هُنَاكَ\",\n              \"there\"\n            ],\n            [\n              \"وَخُذْ\",\n              \"and take! (to a man)\"\n            ],\n            [\n              \"مِعْطَفًا\",\n              \"a coat, a jacket\"\n            ],\n            [\n              \"خَفِيفًا\",\n              \"light\"\n            ],\n            [\n              \"لِلْمَسَاء\",\n              \"for the evening\"\n            ]\n          ]",
+   "count": 1
+  },
+  {
+   "chunk": "C09",
+   "ids": [
+    "C09-F7"
+   ],
+   "op": "text",
+   "file": "content/course/scenarios.json",
+   "old": "\"ar\": \"الْأُسْبُوعَ الْقَادِم، إِذَا كُنْتِ مُسْتَعِدَّة.\",\n          \"en\": \"Next week, if you're ready.\",\n          \"segs\": [\n            [\n              \"الْأُسْبُوعَ\",\n              \"the week\"\n            ],\n            [\n              \"الْقَادِم\",\n              \"the coming, next\"\n            ],\n            [\n              \"إِذَا\",\n              \"if\"\n            ],\n            [\n              \"كُنْتِ\",\n              \"you were (to a woman) ('you are')\"\n            ],\n            [\n              \"مُسْتَعِدَّة\",\n              \"ready (f)\"\n            ]\n          ]",
+   "new": "\"ar\": \"الْأُسْبُوعَ الْقَادِم، إِذَا كُنْتِ مُسْتَعِدَّةً.\",\n          \"en\": \"Next week, if you're ready.\",\n          \"segs\": [\n            [\n              \"الْأُسْبُوعَ\",\n              \"the week\"\n            ],\n            [\n              \"الْقَادِم\",\n              \"the coming, next\"\n            ],\n            [\n              \"إِذَا\",\n              \"if\"\n            ],\n            [\n              \"كُنْتِ\",\n              \"you were (to a woman) ('you are')\"\n            ],\n            [\n              \"مُسْتَعِدَّةً\",\n              \"ready (f)\"\n            ]\n          ]",
+   "count": 1
+  },
+  {
+   "chunk": "C10",
+   "ids": [
+    "C10-F5"
+   ],
+   "op": "text",
+   "file": "content/course/scenarios.json",
+   "old": "\"ar\": \"هٰذَا مَعْقُول. هَلْ هُنَاكَ جَوْلَة مَعَ مُرْشِد؟ أُفَضِّلُ جَوْلَة بِالْإِنْجِلِيزِيَّة، لِأَنَّ عَرَبِيَّتِي مَا زَالَتْ ضَعِيفَة.\",\n          \"en\": \"That's reasonable. Is there a tour with a guide? I'd prefer a tour in English, because my Arabic is still weak.\",\n          \"segs\": [\n            [\n              \"هٰذَا\",\n              \"this ('that')\"\n            ],\n            [\n              \"مَعْقُول\",\n              \"reasonable\"\n            ],\n            [\n              \"هَلْ\",\n              \"(starts a yes/no question)\"\n            ],\n            [\n              \"هُنَاكَ\",\n              \"there is\"\n            ],\n            [\n              \"جَوْلَة\",\n              \"a tour\"\n            ],\n            [\n              \"مَعَ\",\n              \"with\"\n            ],\n            [\n              \"مُرْشِد\",\n              \"a guide\"\n            ],\n            [\n              \"أُفَضِّلُ\",\n              \"I prefer\"\n            ],\n            [\n              \"جَوْلَة\",\n              \"a tour\"\n            ],\n            [\n              \"بِالْإِنْجِلِيزِيَّة\",\n              \"in English\"\n            ],\n            [\n              \"لِأَنَّ\",\n              \"because\"\n            ],\n            [\n              \"عَرَبِيَّتِي\",\n              \"my Arabic\"\n            ],\n            [\n              \"مَا\",\n              \"not (in 'mā zālat')\"\n            ],\n            [\n              \"زَالَتْ\",\n              \"(she) ceased ('mā zālat': is still)\"\n            ],\n            [\n              \"ضَعِيفَة\",\n              \"weak (f)\"\n            ]\n          ]",
+   "new": "\"ar\": \"هٰذَا مَعْقُول. هَلْ هُنَاكَ جَوْلَة مَعَ مُرْشِد؟ أُفَضِّلُ جَوْلَة بِالْإِنْجِلِيزِيَّة، لِأَنَّ عَرَبِيَّتِي مَا زَالَتْ ضَعِيفَةً.\",\n          \"en\": \"That's reasonable. Is there a tour with a guide? I'd prefer a tour in English, because my Arabic is still weak.\",\n          \"segs\": [\n            [\n              \"هٰذَا\",\n              \"this ('that')\"\n            ],\n            [\n              \"مَعْقُول\",\n              \"reasonable\"\n            ],\n            [\n              \"هَلْ\",\n              \"(starts a yes/no question)\"\n            ],\n            [\n              \"هُنَاكَ\",\n              \"there is\"\n            ],\n            [\n              \"جَوْلَة\",\n              \"a tour\"\n            ],\n            [\n              \"مَعَ\",\n              \"with\"\n            ],\n            [\n              \"مُرْشِد\",\n              \"a guide\"\n            ],\n            [\n              \"أُفَضِّلُ\",\n              \"I prefer\"\n            ],\n            [\n              \"جَوْلَة\",\n              \"a tour\"\n            ],\n            [\n              \"بِالْإِنْجِلِيزِيَّة\",\n              \"in English\"\n            ],\n            [\n              \"لِأَنَّ\",\n              \"because\"\n            ],\n            [\n              \"عَرَبِيَّتِي\",\n              \"my Arabic\"\n            ],\n            [\n              \"مَا\",\n              \"not (in 'mā zālat')\"\n            ],\n            [\n              \"زَالَتْ\",\n              \"(she) ceased ('mā zālat': is still)\"\n            ],\n            [\n              \"ضَعِيفَةً\",\n              \"weak (f)\"\n            ]\n          ]",
+   "count": 1
+  },
+  {
+   "chunk": "LEAD",
+   "ids": [
+    "LEAD-1"
+   ],
+   "op": "text",
+   "file": "content/course/scenarios.json",
+   "old": "\"ar\": \"تَصِلُ الْبِطَاقَةُ بَعْدَ أُسْبُوع، وَسَنُرْسِلُ لَكَ رِسَالَةً عِنْدَمَا تَكُونُ جَاهِزَة.\",\n          \"en\": \"The card arrives in a week, and we'll send you a message when it's ready.\",\n          \"segs\": [\n            [\n              \"تَصِلُ\",\n              \"(she/it) arrives\"\n            ],\n            [\n              \"الْبِطَاقَةُ\",\n              \"the card\"\n            ],\n            [\n              \"بَعْدَ\",\n              \"after ('in' a time)\"\n            ],\n            [\n              \"أُسْبُوع\",\n              \"a week\"\n            ],\n            [\n              \"وَسَنُرْسِلُ\",\n              \"and we will send\"\n            ],\n            [\n              \"لَكَ\",\n              \"to you (to a man)\"\n            ],\n            [\n              \"رِسَالَةً\",\n              \"a message\"\n            ],\n            [\n              \"عِنْدَمَا\",\n              \"when\"\n            ],\n            [\n              \"تَكُونُ\",\n              \"(she/it) is\"\n            ],\n            [\n              \"جَاهِزَة\",\n              \"ready (f)\"\n            ]\n          ]",
+   "new": "\"ar\": \"تَصِلُ الْبِطَاقَةُ بَعْدَ أُسْبُوع، وَسَنُرْسِلُ لَكَ رِسَالَةً عِنْدَمَا تَكُونُ جَاهِزَةً.\",\n          \"en\": \"The card arrives in a week, and we'll send you a message when it's ready.\",\n          \"segs\": [\n            [\n              \"تَصِلُ\",\n              \"(she/it) arrives\"\n            ],\n            [\n              \"الْبِطَاقَةُ\",\n              \"the card\"\n            ],\n            [\n              \"بَعْدَ\",\n              \"after ('in' a time)\"\n            ],\n            [\n              \"أُسْبُوع\",\n              \"a week\"\n            ],\n            [\n              \"وَسَنُرْسِلُ\",\n              \"and we will send\"\n            ],\n            [\n              \"لَكَ\",\n              \"to you (to a man)\"\n            ],\n            [\n              \"رِسَالَةً\",\n              \"a message\"\n            ],\n            [\n              \"عِنْدَمَا\",\n              \"when\"\n            ],\n            [\n              \"تَكُونُ\",\n              \"(she/it) is\"\n            ],\n            [\n              \"جَاهِزَةً\",\n              \"ready (f)\"\n            ]\n          ]",
+   "count": 1
+  },
+  {
+   "chunk": "C09",
+   "ids": [
+    "C09-F6"
+   ],
+   "op": "text",
+   "file": "content/course/roleplays.json",
+   "old": "\"ar\": \"خُذْ قُبَّعَةً وَمَاءً كَثِيرًا، لِأَنَّ الشَّمْس قَوِيَّة هُنَاكَ. وَخُذْ مِعْطَفًا خَفِيفًا لِلْمَسَاء.\",\n     \"en\": \"Take a hat and lots of water, because the sun is strong there. And take a light jacket for the evening.\",\n     \"segs\": [\n      [\n       \"خُذْ\",\n       \"take! (to a man)\"\n      ],\n      [\n       \"قُبَّعَةً\",\n       \"a hat\"\n      ],\n      [\n       \"وَمَاءً\",\n       \"and water\"\n      ],\n      [\n       \"كَثِيرًا\",\n       \"a lot of, much\"\n      ],\n      [\n       \"لِأَنَّ\",\n       \"because\"\n      ],\n      [\n       \"الشَّمْس\",\n       \"the sun\"\n      ],\n      [\n       \"قَوِيَّة\",\n       \"strong (f)\"\n      ],\n      [\n       \"هُنَاكَ\",\n       \"there\"\n      ],\n      [\n       \"وَخُذْ\",\n       \"and take! (to a man)\"\n      ],\n      [\n       \"مِعْطَفًا\",\n       \"a coat, a jacket\"\n      ],\n      [\n       \"خَفِيفًا\",\n       \"light\"\n      ],\n      [\n       \"لِلْمَسَاء\",\n       \"for the evening\"\n      ]\n     ]",
+   "new": "\"ar\": \"خُذْ قُبَّعَةً وَمَاءً كَثِيرًا، لِأَنَّ الشَّمْسَ قَوِيَّة هُنَاكَ. وَخُذْ مِعْطَفًا خَفِيفًا لِلْمَسَاء.\",\n     \"en\": \"Take a hat and lots of water, because the sun is strong there. And take a light jacket for the evening.\",\n     \"segs\": [\n      [\n       \"خُذْ\",\n       \"take! (to a man)\"\n      ],\n      [\n       \"قُبَّعَةً\",\n       \"a hat\"\n      ],\n      [\n       \"وَمَاءً\",\n       \"and water\"\n      ],\n      [\n       \"كَثِيرًا\",\n       \"a lot of, much\"\n      ],\n      [\n       \"لِأَنَّ\",\n       \"because\"\n      ],\n      [\n       \"الشَّمْسَ\",\n       \"the sun\"\n      ],\n      [\n       \"قَوِيَّة\",\n       \"strong (f)\"\n      ],\n      [\n       \"هُنَاكَ\",\n       \"there\"\n      ],\n      [\n       \"وَخُذْ\",\n       \"and take! (to a man)\"\n      ],\n      [\n       \"مِعْطَفًا\",\n       \"a coat, a jacket\"\n      ],\n      [\n       \"خَفِيفًا\",\n       \"light\"\n      ],\n      [\n       \"لِلْمَسَاء\",\n       \"for the evening\"\n      ]\n     ]",
+   "count": 1
+  },
+  {
+   "chunk": "C09",
+   "ids": [
+    "C09-F7"
+   ],
+   "op": "text",
+   "file": "content/course/roleplays.json",
+   "old": "\"ar\": \"الْأُسْبُوعَ الْقَادِم، إِذَا كُنْتِ مُسْتَعِدَّة.\",\n     \"en\": \"Next week, if you're ready.\",\n     \"segs\": [\n      [\n       \"الْأُسْبُوعَ\",\n       \"the week\"\n      ],\n      [\n       \"الْقَادِم\",\n       \"the coming, next\"\n      ],\n      [\n       \"إِذَا\",\n       \"if\"\n      ],\n      [\n       \"كُنْتِ\",\n       \"you were (to a woman) ('you are')\"\n      ],\n      [\n       \"مُسْتَعِدَّة\",\n       \"ready (f)\"\n      ]\n     ]",
+   "new": "\"ar\": \"الْأُسْبُوعَ الْقَادِم، إِذَا كُنْتِ مُسْتَعِدَّةً.\",\n     \"en\": \"Next week, if you're ready.\",\n     \"segs\": [\n      [\n       \"الْأُسْبُوعَ\",\n       \"the week\"\n      ],\n      [\n       \"الْقَادِم\",\n       \"the coming, next\"\n      ],\n      [\n       \"إِذَا\",\n       \"if\"\n      ],\n      [\n       \"كُنْتِ\",\n       \"you were (to a woman) ('you are')\"\n      ],\n      [\n       \"مُسْتَعِدَّةً\",\n       \"ready (f)\"\n      ]\n     ]",
+   "count": 1
+  },
+  {
+   "chunk": "C10",
+   "ids": [
+    "C10-F5"
+   ],
+   "op": "text",
+   "file": "content/course/roleplays.json",
+   "old": "\"ar\": \"هٰذَا مَعْقُول. هَلْ هُنَاكَ جَوْلَة مَعَ مُرْشِد؟ أُفَضِّلُ جَوْلَة بِالْإِنْجِلِيزِيَّة، لِأَنَّ عَرَبِيَّتِي مَا زَالَتْ ضَعِيفَة.\",\n      \"en\": \"That's reasonable. Is there a tour with a guide? I'd prefer a tour in English, because my Arabic is still weak.\",\n      \"segs\": [\n       [\n        \"هٰذَا\",\n        \"this ('that')\"\n       ],\n       [\n        \"مَعْقُول\",\n        \"reasonable\"\n       ],\n       [\n        \"هَلْ\",\n        \"(starts a yes/no question)\"\n       ],\n       [\n        \"هُنَاكَ\",\n        \"there is\"\n       ],\n       [\n        \"جَوْلَة\",\n        \"a tour\"\n       ],\n       [\n        \"مَعَ\",\n        \"with\"\n       ],\n       [\n        \"مُرْشِد\",\n        \"a guide\"\n       ],\n       [\n        \"أُفَضِّلُ\",\n        \"I prefer\"\n       ],\n       [\n        \"جَوْلَة\",\n        \"a tour\"\n       ],\n       [\n        \"بِالْإِنْجِلِيزِيَّة\",\n        \"in English\"\n       ],\n       [\n        \"لِأَنَّ\",\n        \"because\"\n       ],\n       [\n        \"عَرَبِيَّتِي\",\n        \"my Arabic\"\n       ],\n       [\n        \"مَا\",\n        \"not (in 'mā zālat')\"\n       ],\n       [\n        \"زَالَتْ\",\n        \"(she) ceased ('mā zālat': is still)\"\n       ],\n       [\n        \"ضَعِيفَة\",\n        \"weak (f)\"\n       ]\n      ]",
+   "new": "\"ar\": \"هٰذَا مَعْقُول. هَلْ هُنَاكَ جَوْلَة مَعَ مُرْشِد؟ أُفَضِّلُ جَوْلَة بِالْإِنْجِلِيزِيَّة، لِأَنَّ عَرَبِيَّتِي مَا زَالَتْ ضَعِيفَةً.\",\n      \"en\": \"That's reasonable. Is there a tour with a guide? I'd prefer a tour in English, because my Arabic is still weak.\",\n      \"segs\": [\n       [\n        \"هٰذَا\",\n        \"this ('that')\"\n       ],\n       [\n        \"مَعْقُول\",\n        \"reasonable\"\n       ],\n       [\n        \"هَلْ\",\n        \"(starts a yes/no question)\"\n       ],\n       [\n        \"هُنَاكَ\",\n        \"there is\"\n       ],\n       [\n        \"جَوْلَة\",\n        \"a tour\"\n       ],\n       [\n        \"مَعَ\",\n        \"with\"\n       ],\n       [\n        \"مُرْشِد\",\n        \"a guide\"\n       ],\n       [\n        \"أُفَضِّلُ\",\n        \"I prefer\"\n       ],\n       [\n        \"جَوْلَة\",\n        \"a tour\"\n       ],\n       [\n        \"بِالْإِنْجِلِيزِيَّة\",\n        \"in English\"\n       ],\n       [\n        \"لِأَنَّ\",\n        \"because\"\n       ],\n       [\n        \"عَرَبِيَّتِي\",\n        \"my Arabic\"\n       ],\n       [\n        \"مَا\",\n        \"not (in 'mā zālat')\"\n       ],\n       [\n        \"زَالَتْ\",\n        \"(she) ceased ('mā zālat': is still)\"\n       ],\n       [\n        \"ضَعِيفَةً\",\n        \"weak (f)\"\n       ]\n      ]",
+   "count": 1
+  },
+  {
+   "chunk": "LEAD",
+   "ids": [
+    "LEAD-1"
+   ],
+   "op": "text",
+   "file": "content/course/roleplays.json",
+   "old": "\"ar\": \"تَصِلُ الْبِطَاقَةُ بَعْدَ أُسْبُوع، وَسَنُرْسِلُ لَكَ رِسَالَةً عِنْدَمَا تَكُونُ جَاهِزَة.\",\n     \"en\": \"The card arrives in a week, and we'll send you a message when it's ready.\",\n     \"segs\": [\n      [\n       \"تَصِلُ\",\n       \"(she/it) arrives\"\n      ],\n      [\n       \"الْبِطَاقَةُ\",\n       \"the card\"\n      ],\n      [\n       \"بَعْدَ\",\n       \"after ('in' a time)\"\n      ],\n      [\n       \"أُسْبُوع\",\n       \"a week\"\n      ],\n      [\n       \"وَسَنُرْسِلُ\",\n       \"and we will send\"\n      ],\n      [\n       \"لَكَ\",\n       \"to you (to a man)\"\n      ],\n      [\n       \"رِسَالَةً\",\n       \"a message\"\n      ],\n      [\n       \"عِنْدَمَا\",\n       \"when\"\n      ],\n      [\n       \"تَكُونُ\",\n       \"(she/it) is\"\n      ],\n      [\n       \"جَاهِزَة\",\n       \"ready (f)\"\n      ]\n     ]",
+   "new": "\"ar\": \"تَصِلُ الْبِطَاقَةُ بَعْدَ أُسْبُوع، وَسَنُرْسِلُ لَكَ رِسَالَةً عِنْدَمَا تَكُونُ جَاهِزَةً.\",\n     \"en\": \"The card arrives in a week, and we'll send you a message when it's ready.\",\n     \"segs\": [\n      [\n       \"تَصِلُ\",\n       \"(she/it) arrives\"\n      ],\n      [\n       \"الْبِطَاقَةُ\",\n       \"the card\"\n      ],\n      [\n       \"بَعْدَ\",\n       \"after ('in' a time)\"\n      ],\n      [\n       \"أُسْبُوع\",\n       \"a week\"\n      ],\n      [\n       \"وَسَنُرْسِلُ\",\n       \"and we will send\"\n      ],\n      [\n       \"لَكَ\",\n       \"to you (to a man)\"\n      ],\n      [\n       \"رِسَالَةً\",\n       \"a message\"\n      ],\n      [\n       \"عِنْدَمَا\",\n       \"when\"\n      ],\n      [\n       \"تَكُونُ\",\n       \"(she/it) is\"\n      ],\n      [\n       \"جَاهِزَةً\",\n       \"ready (f)\"\n      ]\n     ]",
+   "count": 1
+  },
+  {
+   "chunk": "C10",
+   "ids": [
+    "C10-F5"
+   ],
+   "op": "text",
+   "file": "content/course/roleplays.json",
+   "old": ": عَرَبِيَّتِي مَا زَالَتْ ضَعِيفَة.\"",
+   "new": ": عَرَبِيَّتِي مَا زَالَتْ ضَعِيفَةً.\"",
+   "count": 1
+  },
+  {
+   "chunk": "LEAD",
+   "ids": [
+    "LEAD-1"
+   ],
+   "op": "text",
+   "file": "content/days/day84.json",
+   "old": "\"ar\": \"وَالْآنَ الْحَلّ. انْظُرُوا إِلَى هٰذِهِ الشَّرِيحَة: إِذَا اسْتَعْمَلْنَا الْحَافِلَةَ وَالدَّرَّاجَةَ، قَلَّ التَّلَوُّثُ كَثِيرًا. وَإِذَا زَرَعْنَا الْأَشْجَار، صَارَ الْهَوَاءُ أَنْظَف.\",\n        \"en\": \"And now the solution. Look at this slide: if we use the bus and the bicycle, pollution goes down a lot. And if we plant trees, the air gets cleaner.\",\n        \"segs\": [\n          [\n            \"وَالْآنَ\",\n            \"and now\"\n          ],\n          [\n            \"الْحَلّ\",\n            \"the solution\"\n          ],\n          [\n            \"انْظُرُوا\",\n            \"look! (to a group)\"\n          ],\n          [\n            \"إِلَى\",\n            \"at, to\"\n          ],\n          [\n            \"هٰذِهِ\",\n            \"this (f)\"\n          ],\n          [\n            \"الشَّرِيحَة\",\n            \"the slide\"\n          ],\n          [\n            \"إِذَا\",\n            \"if\"\n          ],\n          [\n            \"اسْتَعْمَلْنَا\",\n            \"we used ('we use')\"\n          ],\n          [\n            \"الْحَافِلَةَ\",\n            \"the bus\"\n          ],\n          [\n            \"وَالدَّرَّاجَةَ\",\n            \"and the bicycle\"\n          ],\n          [\n            \"قَلَّ\",\n            \"(it) became less ('goes down')\"\n          ],\n          [\n            \"التَّلَوُّثُ\",\n            \"the pollution\"\n          ],\n          [\n            \"كَثِيرًا\",\n            \"a lot, much\"\n          ],\n          [\n            \"وَإِذَا\",\n            \"and if\"\n          ],\n          [\n            \"زَرَعْنَا\",\n            \"we planted ('we plant')\"\n          ],\n          [\n            \"الْأَشْجَار\",\n            \"the trees\"\n          ],\n          [\n            \"صَارَ\",\n            \"(it) became ('gets')\"\n          ],\n          [\n            \"الْهَوَاءُ\",\n            \"the air\"\n          ],\n          [\n            \"أَنْظَف\",\n            \"cleaner\"\n          ]\n        ]",
+   "new": "\"ar\": \"وَالْآنَ الْحَلّ. انْظُرُوا إِلَى هٰذِهِ الشَّرِيحَة: إِذَا اسْتَعْمَلْنَا الْحَافِلَةَ وَالدَّرَّاجَةَ، قَلَّ التَّلَوُّثُ كَثِيرًا. وَإِذَا زَرَعْنَا الْأَشْجَار، صَارَ الْهَوَاءُ أَنْظَفَ.\",\n        \"en\": \"And now the solution. Look at this slide: if we use the bus and the bicycle, pollution goes down a lot. And if we plant trees, the air gets cleaner.\",\n        \"segs\": [\n          [\n            \"وَالْآنَ\",\n            \"and now\"\n          ],\n          [\n            \"الْحَلّ\",\n            \"the solution\"\n          ],\n          [\n            \"انْظُرُوا\",\n            \"look! (to a group)\"\n          ],\n          [\n            \"إِلَى\",\n            \"at, to\"\n          ],\n          [\n            \"هٰذِهِ\",\n            \"this (f)\"\n          ],\n          [\n            \"الشَّرِيحَة\",\n            \"the slide\"\n          ],\n          [\n            \"إِذَا\",\n            \"if\"\n          ],\n          [\n            \"اسْتَعْمَلْنَا\",\n            \"we used ('we use')\"\n          ],\n          [\n            \"الْحَافِلَةَ\",\n            \"the bus\"\n          ],\n          [\n            \"وَالدَّرَّاجَةَ\",\n            \"and the bicycle\"\n          ],\n          [\n            \"قَلَّ\",\n            \"(it) became less ('goes down')\"\n          ],\n          [\n            \"التَّلَوُّثُ\",\n            \"the pollution\"\n          ],\n          [\n            \"كَثِيرًا\",\n            \"a lot, much\"\n          ],\n          [\n            \"وَإِذَا\",\n            \"and if\"\n          ],\n          [\n            \"زَرَعْنَا\",\n            \"we planted ('we plant')\"\n          ],\n          [\n            \"الْأَشْجَار\",\n            \"the trees\"\n          ],\n          [\n            \"صَارَ\",\n            \"(it) became ('gets')\"\n          ],\n          [\n            \"الْهَوَاءُ\",\n            \"the air\"\n          ],\n          [\n            \"أَنْظَفَ\",\n            \"cleaner\"\n          ]\n        ]",
+   "count": 1
+  },
+  {
+   "chunk": "LEAD",
+   "ids": [
+    "LEAD-1"
+   ],
+   "op": "text",
+   "file": "content/days/day16.json",
+   "old": "\"ar\": \"شَاي سَاخِن الْآن؟ لٰكِنَّ الْجَوّ حَارّ جِدًّا يَا سَامِي!\", \"en\": \"Hot tea now? But the weather is so hot, Sami!\",\n        \"segs\": [[\"شَاي\", \"tea\"], [\"سَاخِن\", \"hot\"], [\"الْآن\", \"now\"], [\"لٰكِنَّ\", \"but\"], [\"الْجَوّ\", \"the weather\"], [\"حَارّ\", \"hot (weather)\"], [\"جِدًّا\", \"very\"], [\"يَا\", \"O (calling someone)\"], [\"سَامِي\", \"Sami (first name)\", \"name\"]]",
+   "new": "\"ar\": \"شَاي سَاخِن الْآن؟ لٰكِنَّ الْجَوَّ حَارّ جِدًّا يَا سَامِي!\", \"en\": \"Hot tea now? But the weather is so hot, Sami!\",\n        \"segs\": [[\"شَاي\", \"tea\"], [\"سَاخِن\", \"hot\"], [\"الْآن\", \"now\"], [\"لٰكِنَّ\", \"but\"], [\"الْجَوَّ\", \"the weather\"], [\"حَارّ\", \"hot (weather)\"], [\"جِدًّا\", \"very\"], [\"يَا\", \"O (calling someone)\"], [\"سَامِي\", \"Sami (first name)\", \"name\"]]",
+   "count": 1
+  },
+  {
+   "chunk": "LEAD",
+   "ids": [
+    "LEAD-1"
+   ],
+   "op": "text",
+   "file": "content/days/day48.json",
+   "old": "\"ar\": \"أَعْرِفُ، فَابْنِي سَامِي مِثْلُكَ! لٰكِنَّ الْجِسْم يَحْتَاجُ إِلَى الرَّاحَة وَالنَّوْم لِيَتَعَافَى.\",\n        \"en\": \"I know, because my son Sami is just like you! But the body needs rest and sleep to get well.\",\n        \"segs\": [\n          [\n            \"أَعْرِفُ\",\n            \"I know\"\n          ],\n          [\n            \"فَابْنِي\",\n            \"since my son\"\n          ],\n          [\n            \"سَامِي\",\n            \"Sami (first name)\",\n            \"name\"\n          ],\n          [\n            \"مِثْلُكَ\",\n            \"like you (to a man)\"\n          ],\n          [\n            \"لٰكِنَّ\",\n            \"but\"\n          ],\n          [\n            \"الْجِسْم\",\n            \"the body\"\n          ],\n          [\n            \"يَحْتَاجُ\",\n            \"needs\"\n          ],\n          [\n            \"إِلَى\",\n            \"to (after 'need')\"\n          ],\n          [\n            \"الرَّاحَة\",\n            \"rest\"\n          ],\n          [\n            \"وَالنَّوْم\",\n            \"and sleep\"\n          ],\n          [\n            \"لِيَتَعَافَى\",\n            \"to recover (so that it recovers)\"\n          ]\n        ]",
+   "new": "\"ar\": \"أَعْرِفُ، فَابْنِي سَامِي مِثْلُكَ! لٰكِنَّ الْجِسْمَ يَحْتَاجُ إِلَى الرَّاحَة وَالنَّوْم لِيَتَعَافَى.\",\n        \"en\": \"I know, because my son Sami is just like you! But the body needs rest and sleep to get well.\",\n        \"segs\": [\n          [\n            \"أَعْرِفُ\",\n            \"I know\"\n          ],\n          [\n            \"فَابْنِي\",\n            \"since my son\"\n          ],\n          [\n            \"سَامِي\",\n            \"Sami (first name)\",\n            \"name\"\n          ],\n          [\n            \"مِثْلُكَ\",\n            \"like you (to a man)\"\n          ],\n          [\n            \"لٰكِنَّ\",\n            \"but\"\n          ],\n          [\n            \"الْجِسْمَ\",\n            \"the body\"\n          ],\n          [\n            \"يَحْتَاجُ\",\n            \"needs\"\n          ],\n          [\n            \"إِلَى\",\n            \"to (after 'need')\"\n          ],\n          [\n            \"الرَّاحَة\",\n            \"rest\"\n          ],\n          [\n            \"وَالنَّوْم\",\n            \"and sleep\"\n          ],\n          [\n            \"لِيَتَعَافَى\",\n            \"to recover (so that it recovers)\"\n          ]\n        ]",
+   "count": 1
+  },
+  {
+   "chunk": "LEAD",
+   "ids": [
+    "LEAD-1"
+   ],
+   "op": "text",
+   "file": "content/days/day50.json",
+   "old": "\"ar\": \"سَتُحِبُّهَا كَثِيرًا! اِذْهَبَا مُبَكِّرًا، لِأَنَّ الْمَكَان سَيَكُونُ مُزْدَحِمًا لَاحِقًا.\", \"en\": \"You'll love them! Go early, you two, because the place will be crowded later.\",\n        \"segs\": [[\"سَتُحِبُّهَا\", \"you will love them (to a man)\"], [\"كَثِيرًا\", \"a lot, much\"], [\"اِذْهَبَا\", \"go! (to two people)\"], [\"مُبَكِّرًا\", \"early\"], [\"لِأَنَّ\", \"because\"], [\"الْمَكَان\", \"the place\"], [\"سَيَكُونُ\", \"it will be\"], [\"مُزْدَحِمًا\", \"crowded (after 'be')\"], [\"لَاحِقًا\", \"later\"]]",
+   "new": "\"ar\": \"سَتُحِبُّهَا كَثِيرًا! اِذْهَبَا مُبَكِّرًا، لِأَنَّ الْمَكَانَ سَيَكُونُ مُزْدَحِمًا لَاحِقًا.\", \"en\": \"You'll love them! Go early, you two, because the place will be crowded later.\",\n        \"segs\": [[\"سَتُحِبُّهَا\", \"you will love them (to a man)\"], [\"كَثِيرًا\", \"a lot, much\"], [\"اِذْهَبَا\", \"go! (to two people)\"], [\"مُبَكِّرًا\", \"early\"], [\"لِأَنَّ\", \"because\"], [\"الْمَكَانَ\", \"the place\"], [\"سَيَكُونُ\", \"it will be\"], [\"مُزْدَحِمًا\", \"crowded (after 'be')\"], [\"لَاحِقًا\", \"later\"]]",
+   "count": 1
+  },
+  {
+   "chunk": "C03",
+   "ids": [
+    "C03-F3"
+   ],
+   "op": "text",
+   "file": "content/days/day61.json",
+   "old": "\"ar\": \"أَكَلَ فَيْصَل وَلَيْلَى الْغَدَاء فِي بَيْتِ يُوسُف. بَيْتُ يُوسُف عَلَى جَبَل، وَالْجَوّ هُنَاكَ أَبْرَدُ مِنَ الْقَاهِرَة. عَمَّان أَصْغَرُ مِنَ الْقَاهِرَة وَأَهْدَأُ مِنْهَا، لٰكِنَّ الْحَيَاةَ فِيهَا أَغْلَى. فَيْصَل يَقُولُ: الْمَنْسَف أَطْيَبُ مِنَ الْكُشَرِي!\", \"en\": \"Faisal and Layla had lunch at Yusuf's house. Yusuf's house is on a hill, and the weather there is colder than in Cairo. Amman is smaller and quieter than Cairo, but life there is more expensive. Faisal says: mansaf is tastier than koshari!\",\n    \"segs\": [[\"أَكَلَ\", \"(he) ate\"], [\"فَيْصَل\", \"Faisal (first name)\", \"name\"], [\"وَلَيْلَى\", \"and Layla (first name)\", \"name\"], [\"الْغَدَاء\", \"the lunch\"], [\"فِي\", \"in, at\"], [\"بَيْتِ\", \"house (of)\"], [\"يُوسُف\", \"Yusuf (first name)\", \"name\"], [\"بَيْتُ\", \"house (of)\"], [\"يُوسُف\", \"Yusuf (first name)\", \"name\"], [\"عَلَى\", \"on\"], [\"جَبَل\", \"mountain, hill\"], [\"وَالْجَوّ\", \"and the weather\"], [\"هُنَاكَ\", \"there\"], [\"أَبْرَدُ\", \"colder\"], [\"مِنَ\", \"than\"], [\"الْقَاهِرَة\", \"Cairo (capital of Egypt)\", \"name\"], [\"عَمَّان\", \"Amman (capital of Jordan)\", \"name\"], [\"أَصْغَرُ\", \"smaller\"], [\"مِنَ\", \"than\"], [\"الْقَاهِرَة\", \"Cairo (capital of Egypt)\", \"name\"], [\"وَأَهْدَأُ\", \"and quieter\"], [\"مِنْهَا\", \"than it (f)\"], [\"لٰكِنَّ\", \"but\"], [\"الْحَيَاةَ\", \"the life\"], [\"فِيهَا\", \"in it (f)\"], [\"أَغْلَى\", \"more expensive\"], [\"فَيْصَل\", \"Faisal (first name)\", \"name\"], [\"يَقُولُ\", \"he says\"], [\"الْمَنْسَف\", \"the mansaf\"], [\"أَطْيَبُ\", \"tastier, better\"], [\"مِنَ\", \"than\"], [\"الْكُشَرِي\", \"the koshari\"]]",
+   "new": "\"ar\": \"أَكَلَ فَيْصَل وَلَيْلَى الْغَدَاء فِي بَيْتِ يُوسُف. بَيْتُ يُوسُف عَلَى جَبَل، وَالْجَوّ هُنَاكَ أَبْرَدُ مِنَ الْقَاهِرَة. عَمَّان أَصْغَرُ مِنَ الْقَاهِرَة وَأَهْدَأُ مِنْهَا، لٰكِنَّ الْحَيَاةَ فِيهَا أَغْلَى. فَيْصَل يَقُولُ: الْمَنْسَف أَطْيَبُ مِنَ الْكُشَرِي!\", \"en\": \"Faisal and Layla had lunch at Yusuf's house. Yusuf's house is on a hill, and the weather there is colder than in Cairo. Amman is smaller and quieter than Cairo, but life there is more expensive. Faisal says: mansaf is tastier than koshari!\",\n    \"segs\": [[\"أَكَلَ\", \"(they) ate (verb first: singular)\"], [\"فَيْصَل\", \"Faisal (first name)\", \"name\"], [\"وَلَيْلَى\", \"and Layla (first name)\", \"name\"], [\"الْغَدَاء\", \"the lunch\"], [\"فِي\", \"in, at\"], [\"بَيْتِ\", \"house (of)\"], [\"يُوسُف\", \"Yusuf (first name)\", \"name\"], [\"بَيْتُ\", \"house (of)\"], [\"يُوسُف\", \"Yusuf (first name)\", \"name\"], [\"عَلَى\", \"on\"], [\"جَبَل\", \"mountain, hill\"], [\"وَالْجَوّ\", \"and the weather\"], [\"هُنَاكَ\", \"there\"], [\"أَبْرَدُ\", \"colder\"], [\"مِنَ\", \"than\"], [\"الْقَاهِرَة\", \"Cairo (capital of Egypt)\", \"name\"], [\"عَمَّان\", \"Amman (capital of Jordan)\", \"name\"], [\"أَصْغَرُ\", \"smaller\"], [\"مِنَ\", \"than\"], [\"الْقَاهِرَة\", \"Cairo (capital of Egypt)\", \"name\"], [\"وَأَهْدَأُ\", \"and quieter\"], [\"مِنْهَا\", \"than it (f)\"], [\"لٰكِنَّ\", \"but\"], [\"الْحَيَاةَ\", \"the life\"], [\"فِيهَا\", \"in it (f)\"], [\"أَغْلَى\", \"more expensive\"], [\"فَيْصَل\", \"Faisal (first name)\", \"name\"], [\"يَقُولُ\", \"he says\"], [\"الْمَنْسَف\", \"the mansaf\"], [\"أَطْيَبُ\", \"tastier, better\"], [\"مِنَ\", \"than\"], [\"الْكُشَرِي\", \"the koshari\"]]",
+   "count": 1
+  },
+  {
+   "chunk": "C03",
+   "ids": [
+    "C03-F3"
+   ],
+   "op": "text",
+   "file": "content/days/day62.json",
+   "old": "\"ar\": \"زَارَ فَيْصَل وَلَيْلَى جَبَلَ الْقَلْعَة مَعَ يُوسُف. هُوَ مِنْ أَعْلَى الْجِبَال فِي عَمَّان، وَأَقْدَمُ مَكَان فِي الْمَدِينَة. مِنْ هُنَاكَ شَاهَدُوا الْمُدَرَّج الرُّومَانِيّ، وَهُوَ مِنْ أَكْبَرِ الْمَسَارِح فِي الْأُرْدُنّ. فِي رَأْيِ يُوسُف، وَادِي رَمّ أَجْمَلُ مَكَان فِي الْأُرْدُنّ.\", \"en\": \"Faisal and Layla visited the Citadel hill with Yusuf. It is one of the highest hills in Amman, and the oldest place in the city. From there they saw the Roman Theatre, one of the biggest theatres in Jordan. In Yusuf's opinion, Wadi Rum is the most beautiful place in Jordan.\",\n    \"segs\": [[\"زَارَ\", \"(he) visited\"], [\"فَيْصَل\", \"Faisal (first name)\", \"name\"], [\"وَلَيْلَى\", \"and Layla (first name)\", \"name\"], [\"جَبَلَ\", \"mountain, hill (of)\"], [\"الْقَلْعَة\", \"the citadel ('the Citadel hill')\"], [\"مَعَ\", \"with\"], [\"يُوسُف\", \"Yusuf (first name)\", \"name\"], [\"هُوَ\", \"it (m)\"], [\"مِنْ\", \"of, among\"], [\"أَعْلَى\", \"the highest (of)\"], [\"الْجِبَال\", \"the mountains, the hills\"], [\"فِي\", \"in\"], [\"عَمَّان\", \"Amman (capital of Jordan)\", \"name\"], [\"وَأَقْدَمُ\", \"and the oldest (before a noun)\"], [\"مَكَان\", \"place\"], [\"فِي\", \"in\"], [\"الْمَدِينَة\", \"the city\"], [\"مِنْ\", \"from\"], [\"هُنَاكَ\", \"there\"], [\"شَاهَدُوا\", \"they saw\"], [\"الْمُدَرَّج\", \"the amphitheatre\"], [\"الرُّومَانِيّ\", \"the Roman\"], [\"وَهُوَ\", \"and it (m)\"], [\"مِنْ\", \"of, among\"], [\"أَكْبَرِ\", \"the biggest (of)\"], [\"الْمَسَارِح\", \"the theatres\"], [\"فِي\", \"in\"], [\"الْأُرْدُنّ\", \"Jordan (country)\", \"name\"], [\"فِي\", \"in\"], [\"رَأْيِ\", \"opinion (of)\"], [\"يُوسُف\", \"Yusuf (first name)\", \"name\"], [\"وَادِي\", \"Wadi (valley): part of 'Wadi Rum', a desert in Jordan\", \"name\"], [\"رَمّ\", \"Rum: part of 'Wadi Rum'\", \"name\"], [\"أَجْمَلُ\", \"the most beautiful (before a noun)\"], [\"مَكَان\", \"place\"], [\"فِي\", \"in\"], [\"الْأُرْدُنّ\", \"Jordan (country)\", \"name\"]]",
+   "new": "\"ar\": \"زَارَ فَيْصَل وَلَيْلَى جَبَلَ الْقَلْعَة مَعَ يُوسُف. هُوَ مِنْ أَعْلَى الْجِبَال فِي عَمَّان، وَأَقْدَمُ مَكَان فِي الْمَدِينَة. مِنْ هُنَاكَ شَاهَدُوا الْمُدَرَّج الرُّومَانِيّ، وَهُوَ مِنْ أَكْبَرِ الْمَسَارِح فِي الْأُرْدُنّ. فِي رَأْيِ يُوسُف، وَادِي رَمّ أَجْمَلُ مَكَان فِي الْأُرْدُنّ.\", \"en\": \"Faisal and Layla visited the Citadel hill with Yusuf. It is one of the highest hills in Amman, and the oldest place in the city. From there they saw the Roman Theatre, one of the biggest theatres in Jordan. In Yusuf's opinion, Wadi Rum is the most beautiful place in Jordan.\",\n    \"segs\": [[\"زَارَ\", \"(they) visited (verb first: singular)\"], [\"فَيْصَل\", \"Faisal (first name)\", \"name\"], [\"وَلَيْلَى\", \"and Layla (first name)\", \"name\"], [\"جَبَلَ\", \"mountain, hill (of)\"], [\"الْقَلْعَة\", \"the citadel ('the Citadel hill')\"], [\"مَعَ\", \"with\"], [\"يُوسُف\", \"Yusuf (first name)\", \"name\"], [\"هُوَ\", \"it (m)\"], [\"مِنْ\", \"of, among\"], [\"أَعْلَى\", \"the highest (of)\"], [\"الْجِبَال\", \"the mountains, the hills\"], [\"فِي\", \"in\"], [\"عَمَّان\", \"Amman (capital of Jordan)\", \"name\"], [\"وَأَقْدَمُ\", \"and the oldest (before a noun)\"], [\"مَكَان\", \"place\"], [\"فِي\", \"in\"], [\"الْمَدِينَة\", \"the city\"], [\"مِنْ\", \"from\"], [\"هُنَاكَ\", \"there\"], [\"شَاهَدُوا\", \"they saw\"], [\"الْمُدَرَّج\", \"the amphitheatre\"], [\"الرُّومَانِيّ\", \"the Roman\"], [\"وَهُوَ\", \"and it (m)\"], [\"مِنْ\", \"of, among\"], [\"أَكْبَرِ\", \"the biggest (of)\"], [\"الْمَسَارِح\", \"the theatres\"], [\"فِي\", \"in\"], [\"الْأُرْدُنّ\", \"Jordan (country)\", \"name\"], [\"فِي\", \"in\"], [\"رَأْيِ\", \"opinion (of)\"], [\"يُوسُف\", \"Yusuf (first name)\", \"name\"], [\"وَادِي\", \"Wadi (valley): part of 'Wadi Rum', a desert in Jordan\", \"name\"], [\"رَمّ\", \"Rum: part of 'Wadi Rum'\", \"name\"], [\"أَجْمَلُ\", \"the most beautiful (before a noun)\"], [\"مَكَان\", \"place\"], [\"فِي\", \"in\"], [\"الْأُرْدُنّ\", \"Jordan (country)\", \"name\"]]",
+   "count": 1
+  },
+  {
+   "chunk": "C03",
+   "ids": [
+    "C03-F3"
+   ],
+   "op": "text",
+   "file": "content/days/day63.json",
+   "old": "\"ar\": \"صَبَاحَ يَوْمِ الْأَحَد زَارَ فَيْصَل وَلَيْلَى وَيُوسُف الْبَتْرَاء مَعَ دَلِيل اسْمُهُ خَالِد. مَشَوْا فِي السِّيق بَيْنَ الصُّخُور الْوَرْدِيَّة، ثُمَّ شَاهَدُوا الْخَزْنَة، أَشْهَرَ مَكَان فِي الْبَتْرَاء. بَعْدَ ذٰلِكَ زَارُوا الْقُبُور وَالْآثَار، وَصَعِدُوا أَكْثَرَ مِنْ ثَمَانِمِئَةِ دَرَجَة إِلَى الدَّيْر. كَانَ هٰذَا أَجْمَلَ يَوْم فِي رِحْلَتِهِمْ.\", \"en\": \"On Sunday morning Faisal, Layla and Yusuf visited Petra with a guide called Khalid. They walked through the Siq between the pink rocks, then they saw the Treasury, the most famous place in Petra. After that they visited the tombs and the ruins, and climbed more than eight hundred steps to the Monastery. It was the most beautiful day of their trip.\",\n    \"segs\": [[\"صَبَاحَ\", \"in the morning (of)\"], [\"يَوْمِ\", \"day (of)\"], [\"الْأَحَد\", \"Sunday\"], [\"زَارَ\", \"(he) visited\"], [\"فَيْصَل\", \"Faisal (first name)\", \"name\"], [\"وَلَيْلَى\", \"and Layla (first name)\", \"name\"], [\"وَيُوسُف\", \"and Yusuf (first name)\", \"name\"], [\"الْبَتْرَاء\", \"Petra (ancient city in Jordan)\", \"name\"], [\"مَعَ\", \"with\"], [\"دَلِيل\", \"a guide\"], [\"اسْمُهُ\", \"his name\"], [\"خَالِد\", \"Khalid (first name)\", \"name\"], [\"مَشَوْا\", \"they walked\"], [\"فِي\", \"in, through\"], [\"السِّيق\", \"the Siq (narrow gorge into Petra)\", \"name\"], [\"بَيْنَ\", \"between\"], [\"الصُّخُور\", \"the rocks\"], [\"الْوَرْدِيَّة\", \"the pink (f)\"], [\"ثُمَّ\", \"then\"], [\"شَاهَدُوا\", \"they saw\"], [\"الْخَزْنَة\", \"the Treasury (famous building in Petra)\", \"name\"], [\"أَشْهَرَ\", \"the most famous (before a noun)\"], [\"مَكَان\", \"place\"], [\"فِي\", \"in\"], [\"الْبَتْرَاء\", \"Petra (ancient city in Jordan)\", \"name\"], [\"بَعْدَ\", \"after\"], [\"ذٰلِكَ\", \"that\"], [\"زَارُوا\", \"they visited\"], [\"الْقُبُور\", \"the tombs\"], [\"وَالْآثَار\", \"and the ruins\"], [\"وَصَعِدُوا\", \"and they climbed\"], [\"أَكْثَرَ\", \"more\"], [\"مِنْ\", \"than\"], [\"ثَمَانِمِئَةِ\", \"eight hundred\"], [\"دَرَجَة\", \"step, stair\"], [\"إِلَى\", \"to\"], [\"الدَّيْر\", \"the Monastery (famous building in Petra)\", \"name\"], [\"كَانَ\", \"(it) was\"], [\"هٰذَا\", \"this (m)\"], [\"أَجْمَلَ\", \"the most beautiful (before a noun)\"], [\"يَوْم\", \"day\"], [\"فِي\", \"in, of\"], [\"رِحْلَتِهِمْ\", \"their trip\"]]",
+   "new": "\"ar\": \"صَبَاحَ يَوْمِ الْأَحَد زَارَ فَيْصَل وَلَيْلَى وَيُوسُف الْبَتْرَاء مَعَ دَلِيل اسْمُهُ خَالِد. مَشَوْا فِي السِّيق بَيْنَ الصُّخُور الْوَرْدِيَّة، ثُمَّ شَاهَدُوا الْخَزْنَة، أَشْهَرَ مَكَان فِي الْبَتْرَاء. بَعْدَ ذٰلِكَ زَارُوا الْقُبُور وَالْآثَار، وَصَعِدُوا أَكْثَرَ مِنْ ثَمَانِمِئَةِ دَرَجَة إِلَى الدَّيْر. كَانَ هٰذَا أَجْمَلَ يَوْم فِي رِحْلَتِهِمْ.\", \"en\": \"On Sunday morning Faisal, Layla and Yusuf visited Petra with a guide called Khalid. They walked through the Siq between the pink rocks, then they saw the Treasury, the most famous place in Petra. After that they visited the tombs and the ruins, and climbed more than eight hundred steps to the Monastery. It was the most beautiful day of their trip.\",\n    \"segs\": [[\"صَبَاحَ\", \"in the morning (of)\"], [\"يَوْمِ\", \"day (of)\"], [\"الْأَحَد\", \"Sunday\"], [\"زَارَ\", \"(they) visited (verb first: singular)\"], [\"فَيْصَل\", \"Faisal (first name)\", \"name\"], [\"وَلَيْلَى\", \"and Layla (first name)\", \"name\"], [\"وَيُوسُف\", \"and Yusuf (first name)\", \"name\"], [\"الْبَتْرَاء\", \"Petra (ancient city in Jordan)\", \"name\"], [\"مَعَ\", \"with\"], [\"دَلِيل\", \"a guide\"], [\"اسْمُهُ\", \"his name\"], [\"خَالِد\", \"Khalid (first name)\", \"name\"], [\"مَشَوْا\", \"they walked\"], [\"فِي\", \"in, through\"], [\"السِّيق\", \"the Siq (narrow gorge into Petra)\", \"name\"], [\"بَيْنَ\", \"between\"], [\"الصُّخُور\", \"the rocks\"], [\"الْوَرْدِيَّة\", \"the pink (f)\"], [\"ثُمَّ\", \"then\"], [\"شَاهَدُوا\", \"they saw\"], [\"الْخَزْنَة\", \"the Treasury (famous building in Petra)\", \"name\"], [\"أَشْهَرَ\", \"the most famous (before a noun)\"], [\"مَكَان\", \"place\"], [\"فِي\", \"in\"], [\"الْبَتْرَاء\", \"Petra (ancient city in Jordan)\", \"name\"], [\"بَعْدَ\", \"after\"], [\"ذٰلِكَ\", \"that\"], [\"زَارُوا\", \"they visited\"], [\"الْقُبُور\", \"the tombs\"], [\"وَالْآثَار\", \"and the ruins\"], [\"وَصَعِدُوا\", \"and they climbed\"], [\"أَكْثَرَ\", \"more\"], [\"مِنْ\", \"than\"], [\"ثَمَانِمِئَةِ\", \"eight hundred\"], [\"دَرَجَة\", \"step, stair\"], [\"إِلَى\", \"to\"], [\"الدَّيْر\", \"the Monastery (famous building in Petra)\", \"name\"], [\"كَانَ\", \"(it) was\"], [\"هٰذَا\", \"this (m)\"], [\"أَجْمَلَ\", \"the most beautiful (before a noun)\"], [\"يَوْم\", \"day\"], [\"فِي\", \"in, of\"], [\"رِحْلَتِهِمْ\", \"their trip\"]]",
+   "count": 1
+  },
+  {
+   "chunk": "LEAD",
+   "ids": [
+    "LEAD-2"
+   ],
+   "op": "text",
+   "file": "content/days/day72.json",
+   "old": "\"ar\": \"يَوْمَ الْخَمِيس ذَهَبَ فَيْصَل وَلَيْلَى وَسَامِي إِلَى دَارِ الْأُوبِرَا. اِسْتَمَعُوا إِلَى أَغَانِي أُمِّ كُلْثُوم. كَانَتِ الْأَغَانِي طَوِيلَةً، لٰكِنْ فَيْصَل لَمْ يَشْعُرْ بِالْمَلَل. عَرَفَ أَنَّ الْمُوسِيقَى الْعَرَبِيَّة جَمِيلَة جِدًّا. يَوْمَ السَّبْت سَيُشَاهِدُونَ فِيلْمًا مِصْرِيًّا فِي السِّينِمَا.\",\n    \"en\": \"On Thursday Faisal, Layla and Sami went to the Opera House. They listened to Umm Kulthum's songs. The songs were long, but Faisal didn't feel bored. He learned that Arabic music is very beautiful. On Saturday they will watch an Egyptian film at the cinema.\",\n    \"segs\": [\n      [\n        \"يَوْمَ\",\n        \"on the day of\"\n      ],\n      [\n        \"الْخَمِيس\",\n        \"Thursday\"\n      ],\n      [\n        \"ذَهَبَ\",\n        \"(he) went\"\n      ],\n      [\n        \"فَيْصَل\",\n        \"Faisal (first name)\",\n        \"name\"\n      ],\n      [\n        \"وَلَيْلَى\",\n        \"and Layla (first name)\",\n        \"name\"\n      ],\n      [\n        \"وَسَامِي\",\n        \"and Sami (first name)\",\n        \"name\"\n      ],\n      [\n        \"إِلَى\",\n        \"to\"\n      ],\n      [\n        \"دَارِ\",\n        \"house (of)\"\n      ],\n      [\n        \"الْأُوبِرَا\",\n        \"the opera ('the Opera House')\"\n      ],\n      [\n        \"اِسْتَمَعُوا\",\n        \"they listened\"\n      ],\n      [\n        \"إِلَى\",\n        \"to\"\n      ],\n      [\n        \"أَغَانِي\",\n        \"songs (of)\"\n      ],\n      [\n        \"أُمِّ\",\n        \"Umm (first part of the name)\",\n        \"name\"\n      ],\n      [\n        \"كُلْثُوم\",\n        \"Kulthum (Umm Kulthum: the famous Egyptian singer)\",\n        \"name\"\n      ],\n      [\n        \"كَانَتِ\",\n        \"(they) were (lit. she was)\"\n      ],\n      [\n        \"الْأَغَانِي\",\n        \"the songs\"\n      ],\n      [\n        \"طَوِيلَةً\",\n        \"long (f)\"\n      ],\n      [\n        \"لٰكِنْ\",\n        \"but\"\n      ],\n      [\n        \"فَيْصَل\",\n        \"Faisal (first name)\",\n        \"name\"\n      ],\n      [\n        \"لَمْ\",\n        \"did not\"\n      ],\n      [\n        \"يَشْعُرْ\",\n        \"(he) feel\"\n      ],\n      [\n        \"بِالْمَلَل\",\n        \"boredom (lit. with the boredom)\"\n      ],\n      [\n        \"عَرَفَ\",\n        \"(he) knew, learned\"\n      ],\n      [\n        \"أَنَّ\",\n        \"that\"\n      ],\n      [\n        \"الْمُوسِيقَى\",\n        \"the music\"\n      ],\n      [\n        \"الْعَرَبِيَّة\",\n        \"the Arabic (f)\"\n      ],\n      [\n        \"جَمِيلَة\",\n        \"beautiful (f)\"\n      ],\n      [\n        \"جِدًّا\",\n        \"very\"\n      ],\n      [\n        \"يَوْمَ\",\n        \"on the day of\"\n      ],\n      [\n        \"السَّبْت\",\n        \"Saturday\"\n      ],\n      [\n        \"سَيُشَاهِدُونَ\",\n        \"they will watch\"\n      ],\n      [\n        \"فِيلْمًا\",\n        \"a film\"\n      ],\n      [\n        \"مِصْرِيًّا\",\n        \"Egyptian\"\n      ],\n      [\n        \"فِي\",\n        \"in, at\"\n      ],\n      [\n        \"السِّينِمَا\",\n        \"the cinema\"\n      ]\n    ]",
+   "new": "\"ar\": \"يَوْمَ الْخَمِيس ذَهَبَ فَيْصَل وَلَيْلَى وَسَامِي إِلَى دَارِ الْأُوبِرَا. اِسْتَمَعُوا إِلَى أَغَانِي أُمِّ كُلْثُوم. كَانَتِ الْأَغَانِي طَوِيلَةً، لٰكِنْ فَيْصَل لَمْ يَشْعُرْ بِالْمَلَل. عَرَفَ أَنَّ الْمُوسِيقَى الْعَرَبِيَّة جَمِيلَة جِدًّا. يَوْمَ السَّبْت سَيُشَاهِدُونَ فِيلْمًا مِصْرِيًّا فِي السِّينِمَا.\",\n    \"en\": \"On Thursday Faisal, Layla and Sami went to the Opera House. They listened to Umm Kulthum's songs. The songs were long, but Faisal didn't feel bored. He learned that Arabic music is very beautiful. On Saturday they will watch an Egyptian film at the cinema.\",\n    \"segs\": [\n      [\n        \"يَوْمَ\",\n        \"on the day of\"\n      ],\n      [\n        \"الْخَمِيس\",\n        \"Thursday\"\n      ],\n      [\n        \"ذَهَبَ\",\n        \"(they) went (verb first: singular)\"\n      ],\n      [\n        \"فَيْصَل\",\n        \"Faisal (first name)\",\n        \"name\"\n      ],\n      [\n        \"وَلَيْلَى\",\n        \"and Layla (first name)\",\n        \"name\"\n      ],\n      [\n        \"وَسَامِي\",\n        \"and Sami (first name)\",\n        \"name\"\n      ],\n      [\n        \"إِلَى\",\n        \"to\"\n      ],\n      [\n        \"دَارِ\",\n        \"house (of)\"\n      ],\n      [\n        \"الْأُوبِرَا\",\n        \"the opera ('the Opera House')\"\n      ],\n      [\n        \"اِسْتَمَعُوا\",\n        \"they listened\"\n      ],\n      [\n        \"إِلَى\",\n        \"to\"\n      ],\n      [\n        \"أَغَانِي\",\n        \"songs (of)\"\n      ],\n      [\n        \"أُمِّ\",\n        \"Umm (first part of the name)\",\n        \"name\"\n      ],\n      [\n        \"كُلْثُوم\",\n        \"Kulthum (Umm Kulthum: the famous Egyptian singer)\",\n        \"name\"\n      ],\n      [\n        \"كَانَتِ\",\n        \"(they) were (lit. she was)\"\n      ],\n      [\n        \"الْأَغَانِي\",\n        \"the songs\"\n      ],\n      [\n        \"طَوِيلَةً\",\n        \"long (f)\"\n      ],\n      [\n        \"لٰكِنْ\",\n        \"but\"\n      ],\n      [\n        \"فَيْصَل\",\n        \"Faisal (first name)\",\n        \"name\"\n      ],\n      [\n        \"لَمْ\",\n        \"did not\"\n      ],\n      [\n        \"يَشْعُرْ\",\n        \"(he) feel\"\n      ],\n      [\n        \"بِالْمَلَل\",\n        \"boredom (lit. with the boredom)\"\n      ],\n      [\n        \"عَرَفَ\",\n        \"(he) knew, learned\"\n      ],\n      [\n        \"أَنَّ\",\n        \"that\"\n      ],\n      [\n        \"الْمُوسِيقَى\",\n        \"the music\"\n      ],\n      [\n        \"الْعَرَبِيَّة\",\n        \"the Arabic (f)\"\n      ],\n      [\n        \"جَمِيلَة\",\n        \"beautiful (f)\"\n      ],\n      [\n        \"جِدًّا\",\n        \"very\"\n      ],\n      [\n        \"يَوْمَ\",\n        \"on the day of\"\n      ],\n      [\n        \"السَّبْت\",\n        \"Saturday\"\n      ],\n      [\n        \"سَيُشَاهِدُونَ\",\n        \"they will watch\"\n      ],\n      [\n        \"فِيلْمًا\",\n        \"a film\"\n      ],\n      [\n        \"مِصْرِيًّا\",\n        \"Egyptian\"\n      ],\n      [\n        \"فِي\",\n        \"in, at\"\n      ],\n      [\n        \"السِّينِمَا\",\n        \"the cinema\"\n      ]\n    ]",
+   "count": 1
+  },
+  {
+   "chunk": "LEAD",
+   "ids": [
+    "LEAD-2"
+   ],
+   "op": "text",
+   "file": "content/days/day74.json",
+   "old": "\"ar\": \"ذَهَبَ فَيْصَل وَلَيْلَى إِلَى مَعْرِضِ الْكِتَاب. اِشْتَرَى فَيْصَل رِوَايَة لِنَجِيب مَحْفُوظ، الْكَاتِبِ الَّذِي أَخَذَ جَائِزَةَ نُوبِل. وَاشْتَرَتْ لَيْلَى رِوَايَة لِكَاتِبَة لُبْنَانِيَّة. بَعْدَ ذٰلِكَ تَكَلَّمَا مَعَ كَاتِبٍ شَابٍّ يَكْتُبُ عَنِ الْقَاهِرَة. الْكُتُبُ الَّتِي اشْتَرَيَاهَا جَمِيلَة جِدًّا.\",\n    \"en\": \"Faisal and Layla went to the book fair. Faisal bought a novel by Naguib Mahfouz, the writer who won the Nobel Prize. And Layla bought a novel by a Lebanese woman writer. After that they talked with a young writer who writes about Cairo. The books that they bought are very beautiful.\",\n    \"segs\": [\n      [\n        \"ذَهَبَ\",\n        \"(he) went\"\n      ],\n      [\n        \"فَيْصَل\",\n        \"Faisal (first name)\",\n        \"name\"\n      ],\n      [\n        \"وَلَيْلَى\",\n        \"and Layla (first name)\",\n        \"name\"\n      ],\n      [\n        \"إِلَى\",\n        \"to\"\n      ],\n      [\n        \"مَعْرِضِ\",\n        \"exhibition, fair (of)\"\n      ],\n      [\n        \"الْكِتَاب\",\n        \"the book\"\n      ],\n      [\n        \"اِشْتَرَى\",\n        \"(he) bought\"\n      ],\n      [\n        \"فَيْصَل\",\n        \"Faisal (first name)\",\n        \"name\"\n      ],\n      [\n        \"رِوَايَة\",\n        \"a novel\"\n      ],\n      [\n        \"لِنَجِيب\",\n        \"by Naguib (first name)\",\n        \"name\"\n      ],\n      [\n        \"مَحْفُوظ\",\n        \"Mahfouz (surname)\",\n        \"name\"\n      ],\n      [\n        \"الْكَاتِبِ\",\n        \"the writer\"\n      ],\n      [\n        \"الَّذِي\",\n        \"who (m)\"\n      ],\n      [\n        \"أَخَذَ\",\n        \"(he) took ('won')\"\n      ],\n      [\n        \"جَائِزَةَ\",\n        \"prize (of)\"\n      ],\n      [\n        \"نُوبِل\",\n        \"Nobel\",\n        \"name\"\n      ],\n      [\n        \"وَاشْتَرَتْ\",\n        \"and (she) bought\"\n      ],\n      [\n        \"لَيْلَى\",\n        \"Layla (first name)\",\n        \"name\"\n      ],\n      [\n        \"رِوَايَة\",\n        \"a novel\"\n      ],\n      [\n        \"لِكَاتِبَة\",\n        \"by a woman writer\"\n      ],\n      [\n        \"لُبْنَانِيَّة\",\n        \"Lebanese (f)\"\n      ],\n      [\n        \"بَعْدَ\",\n        \"after\"\n      ],\n      [\n        \"ذٰلِكَ\",\n        \"that\"\n      ],\n      [\n        \"تَكَلَّمَا\",\n        \"they (two) talked\"\n      ],\n      [\n        \"مَعَ\",\n        \"with\"\n      ],\n      [\n        \"كَاتِبٍ\",\n        \"a writer\"\n      ],\n      [\n        \"شَابٍّ\",\n        \"young\"\n      ],\n      [\n        \"يَكْتُبُ\",\n        \"(he) writes\"\n      ],\n      [\n        \"عَنِ\",\n        \"about (-i links to the next word)\"\n      ],\n      [\n        \"الْقَاهِرَة\",\n        \"Cairo (city in Egypt)\",\n        \"name\"\n      ],\n      [\n        \"الْكُتُبُ\",\n        \"the books\"\n      ],\n      [\n        \"الَّتِي\",\n        \"which (f; for plurals of things)\"\n      ],\n      [\n        \"اشْتَرَيَاهَا\",\n        \"they (two) bought them (lit. it)\"\n      ],\n      [\n        \"جَمِيلَة\",\n        \"beautiful (f)\"\n      ],\n      [\n        \"جِدًّا\",\n        \"very\"\n      ]\n    ]",
+   "new": "\"ar\": \"ذَهَبَ فَيْصَل وَلَيْلَى إِلَى مَعْرِضِ الْكِتَاب. اِشْتَرَى فَيْصَل رِوَايَة لِنَجِيب مَحْفُوظ، الْكَاتِبِ الَّذِي أَخَذَ جَائِزَةَ نُوبِل. وَاشْتَرَتْ لَيْلَى رِوَايَة لِكَاتِبَة لُبْنَانِيَّة. بَعْدَ ذٰلِكَ تَكَلَّمَا مَعَ كَاتِبٍ شَابٍّ يَكْتُبُ عَنِ الْقَاهِرَة. الْكُتُبُ الَّتِي اشْتَرَيَاهَا جَمِيلَة جِدًّا.\",\n    \"en\": \"Faisal and Layla went to the book fair. Faisal bought a novel by Naguib Mahfouz, the writer who won the Nobel Prize. And Layla bought a novel by a Lebanese woman writer. After that they talked with a young writer who writes about Cairo. The books that they bought are very beautiful.\",\n    \"segs\": [\n      [\n        \"ذَهَبَ\",\n        \"(they) went (verb first: singular)\"\n      ],\n      [\n        \"فَيْصَل\",\n        \"Faisal (first name)\",\n        \"name\"\n      ],\n      [\n        \"وَلَيْلَى\",\n        \"and Layla (first name)\",\n        \"name\"\n      ],\n      [\n        \"إِلَى\",\n        \"to\"\n      ],\n      [\n        \"مَعْرِضِ\",\n        \"exhibition, fair (of)\"\n      ],\n      [\n        \"الْكِتَاب\",\n        \"the book\"\n      ],\n      [\n        \"اِشْتَرَى\",\n        \"(he) bought\"\n      ],\n      [\n        \"فَيْصَل\",\n        \"Faisal (first name)\",\n        \"name\"\n      ],\n      [\n        \"رِوَايَة\",\n        \"a novel\"\n      ],\n      [\n        \"لِنَجِيب\",\n        \"by Naguib (first name)\",\n        \"name\"\n      ],\n      [\n        \"مَحْفُوظ\",\n        \"Mahfouz (surname)\",\n        \"name\"\n      ],\n      [\n        \"الْكَاتِبِ\",\n        \"the writer\"\n      ],\n      [\n        \"الَّذِي\",\n        \"who (m)\"\n      ],\n      [\n        \"أَخَذَ\",\n        \"(he) took ('won')\"\n      ],\n      [\n        \"جَائِزَةَ\",\n        \"prize (of)\"\n      ],\n      [\n        \"نُوبِل\",\n        \"Nobel\",\n        \"name\"\n      ],\n      [\n        \"وَاشْتَرَتْ\",\n        \"and (she) bought\"\n      ],\n      [\n        \"لَيْلَى\",\n        \"Layla (first name)\",\n        \"name\"\n      ],\n      [\n        \"رِوَايَة\",\n        \"a novel\"\n      ],\n      [\n        \"لِكَاتِبَة\",\n        \"by a woman writer\"\n      ],\n      [\n        \"لُبْنَانِيَّة\",\n        \"Lebanese (f)\"\n      ],\n      [\n        \"بَعْدَ\",\n        \"after\"\n      ],\n      [\n        \"ذٰلِكَ\",\n        \"that\"\n      ],\n      [\n        \"تَكَلَّمَا\",\n        \"they (two) talked\"\n      ],\n      [\n        \"مَعَ\",\n        \"with\"\n      ],\n      [\n        \"كَاتِبٍ\",\n        \"a writer\"\n      ],\n      [\n        \"شَابٍّ\",\n        \"young\"\n      ],\n      [\n        \"يَكْتُبُ\",\n        \"(he) writes\"\n      ],\n      [\n        \"عَنِ\",\n        \"about (-i links to the next word)\"\n      ],\n      [\n        \"الْقَاهِرَة\",\n        \"Cairo (city in Egypt)\",\n        \"name\"\n      ],\n      [\n        \"الْكُتُبُ\",\n        \"the books\"\n      ],\n      [\n        \"الَّتِي\",\n        \"which (f; for plurals of things)\"\n      ],\n      [\n        \"اشْتَرَيَاهَا\",\n        \"they (two) bought them (lit. it)\"\n      ],\n      [\n        \"جَمِيلَة\",\n        \"beautiful (f)\"\n      ],\n      [\n        \"جِدًّا\",\n        \"very\"\n      ]\n    ]",
+   "count": 1
+  },
+  {
+   "chunk": "LEAD",
+   "ids": [
+    "LEAD-2"
+   ],
+   "op": "text",
+   "file": "content/days/day46.json",
+   "old": "\"ar\": \"فَيْصَل مَرِيض فِي الْبَيْت. هُوَ أَحْسَن قَلِيلًا، لٰكِنَّهُ مُتْعَب وَيَشْعُرُ بِالْمَلَل. زَارَتْهُ لَيْلَى وَسَامِي مَعَ شُورْبَة سَاخِنَة. كَانَ سَامِي جَائِعًا، وَكَانَتْ لَيْلَى قَلِقَةً. فِي النِّهَايَة، الْأَصْدِقَاء الثَّلَاثَة سُعَدَاء.\",\n    \"en\": \"Faisal is ill at home. He is a little better, but he is tired and feels bored. Layla and Sami visited him with hot soup. Sami was hungry, and Layla was worried. In the end, the three friends are happy.\",\n    \"segs\": [\n      [\n        \"فَيْصَل\",\n        \"Faisal (first name)\",\n        \"name\"\n      ],\n      [\n        \"مَرِيض\",\n        \"ill, sick\"\n      ],\n      [\n        \"فِي\",\n        \"in, at\"\n      ],\n      [\n        \"الْبَيْت\",\n        \"the house, home\"\n      ],\n      [\n        \"هُوَ\",\n        \"he\"\n      ],\n      [\n        \"أَحْسَن\",\n        \"better\"\n      ],\n      [\n        \"قَلِيلًا\",\n        \"a little\"\n      ],\n      [\n        \"لٰكِنَّهُ\",\n        \"but he\"\n      ],\n      [\n        \"مُتْعَب\",\n        \"tired\"\n      ],\n      [\n        \"وَيَشْعُرُ\",\n        \"and he feels\"\n      ],\n      [\n        \"بِالْمَلَل\",\n        \"with the boredom: 'bored'\"\n      ],\n      [\n        \"زَارَتْهُ\",\n        \"(she) visited him\"\n      ],\n      [\n        \"لَيْلَى\",\n        \"Layla (first name)\",\n        \"name\"\n      ],\n      [\n        \"وَسَامِي\",\n        \"and Sami (first name)\",\n        \"name\"\n      ],\n      [\n        \"مَعَ\",\n        \"with\"\n      ],\n      [\n        \"شُورْبَة\",\n        \"soup\"\n      ],\n      [\n        \"سَاخِنَة\",\n        \"hot (f)\"\n      ],\n      [\n        \"كَانَ\",\n        \"(he) was\"\n      ],\n      [\n        \"سَامِي\",\n        \"Sami (first name)\",\n        \"name\"\n      ],\n      [\n        \"جَائِعًا\",\n        \"hungry\"\n      ],\n      [\n        \"وَكَانَتْ\",\n        \"and (she) was\"\n      ],\n      [\n        \"لَيْلَى\",\n        \"Layla (first name)\",\n        \"name\"\n      ],\n      [\n        \"قَلِقَةً\",\n        \"worried (f)\"\n      ],\n      [\n        \"فِي\",\n        \"in\"\n      ],\n      [\n        \"النِّهَايَة\",\n        \"the end\"\n      ],\n      [\n        \"الْأَصْدِقَاء\",\n        \"the friends\"\n      ],\n      [\n        \"الثَّلَاثَة\",\n        \"the three\"\n      ],\n      [\n        \"سُعَدَاء\",\n        \"happy (plural)\"\n      ]\n    ]",
+   "new": "\"ar\": \"فَيْصَل مَرِيض فِي الْبَيْت. هُوَ أَحْسَن قَلِيلًا، لٰكِنَّهُ مُتْعَب وَيَشْعُرُ بِالْمَلَل. زَارَتْهُ لَيْلَى وَسَامِي مَعَ شُورْبَة سَاخِنَة. كَانَ سَامِي جَائِعًا، وَكَانَتْ لَيْلَى قَلِقَةً. فِي النِّهَايَة، الْأَصْدِقَاء الثَّلَاثَة سُعَدَاء.\",\n    \"en\": \"Faisal is ill at home. He is a little better, but he is tired and feels bored. Layla and Sami visited him with hot soup. Sami was hungry, and Layla was worried. In the end, the three friends are happy.\",\n    \"segs\": [\n      [\n        \"فَيْصَل\",\n        \"Faisal (first name)\",\n        \"name\"\n      ],\n      [\n        \"مَرِيض\",\n        \"ill, sick\"\n      ],\n      [\n        \"فِي\",\n        \"in, at\"\n      ],\n      [\n        \"الْبَيْت\",\n        \"the house, home\"\n      ],\n      [\n        \"هُوَ\",\n        \"he\"\n      ],\n      [\n        \"أَحْسَن\",\n        \"better\"\n      ],\n      [\n        \"قَلِيلًا\",\n        \"a little\"\n      ],\n      [\n        \"لٰكِنَّهُ\",\n        \"but he\"\n      ],\n      [\n        \"مُتْعَب\",\n        \"tired\"\n      ],\n      [\n        \"وَيَشْعُرُ\",\n        \"and he feels\"\n      ],\n      [\n        \"بِالْمَلَل\",\n        \"with the boredom: 'bored'\"\n      ],\n      [\n        \"زَارَتْهُ\",\n        \"(they) visited him (verb first: singular, agrees with Layla)\"\n      ],\n      [\n        \"لَيْلَى\",\n        \"Layla (first name)\",\n        \"name\"\n      ],\n      [\n        \"وَسَامِي\",\n        \"and Sami (first name)\",\n        \"name\"\n      ],\n      [\n        \"مَعَ\",\n        \"with\"\n      ],\n      [\n        \"شُورْبَة\",\n        \"soup\"\n      ],\n      [\n        \"سَاخِنَة\",\n        \"hot (f)\"\n      ],\n      [\n        \"كَانَ\",\n        \"(he) was\"\n      ],\n      [\n        \"سَامِي\",\n        \"Sami (first name)\",\n        \"name\"\n      ],\n      [\n        \"جَائِعًا\",\n        \"hungry\"\n      ],\n      [\n        \"وَكَانَتْ\",\n        \"and (she) was\"\n      ],\n      [\n        \"لَيْلَى\",\n        \"Layla (first name)\",\n        \"name\"\n      ],\n      [\n        \"قَلِقَةً\",\n        \"worried (f)\"\n      ],\n      [\n        \"فِي\",\n        \"in\"\n      ],\n      [\n        \"النِّهَايَة\",\n        \"the end\"\n      ],\n      [\n        \"الْأَصْدِقَاء\",\n        \"the friends\"\n      ],\n      [\n        \"الثَّلَاثَة\",\n        \"the three\"\n      ],\n      [\n        \"سُعَدَاء\",\n        \"happy (plural)\"\n      ]\n    ]",
+   "count": 1
+  }
+ ],
+ "checks": [
+  {
+   "chunk": "C02",
+   "ids": [
+    "C02-F1"
+   ],
+   "expect": "غُرْفَةُ فَيْصَل كَبِيرَة، وَهِيَ نَظِيفَة",
+   "kind": "text"
+  },
+  {
+   "chunk": "C05",
+   "ids": [
+    "C05-F1"
+   ],
+   "expect": "فِي كَلِمَةِ «شِيكَاغُو» مَسَافَة صَغِيرَة بَعْدَ الْأَلِف",
+   "kind": "text"
+  },
+  {
+   "chunk": "C05",
+   "ids": [
+    "C05-F3"
+   ],
+   "expect": "فِي كَلِمَةِ «اللُّغَة»",
+   "kind": "text"
+  },
+  {
+   "chunk": "C05",
+   "ids": [
+    "C05-F4"
+   ],
+   "expect": "كَانَ فَيْصَل مُتَوَتِّرًا جِدًّا",
+   "kind": "text"
+  },
+  {
+   "chunk": "C05",
+   "ids": [
+    "C05-F2"
+   ],
+   "expect": "and Sami has brought the third",
+   "kind": "text"
+  },
+  {
+   "chunk": "C09",
+   "ids": [
+    "C09-F2"
+   ],
+   "expect": "عُمْرُهَا ثَمَانِي سَنَوَات",
+   "kind": "text"
+  },
+  {
+   "chunk": "C09",
+   "ids": [
+    "C09-F2"
+   ],
+   "expect": "عُمْرُهَا ثَمَانِي سَنَوَات",
+   "kind": "text"
+  },
+  {
+   "chunk": "C09",
+   "ids": [
+    "C09-F2"
+   ],
+   "expect": "and ثَمَانِي has no ة because",
+   "kind": "text"
+  },
+  {
+   "chunk": "C10",
+   "ids": [
+    "C10-F1"
+   ],
+   "expect": "قَبْلَ نِصْفِ سَاعَة تَقْرِيبًا",
+   "kind": "text"
+  },
+  {
+   "chunk": "C10",
+   "ids": [
+    "C10-F1"
+   ],
+   "expect": "قَبْلَ نِصْفِ سَاعَة تَقْرِيبًا",
+   "kind": "text"
+  },
+  {
+   "chunk": "C09",
+   "ids": [
+    "C09-F1"
+   ],
+   "expect": "spots[8].ar: الْمِفْرَش",
+   "kind": "text"
+  },
+  {
+   "chunk": "C09",
+   "ids": [
+    "C09-F5"
+   ],
+   "expect": "تُحِبُّ (tu-) for Nour",
+   "kind": "text"
+  },
+  {
+   "chunk": "C03",
+   "ids": [
+    "C03-F1"
+   ],
+   "expect": "A second verb cannot follow uḥibbu directly",
+   "kind": "text"
+  },
+  {
+   "chunk": "C04",
+   "ids": [
+    "C04-F2"
+   ],
+   "expect": "After weeks of training,",
+   "kind": "text"
+  },
+  {
+   "chunk": "C04",
+   "ids": [
+    "C04-F3"
+   ],
+   "expect": "Form VII (new: in- before the root)",
+   "kind": "text"
+  },
+  {
+   "chunk": "C05",
+   "ids": [
+    "C05-F5"
+   ],
+   "expect": "لَيْسَتْ مُشْكِلَةً إِذَا",
+   "kind": "text"
+  },
+  {
+   "chunk": "C05",
+   "ids": [
+    "C05-F5"
+   ],
+   "expect": "لَيْسَتْ نِهَايَةً،",
+   "kind": "text"
+  },
+  {
+   "chunk": "C05",
+   "ids": [
+    "C05-F5"
+   ],
+   "expect": "لَيْسَتِ الْحَلَّ.",
+   "kind": "text"
+  },
+  {
+   "chunk": "C05",
+   "ids": [
+    "C05-F5"
+   ],
+   "expect": "الْقِرَاءَةُ كَانَتْ سَهْلَةً،",
+   "kind": "text"
+  },
+  {
+   "chunk": "C09",
+   "ids": [
+    "C09-F6"
+   ],
+   "expect": "لِأَنَّ الشَّمْسَ قَوِيَّة",
+   "kind": "text"
+  },
+  {
+   "chunk": "C09",
+   "ids": [
+    "C09-F7"
+   ],
+   "expect": "إِذَا كُنْتِ مُسْتَعِدَّةً.",
+   "kind": "text"
+  },
+  {
+   "chunk": "C10",
+   "ids": [
+    "C10-F5"
+   ],
+   "expect": "عَرَبِيَّتِي مَا زَالَتْ ضَعِيفَةً.",
+   "kind": "text"
+  },
+  {
+   "chunk": "LEAD",
+   "ids": [
+    "LEAD-1"
+   ],
+   "expect": "عِنْدَمَا تَكُونُ جَاهِزَةً.",
+   "kind": "text"
+  },
+  {
+   "chunk": "C09",
+   "ids": [
+    "C09-F6"
+   ],
+   "expect": "لِأَنَّ الشَّمْسَ قَوِيَّة",
+   "kind": "text"
+  },
+  {
+   "chunk": "C09",
+   "ids": [
+    "C09-F7"
+   ],
+   "expect": "إِذَا كُنْتِ مُسْتَعِدَّةً.",
+   "kind": "text"
+  },
+  {
+   "chunk": "C10",
+   "ids": [
+    "C10-F5"
+   ],
+   "expect": "عَرَبِيَّتِي مَا زَالَتْ ضَعِيفَةً.",
+   "kind": "text"
+  },
+  {
+   "chunk": "LEAD",
+   "ids": [
+    "LEAD-1"
+   ],
+   "expect": "عِنْدَمَا تَكُونُ جَاهِزَةً.",
+   "kind": "text"
+  },
+  {
+   "chunk": "LEAD",
+   "ids": [
+    "LEAD-1"
+   ],
+   "expect": "صَارَ الْهَوَاءُ أَنْظَفَ.",
+   "kind": "text"
+  },
+  {
+   "chunk": "LEAD",
+   "ids": [
+    "LEAD-1"
+   ],
+   "expect": "لٰكِنَّ الْجَوَّ حَارّ جِدًّا",
+   "kind": "text"
+  },
+  {
+   "chunk": "LEAD",
+   "ids": [
+    "LEAD-1"
+   ],
+   "expect": "لٰكِنَّ الْجِسْمَ يَحْتَاجُ",
+   "kind": "text"
+  },
+  {
+   "chunk": "LEAD",
+   "ids": [
+    "LEAD-1"
+   ],
+   "expect": "لِأَنَّ الْمَكَانَ سَيَكُونُ",
+   "kind": "text"
+  },
+  {
+   "chunk": "C03",
+   "ids": [
+    "C03-F3"
+   ],
+   "expect": "[أَكَلَ = (they) ate (verb first: singular)]",
+   "kind": "text"
+  },
+  {
+   "chunk": "C03",
+   "ids": [
+    "C03-F3"
+   ],
+   "expect": "[زَارَ = (they) visited (verb first: singular)] [فَيْصَل",
+   "kind": "text"
+  },
+  {
+   "chunk": "LEAD",
+   "ids": [
+    "LEAD-2"
+   ],
+   "expect": "[ذَهَبَ = (they) went (verb first: singular)] [فَيْصَل",
+   "kind": "text"
+  },
+  {
+   "chunk": "LEAD",
+   "ids": [
+    "LEAD-2"
+   ],
+   "expect": "[زَارَتْهُ = (they) visited him (verb first: singular, agrees with Layla)]",
+   "kind": "text"
+  }
+ ]
+}

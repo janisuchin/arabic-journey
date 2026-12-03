@@ -950,8 +950,8 @@
   },
   "reading": {
     "title": "Faisal's room",
-    "ar": "غُرْفَةُ فَيْصَل صَغِيرَة، لٰكِنَّهَا نَظِيفَة. فِيهَا سَرِير وَمَكْتَب وَكُرْسِيّ وَخِزَانَة. عَلَى الْمَكْتَب مِصْبَاح جَدِيد، وَعَلَى الْجِدَار صُورَة لِعَائِلَتِهِ.",
-    "en": "Faisal's room is small, but it is clean. In it there is a bed, a desk, a chair and a wardrobe. On the desk there is a new lamp, and on the wall there is a photo of his family.",
+    "ar": "غُرْفَةُ فَيْصَل كَبِيرَة، وَهِيَ نَظِيفَة. فِيهَا سَرِير وَمَكْتَب وَكُرْسِيّ وَخِزَانَة. عَلَى الْمَكْتَب مِصْبَاح جَدِيد، وَعَلَى الْجِدَار صُورَة لِعَائِلَتِهِ.",
+    "en": "Faisal's room is big, and it is clean. In it there is a bed, a desk, a chair and a wardrobe. On the desk there is a new lamp, and on the wall there is a photo of his family.",
     "segs": [
       [
         "غُرْفَةُ",
@@ -963,12 +963,12 @@
         "name"
       ],
       [
-        "صَغِيرَة",
-        "small (f)"
+        "كَبِيرَة",
+        "big (f)"
       ],
       [
-        "لٰكِنَّهَا",
-        "but it (f)"
+        "وَهِيَ",
+        "and it (f)"
       ],
       [
         "نَظِيفَة",

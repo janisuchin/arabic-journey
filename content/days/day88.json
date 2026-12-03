@@ -776,8 +776,8 @@
       {
         "id": "d88l6",
         "sp": "daniel",
-        "ar": "صَحِيح، دَائِمًا أَنْسَى ذٰلِكَ! وَفِي الْجُمْلَةِ الثَّانِيَةِ نَسِيتُ النُّقْطَتَيْنِ عَلَى التَّاءِ الْمَرْبُوطَةِ فِي كَلِمَةِ «مَدْرَسَة»، فَصَارَتْ هَاءً.",
-        "en": "That's right, I always forget that! And in the second sentence I forgot the two dots on the ta marbuta in the word 'school', so it turned into a haa.",
+        "ar": "صَحِيح، دَائِمًا أَنْسَى ذٰلِكَ! وَفِي الْجُمْلَةِ الثَّانِيَةِ نَسِيتُ النُّقْطَتَيْنِ عَلَى التَّاءِ الْمَرْبُوطَةِ فِي كَلِمَةِ «اللُّغَة»، فَصَارَتْ هَاءً.",
+        "en": "That's right, I always forget that! And in the second sentence I forgot the two dots on the ta marbuta in the word 'language', so it turned into a haa.",
         "segs": [
           [
             "صَحِيح",
@@ -836,8 +836,8 @@
             "word (of) ('the word')"
           ],
           [
-            "مَدْرَسَة",
-            "school"
+            "اللُّغَة",
+            "the language"
           ],
           [
             "فَصَارَتْ",
@@ -1132,8 +1132,8 @@
       {
         "id": "d88l10",
         "sp": "karim",
-        "ar": "نَعَمْ، سِتَّةُ حُرُوفٍ لَا تَتَّصِلُ بِمَا بَعْدَهَا: الْأَلِف وَالدَّال وَالذَّال وَالرَّاء وَالزَّاي وَالْوَاو. لِذٰلِكَ فِي اسْمِكَ «فَيْصَل» مَسَافَات صَغِيرَة بَيْنَ الْحُرُوف.",
-        "en": "Yes, six letters don't join to the letter after them: alif, dal, dhal, ra, zay and waw. That's why there are small gaps between the letters in your name, 'Faisal'.",
+        "ar": "نَعَمْ، سِتَّةُ حُرُوفٍ لَا تَتَّصِلُ بِمَا بَعْدَهَا: الْأَلِف وَالدَّال وَالذَّال وَالرَّاء وَالزَّاي وَالْوَاو. لِذٰلِكَ فِي كَلِمَةِ «شِيكَاغُو» مَسَافَة صَغِيرَة بَعْدَ الْأَلِف.",
+        "en": "Yes, six letters don't join to the letter after them: alif, dal, dhal, ra, zay and waw. That's why there is a small gap after the alif in the word 'Chicago'.",
         "segs": [
           [
             "نَعَمْ",
@@ -1196,29 +1196,29 @@
             "in"
           ],
           [
-            "اسْمِكَ",
-            "your name (to a man)"
+            "كَلِمَةِ",
+            "word (of) ('the word')"
           ],
           [
-            "فَيْصَل",
-            "Faisal (first name)",
+            "شِيكَاغُو",
+            "Chicago (city)",
             "name"
           ],
           [
-            "مَسَافَات",
-            "gaps, spaces"
+            "مَسَافَة",
+            "a gap, a space"
           ],
           [
             "صَغِيرَة",
             "small (f)"
           ],
           [
-            "بَيْنَ",
-            "between"
+            "بَعْدَ",
+            "after"
           ],
           [
-            "الْحُرُوف",
-            "the letters"
+            "الْأَلِف",
+            "the alif"
           ]
         ]
       },

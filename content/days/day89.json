@@ -905,7 +905,7 @@
       {
         "id": "d89l9",
         "sp": "sami",
-        "ar": "الْحَمْدُ لِلّٰه، انْتَهَى الِامْتِحَان! الْقِرَاءَةُ كَانَتْ سَهْلَة، لٰكِنَّ الِاسْتِمَاعَ كَانَ أَصْعَبَ مِمَّا تَوَقَّعْتُ. مَاذَا كَتَبْتُمْ فِي السُّؤَالِ الْأَخِير؟",
+        "ar": "الْحَمْدُ لِلّٰه، انْتَهَى الِامْتِحَان! الْقِرَاءَةُ كَانَتْ سَهْلَةً، لٰكِنَّ الِاسْتِمَاعَ كَانَ أَصْعَبَ مِمَّا تَوَقَّعْتُ. مَاذَا كَتَبْتُمْ فِي السُّؤَالِ الْأَخِير؟",
         "en": "Thank God, the exam is over! The reading was easy, but the listening was harder than I expected. What did you write for the last question?",
         "segs": [
           [
@@ -933,7 +933,7 @@
             "(she) was"
           ],
           [
-            "سَهْلَة",
+            "سَهْلَةً",
             "easy (f)"
           ],
           [
@@ -1485,8 +1485,8 @@
   },
   "reading": {
     "title": "The day of the final exam",
-    "ar": "وَصَلَ الطُّلَّابُ إِلَى الْمَدْرَسَةِ فِي السَّاعَةِ التَّاسِعَةِ صَبَاحًا لِلِامْتِحَانِ النِّهَائِيّ. كَانَ فَيْصَل مُتَوَتِّرًا قَلِيلًا. شَرَحَ الْأُسْتَاذ كَرِيم أَنَّ الِامْتِحَانَ فِيهِ أَرْبَعَةُ أَجْزَاء، وَأَنَّ مُدَّةَ الْأَجْزَاءِ الثَّلَاثَةِ الْأُولَى سَاعَتَانِ. كُتِبَتِ الْإِجَابَاتُ عَلَى الْوَرَقَةِ بِالْقَلَم. بَعْدَ الظُّهْرِ أُعْلِنَتِ النَّتَائِج: نَجَحَ الْجَمِيع، وَحَصَلَ فَيْصَل عَلَى عَلَامَة مُمْتَازَة.",
-    "en": "The students arrived at the school at nine o'clock in the morning for the final exam. Faisal was a little nervous. Mr Karim explained that the exam has four parts, and that the time allowed for the first three parts is two hours. The answers were written on the paper in pen. In the afternoon the results were announced: everyone passed, and Faisal got an excellent mark.",
+    "ar": "وَصَلَ الطُّلَّابُ إِلَى الْمَدْرَسَةِ فِي السَّاعَةِ التَّاسِعَةِ صَبَاحًا لِلِامْتِحَانِ النِّهَائِيّ. كَانَ فَيْصَل مُتَوَتِّرًا جِدًّا. شَرَحَ الْأُسْتَاذ كَرِيم أَنَّ الِامْتِحَانَ فِيهِ أَرْبَعَةُ أَجْزَاء، وَأَنَّ مُدَّةَ الْأَجْزَاءِ الثَّلَاثَةِ الْأُولَى سَاعَتَانِ. كُتِبَتِ الْإِجَابَاتُ عَلَى الْوَرَقَةِ بِالْقَلَم. بَعْدَ الظُّهْرِ أُعْلِنَتِ النَّتَائِج: نَجَحَ الْجَمِيع، وَحَصَلَ فَيْصَل عَلَى عَلَامَة مُمْتَازَة.",
+    "en": "The students arrived at the school at nine o'clock in the morning for the final exam. Faisal was very nervous. Mr Karim explained that the exam has four parts, and that the time allowed for the first three parts is two hours. The answers were written on the paper in pen. In the afternoon the results were announced: everyone passed, and Faisal got an excellent mark.",
     "segs": [
       [
         "وَصَلَ",
@@ -1542,8 +1542,8 @@
         "nervous (-an after kāna)"
       ],
       [
-        "قَلِيلًا",
-        "a little"
+        "جِدًّا",
+        "very"
       ],
       [
         "شَرَحَ",

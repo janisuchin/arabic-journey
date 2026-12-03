@@ -45,6 +45,9 @@
   "أَفْعَلَ": {
     "grammar:verb-forms": "afʿala (verb pattern, Form IV)"
   },
+  "أَكَلَ": {
+    "*": "(he) ate"
+  },
   "أَكْتُبْهَا": {
     "*": "I write it (f; also 'them' for things) (form after lam)"
   },
@@ -61,8 +64,12 @@
     "week:8": "I sleep (form after an / lan)",
     "vocab:lan": "I sleep (form after an / lan)"
   },
+  "أَنَّهَا": {
+    "vocab:ughniya": "that she"
+  },
   "أَنَّهُ": {
-    "vocab:maa-anna": "that it (m); that he"
+    "vocab:maa-anna": "that it (m); that he",
+    "scenario:lost-phone-help": "that it (m)"
   },
   "أَوْزَان": {
     "vocab:wazn": "weights"
@@ -255,6 +262,9 @@
     "grammar:imperative": "you sit (to a man); she sits",
     "vocab:yajlisu": "you sit (to a man); she sits"
   },
+  "تَخْرُجُ": {
+    "scenario:morning-routine": "you leave (to a man); she leaves"
+  },
   "تَدْخُلَ": {
     "*": "(she, it f) enters; you enter (to a man) (form after an)"
   },
@@ -356,7 +366,8 @@
   },
   "حَارًّا": {
     "week:8": "hot (-an after kāna / yakūnu)",
-    "vocab:sayf": "hot (-an after yakūnu)"
+    "vocab:sayf": "hot (-an after yakūnu)",
+    "scenario:holiday-story": "hot (after 'was')"
   },
   "حَاضِر": {
     "grammar:active-participle": "present (attending); also 'certainly!' (at your service)"
@@ -401,6 +412,9 @@
   "رِحْلَتُنَا": {
     "vocab:shati": "our trip"
   },
+  "زَارَ": {
+    "*": "(he) visited"
+  },
   "زَرَعْنَا": {
     "week:12": "we planted"
   },
@@ -418,7 +432,8 @@
     "vocab:tasjil": "(he) recorded, registered"
   },
   "سَلَطَةً": {
-    "vocab:salata": "a salad (object)"
+    "vocab:salata": "a salad (object)",
+    "scenario:restaurant": "a salad (object)"
   },
   "سَنَةً": {
     "grammar:age": "year (after 11–99)"
@@ -457,7 +472,9 @@
     "vocab:mithl": "tall, long (f)"
   },
   "طَوِيلَةً": {
-    "scenario:holiday-story": "long (f, after 'was')"
+    "scenario:holiday-story": "long (f, after 'was')",
+    "week:5": "tall (f, after 'is not')",
+    "grammar:laysa": "tall (f, after 'is not')"
   },
   "عَالِيًا": {
     "vocab:sawt": "loud, high (-an after kāna)"
@@ -487,6 +504,11 @@
     "vocab:qaliq": "about (qaliq ʿalā: worried about); on",
     "week:11": "on (ʿalā ḥaqq: in the right)",
     "week:12": "on (ʿalā ḥaqq: in the right)"
+  },
+  "عَلَيَّ": {
+    "vocab:yaruddu": "to me (lit. on me)",
+    "vocab:yantiqu": "for me (lit. on me)",
+    "vocab:yuhawilu": "for me (lit. on me)"
   },
   "عَلَيْكَ": {
     "day:48": "on you (to a man): ʿalayka an 'you have to'",
@@ -569,6 +591,9 @@
   "كَتَبْـ": {
     "placard:pc.past-tense": "katab- (the past-tense stem of 'to write')"
   },
+  "كَعْك": {
+    "scenario:cafe": "cake (kaʿk)"
+  },
   "كُتِبَتْ": {
     "week:13": "(it, f) was written",
     "vocab:kutiba": "(it, f) was written; (things) were written"
@@ -584,6 +609,9 @@
   },
   "لَازِم": {
     "grammar:lazim": "necessary, must (spoken style)"
+  },
+  "لَبِسَ": {
+    "vocab:yalbasu": "(he) wore, put on"
   },
   "لَطِيفًا": {
     "vocab:mayu": "pleasant, nice (-an after yakūnu)",
@@ -601,6 +629,9 @@
   },
   "لِمُدَّةِ": {
     "vocab:shahr": "for (a period of)"
+  },
+  "لٰكِنَّهُ": {
+    "scenario:cinema": "but he"
   },
   "مَرَّةً": {
     "day:45": "once, one time",
@@ -697,7 +728,12 @@
     "vocab:asima": "it (f); they (plural of things); she",
     "vocab:haqiqa": "it (f); they (plural of things); she",
     "vocab:nahiya": "it (f); they (plural of things); she",
-    "vocab:binaya": "it (f); she"
+    "vocab:binaya": "it (f); she",
+    "vocab:allati": "it (f); she",
+    "vocab:riwaya": "it (f); she",
+    "scenario:directions": "she, it (f)",
+    "scenario:lost-luggage": "she, it (f)",
+    "scenario:clothes-shop": "she, it; they (for things)"
   },
   "وَجَدَ": {
     "vocab:yajidu": "(he) found",
@@ -745,6 +781,11 @@
   },
   "يَصُومُ": {
     "vocab:ramadan": "(they) fast (verb first: singular)"
+  },
+  "يَعْمَلُ": {
+    "day:13": "he works",
+    "grammar:negation-la": "he works",
+    "vocab:yamalu": "(he/it) works"
   },
   "يَعْمَلْ": {
     "grammar:man-whoever-w11": "works (short form after man 'whoever')"

@@ -6428,16 +6428,16 @@
         {
           "id": "pharmacy-visit-l4",
           "sp": "sami",
-          "ar": "عُمْرُهَا سِتّ سَنَوَات، وَلَيْسَ عِنْدَهَا حَرَارَة، الْحَمْدُ لِلّٰه.",
-          "en": "She is six years old, and she doesn't have a temperature, thank God.",
+          "ar": "عُمْرُهَا ثَمَانِي سَنَوَات، وَلَيْسَ عِنْدَهَا حَرَارَة، الْحَمْدُ لِلّٰه.",
+          "en": "She is eight years old, and she doesn't have a temperature, thank God.",
           "segs": [
             [
               "عُمْرُهَا",
               "her age"
             ],
             [
-              "سِتّ",
-              "six"
+              "ثَمَانِي",
+              "eight"
             ],
             [
               "سَنَوَات",
@@ -8064,7 +8064,7 @@
         {
           "id": "weather-plans-l11",
           "sp": "sami",
-          "ar": "خُذْ قُبَّعَةً وَمَاءً كَثِيرًا، لِأَنَّ الشَّمْس قَوِيَّة هُنَاكَ. وَخُذْ مِعْطَفًا خَفِيفًا لِلْمَسَاء.",
+          "ar": "خُذْ قُبَّعَةً وَمَاءً كَثِيرًا، لِأَنَّ الشَّمْسَ قَوِيَّة هُنَاكَ. وَخُذْ مِعْطَفًا خَفِيفًا لِلْمَسَاء.",
           "en": "Take a hat and lots of water, because the sun is strong there. And take a light jacket for the evening.",
           "segs": [
             [
@@ -8088,7 +8088,7 @@
               "because"
             ],
             [
-              "الشَّمْس",
+              "الشَّمْسَ",
               "the sun"
             ],
             [
@@ -10055,7 +10055,7 @@
         {
           "id": "job-interview-l9",
           "sp": "salwa",
-          "ar": "الْأُسْبُوعَ الْقَادِم، إِذَا كُنْتِ مُسْتَعِدَّة.",
+          "ar": "الْأُسْبُوعَ الْقَادِم، إِذَا كُنْتِ مُسْتَعِدَّةً.",
           "en": "Next week, if you're ready.",
           "segs": [
             [
@@ -10075,7 +10075,7 @@
               "you were (to a woman) ('you are')"
             ],
             [
-              "مُسْتَعِدَّة",
+              "مُسْتَعِدَّةً",
               "ready (f)"
             ]
           ]
@@ -12781,7 +12781,7 @@
         {
           "id": "bank-l9",
           "sp": "bank-employee",
-          "ar": "تَصِلُ الْبِطَاقَةُ بَعْدَ أُسْبُوع، وَسَنُرْسِلُ لَكَ رِسَالَةً عِنْدَمَا تَكُونُ جَاهِزَة.",
+          "ar": "تَصِلُ الْبِطَاقَةُ بَعْدَ أُسْبُوع، وَسَنُرْسِلُ لَكَ رِسَالَةً عِنْدَمَا تَكُونُ جَاهِزَةً.",
           "en": "The card arrives in a week, and we'll send you a message when it's ready.",
           "segs": [
             [
@@ -12821,7 +12821,7 @@
               "(she/it) is"
             ],
             [
-              "جَاهِزَة",
+              "جَاهِزَةً",
               "ready (f)"
             ]
           ]
@@ -13658,8 +13658,8 @@
         {
           "id": "lost-phone-help-l8",
           "sp": "daniel",
-          "ar": "فَقَدْتُ هَاتِفِي فِي السُّوق قَبْلَ سَاعَة تَقْرِيبًا، قُرْبَ مَحَلِّ الْبَهَارَات. أَظُنُّ أَنَّهُ وَقَعَ مِنْ جَيْبِي.",
-          "en": "I lost my phone in the market about an hour ago, near the spice shop. I think it fell out of my pocket.",
+          "ar": "فَقَدْتُ هَاتِفِي فِي السُّوق قَبْلَ نِصْفِ سَاعَة تَقْرِيبًا، قُرْبَ مَحَلِّ الْبَهَارَات. أَظُنُّ أَنَّهُ وَقَعَ مِنْ جَيْبِي.",
+          "en": "I lost my phone in the market about half an hour ago, near the spice shop. I think it fell out of my pocket.",
           "segs": [
             [
               "فَقَدْتُ",
@@ -13680,6 +13680,10 @@
             [
               "قَبْلَ",
               "before, ago"
+            ],
+            [
+              "نِصْفِ",
+              "half (of)"
             ],
             [
               "سَاعَة",
@@ -14392,7 +14396,7 @@
         {
           "id": "museum-info-l4",
           "sp": "daniel",
-          "ar": "هٰذَا مَعْقُول. هَلْ هُنَاكَ جَوْلَة مَعَ مُرْشِد؟ أُفَضِّلُ جَوْلَة بِالْإِنْجِلِيزِيَّة، لِأَنَّ عَرَبِيَّتِي مَا زَالَتْ ضَعِيفَة.",
+          "ar": "هٰذَا مَعْقُول. هَلْ هُنَاكَ جَوْلَة مَعَ مُرْشِد؟ أُفَضِّلُ جَوْلَة بِالْإِنْجِلِيزِيَّة، لِأَنَّ عَرَبِيَّتِي مَا زَالَتْ ضَعِيفَةً.",
           "en": "That's reasonable. Is there a tour with a guide? I'd prefer a tour in English, because my Arabic is still weak.",
           "segs": [
             [
@@ -14452,7 +14456,7 @@
               "(she) ceased ('mā zālat': is still)"
             ],
             [
-              "ضَعِيفَة",
+              "ضَعِيفَةً",
               "weak (f)"
             ]
           ]

@@ -1,0 +1,30 @@
+{
+ "group": "S3",
+ "ops": [
+  {
+   "chunk": "C06",
+   "ids": [
+    "C06-F1"
+   ],
+   "op": "engine",
+   "note": "numbers.ts: thousands counted correctly: 11-99 thousand -> أَلْفًا (أَحَدَ عَشَرَ أَلْفًا), round hundreds of thousands -> مِئَةُ أَلْف / مِئَتَا أَلْف / ثَلَاثُمِئَةِ أَلْف, 101-999 thousand: hundreds + وَ + (أَلْف | أَلْفَان | n آلَاف | n أَلْفًا)"
+  },
+  {
+   "chunk": "C06",
+   "ids": [
+    "C06-F2"
+   ],
+   "op": "engine",
+   "note": "numbers.ts: after the joining وَ the waṣla alif of اِثْنَان / اِثْنَا عَشَرَ loses its kasra (مِئَة وَاثْنَان, read miʾa wa-thnān)"
+  },
+  {
+   "chunk": "C06",
+   "ids": [
+    "C06-F4"
+   ],
+   "op": "engine",
+   "note": "time.ts WEEKDAYS: الاِثْنَيْن -> الِاثْنَيْن (kasra on the lām, as the rest of the course)"
+  }
+ ],
+ "checks": []
+}
