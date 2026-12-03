@@ -1,6 +1,6 @@
 # Status — Arabic Journey
 
-Updated 2026-11-14 (round-4 notes, small leftovers, branching role-play done; web deployed). Branch `main`. All work runs on the owner's PC.
+Updated 2026-12-03 (Play-prep: privacy page, leftovers, store listing, screenshots; web deployed). Branch `main`. All work runs on the owner's PC.
 Main prompt: `Arabic_Reference/PROMPT_B_Nihongo-based.md`. Live (dictionary build):
 https://ar-journey.german-journey.workers.dev · unlocked https://ar-journey-unlocked.german-journey.workers.dev
 
@@ -41,6 +41,21 @@ https://ar-journey.german-journey.workers.dev · unlocked https://ar-journey-unl
   proves the list is its own scroll area. Also built tap-a-word → dictionary: word box button "Look it up in the
   dictionary" (`dictionaryLookup` strips wa-/fa-/bi-/li-/ka-/al- to the headword). Unit 120, e2e 32/32.
 
+- **Play-prep round** (2026-12-03, web deploy only, no version/tag/release folder per the owner's 13 Nov decision):
+  hosted privacy policy `public/privacy.html` (ships in both web editions, answers at `/privacy`; linked from
+  Settings → Privacy and About: web opens its own `/privacy`, native opens `PRIVACY_URL` in `src/base/config.ts`);
+  removing a learner now also erases their saved progress (`learnerKey`, store.ts); base slips fixed: About showed
+  `VERSION '0.1.0'` (now read from app.json) and "32 of 27 planned scenarios" (now real counts), "Everything reads
+  right to left"; voice-picker hint no longer tells phone users to "open the app in Edge"; web wrap fix: a tappable
+  word (inline-block button) and its trailing "!"/"؟" stay on one line (`withTrailingPunct`, tap.tsx);
+  `serve-dist.mjs` serves `/privacy` like Cloudflare. `store/LISTING.md` refreshed (dictionary, role-plays, voice
+  picker, Arabic cast, no "export" claim, privacy URL, combined-app paragraph; counts 14/80/3877/381/528 chars).
+  8 new Play screenshots (`npm run store:shots`, self-serving on port 4192, learner "Alex").
+  Checks: validator 0 errors, 120 unit tests, typecheck/lint/format clean, e2e 36/36 (port 4191; the dictionary
+  footer test was flaky before, 1 in 5 on the old build, now retries while FlatList settles). Commits 76c0514,
+  83e87e5. Both editions deployed 2026-12-03 and checked live: 200, `/privacy.html` → 307 `/privacy` with the policy,
+  new About/privacy code in the live chunks, the 4 new e2e tests pass against both live sites.
+
 ## Left
 0. Dictionary limits: AI review only; rows were seen by one reviewer (only Arabic-changing fixes cross-checked);
    ranking is approximate (unvocalised subtitles share counts between homographs). Course verbs show their
@@ -52,6 +67,10 @@ https://ar-journey.german-journey.workers.dev · unlocked https://ar-journey-unl
    approved under their own name (a deliberate owner call, not done automatically).
 2. Role-plays are AI-written and AI-checked (status needs-review), like the rest of the content.
 3. **No APK / version release** until all language modules are combined (owner, 2026-11-13). Web deploys only.
+4. Optional: a few word photos come from outside the Arab world (room = Japanese hostel, breakfast = German hotel,
+   village = Russia, garden = Loire); honest credits, but swapping them for Arab-world photos would fit better.
+5. Android voice ranking: Android TTS voice ids (e.g. `ar-xa-x-…-network`) are not ranked as "online" by
+   `voiceRank`; check on a phone when the combined app is built.
 
 ## Decisions
 - Cast names are Arabic (owner): Faisal (American student from Chicago, internal speaker key still `daniel`), his
@@ -75,6 +94,9 @@ https://ar-journey.german-journey.workers.dev · unlocked https://ar-journey-unl
 - e2e on port 4191: `npm run build:web`, copy playwright.config.ts with 4190→4191 and
   `reuseExistingServer: false` (literal replace), run, then delete the copy.
 - UI is LTR for English readers; Arabic text always RTL. One session at a time in this repo.
+- Privacy page: `public/privacy.html` must match the code (storage keys, Speaking lab recorder, web speech
+  recognition, online browser voices, no export). Change it together with any feature that stores or sends data.
+- Store screenshots: `npm run build:web` then `npm run store:shots` (port 4192); look at every PNG before committing.
 
 - Role-play: the learner plays the person spoken to (Faisal; Layla in taxi, bakery, directions, clothes-shop, doctor,
   job-interview; Sami in pharmacy-visit). Wrong replies are real words (the error is grammar/use), next: null.
