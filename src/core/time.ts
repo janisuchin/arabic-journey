@@ -181,7 +181,7 @@ export const ASK_TIME: Phrase = {
 
 export const WEEKDAYS: Phrase[] = [
   ['الْأَحَد', 'Sunday', 'the first (day)'],
-  ['الاِثْنَيْن', 'Monday', 'the second (day)'],
+  ['الِاثْنَيْن', 'Monday', 'the second (day)'],
   ['الثُّلَاثَاء', 'Tuesday', 'the third (day)'],
   ['الْأَرْبِعَاء', 'Wednesday', 'the fourth (day)'],
   ['الْخَمِيس', 'Thursday', 'the fifth (day)'],

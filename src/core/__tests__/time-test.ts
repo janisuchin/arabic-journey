@@ -89,6 +89,8 @@ describe('time lab engine', () => {
   });
   it('tables are complete and glossed', () => {
     expect(WEEKDAYS).toHaveLength(7);
+    // the course spelling: kasra on the lām, bare alif (al-ithnayn)
+    expect(WEEKDAYS[1].ar).toBe('الِاثْنَيْن');
     for (const set of [MONTHS_WEST, MONTHS_LEVANT, MONTHS_HIJRI]) {
       expect(set).toHaveLength(12);
       for (const m of set) wellFormed(m.ar, m.segs);

@@ -13,6 +13,21 @@ describe('numbers', () => {
     expect(numberToArabic(2000)).toBe('أَلْفَان');
     expect(numberToArabic(3005)).toBe('ثَلَاثَةُ آلَاف وَخَمْسَة');
   });
+  it('drops the helping vowel of ithnān after "and"', () => {
+    expect(numberToArabic(102)).toBe('مِئَة وَاثْنَان');
+    expect(numberToArabic(112)).toBe('مِئَة وَاثْنَا عَشَرَ');
+    expect(numberToArabic(1002)).toBe('أَلْف وَاثْنَان');
+    expect(numberToArabic(22)).toBe('اِثْنَان وَعِشْرُون');
+  });
+  it('puts thousands after the last number word (11–99: alfan)', () => {
+    expect(numberToArabic(11000)).toBe('أَحَدَ عَشَرَ أَلْفًا');
+    expect(numberToArabic(25000)).toBe('خَمْسَة وَعِشْرُون أَلْفًا');
+    expect(numberToArabic(100000)).toBe('مِئَةُ أَلْف');
+    expect(numberToArabic(200000)).toBe('مِئَتَا أَلْف');
+    expect(numberToArabic(300000)).toBe('ثَلَاثُمِئَةِ أَلْف');
+    expect(numberToArabic(103000)).toBe('مِئَة وَثَلَاثَةُ آلَاف');
+    expect(numberToArabic(125250)).toBe('مِئَة وَخَمْسَة وَعِشْرُون أَلْفًا وَمِئَتَان وَخَمْسُون');
+  });
   it('gives the English', () => {
     expect(numberToEnglish(0)).toBe('zero');
     expect(numberToEnglish(42)).toBe('forty-two');

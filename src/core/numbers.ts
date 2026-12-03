@@ -71,26 +71,43 @@ function below100(n: number): string {
   return `${UNITS[u]} وَ${TENS[t]}`;
 }
 
+// joining "and": after وَ the helping vowel of اِثْنَان / اِثْنَا is dropped (مِئَة وَاثْنَان, miʾa wa-thnān)
+const wa = (s: string) => `وَ${s.replace(/^اِ/, 'ا')}`;
+
 function below1000(n: number): string {
   const h = Math.floor(n / 100);
   const r = n % 100;
   if (h === 0) return below100(r);
   if (r === 0) return HUNDREDS[h];
-  return `${HUNDREDS[h]} وَ${below100(r)}`;
+  return `${HUNDREDS[h]} ${wa(below100(r))}`;
+}
+
+// 1–99 thousand: أَلْف, أَلْفَان, 3–10 + آلَاف, 11–99 + أَلْفًا (the counted noun follows the last number word)
+function thousandsBelow100(t: number): string {
+  if (t === 1) return 'أَلْف';
+  if (t === 2) return 'أَلْفَان';
+  if (t === 10) return 'عَشَرَةُ آلَاف';
+  if (t < 10) return `${THOUSAND_UNITS[t]} ${THOUSANDS_PLURAL}`;
+  return `${below100(t)} أَلْفًا`;
+}
+
+function thousands(th: number): string {
+  const h = Math.floor(th / 100);
+  const r = th % 100;
+  if (h === 0) return thousandsBelow100(r);
+  // a round hundred is followed directly by أَلْف: مِئَةُ أَلْف, مِئَتَا أَلْف, ثَلَاثُمِئَةِ أَلْف
+  if (r === 0) return h === 1 ? 'مِئَةُ أَلْف' : h === 2 ? 'مِئَتَا أَلْف' : `${HUNDREDS[h]}ِ أَلْف`;
+  // otherwise the thousand word follows the last number: مِئَة وَخَمْسَة وَعِشْرُون أَلْفًا
+  return `${HUNDREDS[h]} ${wa(thousandsBelow100(r))}`;
 }
 
 /** Cardinal number 0–999,999 in the counting form, fully vocalised. */
 export function numberToArabic(n: number): string {
   if (!Number.isInteger(n) || n < 0 || n > 999_999) throw new RangeError(`Unsupported number: ${n}`);
   if (n < 1000) return below1000(n);
-  const th = Math.floor(n / 1000);
+  const head = thousands(Math.floor(n / 1000));
   const r = n % 1000;
-  let head: string;
-  if (th === 1) head = 'أَلْف';
-  else if (th === 2) head = 'أَلْفَان';
-  else if (th <= 10) head = th === 10 ? 'عَشَرَةُ آلَاف' : `${THOUSAND_UNITS[th]} ${THOUSANDS_PLURAL}`;
-  else head = `${below1000(th)} أَلْف`;
-  return r === 0 ? head : `${head} وَ${below1000(r)}`;
+  return r === 0 ? head : `${head} ${wa(below1000(r))}`;
 }
 
 export function numberToEnglish(n: number): string {
