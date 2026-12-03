@@ -1,6 +1,6 @@
 # Status — Arabic Journey
 
-Updated 2026-12-03 (Play-prep: privacy page, leftovers, store listing, screenshots; web deployed). Branch `main`. All work runs on the owner's PC.
+Updated 2026-12-03 (errors-only AI sweep: 38 fixes applied, web deployed; before it the Play-prep round). Branch `main`. All work runs on the owner's PC.
 Main prompt: `Arabic_Reference/PROMPT_B_Nihongo-based.md`. Live (dictionary build):
 https://ar-journey.german-journey.workers.dev · unlocked https://ar-journey-unlocked.german-journey.workers.dev
 
@@ -55,6 +55,16 @@ https://ar-journey.german-journey.workers.dev · unlocked https://ar-journey-unl
   footer test was flaky before, 1 in 5 on the old build, now retries while FlatList settles). Commits 76c0514,
   83e87e5. Both editions deployed 2026-12-03 and checked live: 200, `/privacy.html` → 307 `/privacy` with the policy,
   new About/privacy code in the live chunks, the 4 new e2e tests pass against both live sites.
+- **Errors-only AI sweep** (2026-12-03, `docs/review/sweep-2026-12-03/README.md`; AI review, not a teacher review;
+  web deploy only): 10 reviewers on the whole export + labs; 44 findings (3 high, 15 medium, 26 low) → 38 confirmed
+  and applied, 6 dropped as house style (counted nouns after 3–10: owner question below); round 4 had 58. Fixes:
+  Numbers lab thousands (أَحَدَ عَشَرَ أَلْفًا, مِئَةُ أَلْف, مِئَة وَخَمْسَة وَعِشْرُون أَلْفًا) and wa-thnān after وَ;
+  day 88 alif-space line; scene االْمِفْرَش; Nour's age and lost-phone time consistent; day 30/85 story, day 65/79
+  notes; must-show endings (13 + 6 lead places); verb-first glosses (days 46, 61–63, 72, 74) with plain `*`
+  defaults for أَكَلَ/زَارَ elsewhere; tap glosses (تَأْخُذُ hand, هِيَ, يَعْمَلُ, عَلَيَّ …). Verify 59/59 on the fresh
+  export. Checks: validator 0 errors, 122 unit tests, typecheck/lint/format clean, e2e 36/36 (port 4191).
+  Commits fbbc653, de5ba64. Both editions deployed 2026-12-03 and checked live: 200, `/privacy` 200, the new
+  numbers code, the lost-phone line and الِاثْنَيْن are in the live common chunk.
 
 ## Left
 0. Dictionary limits: AI review only; rows were seen by one reviewer (only Arabic-changing fixes cross-checked);
@@ -71,6 +81,9 @@ https://ar-journey.german-journey.workers.dev · unlocked https://ar-journey-unl
    village = Russia, garden = Loire); honest credits, but swapping them for Arab-world photos would fit better.
 5. Android voice ranking: Android TTS voice ids (e.g. `ar-xa-x-…-network`) are not ranked as "online" by
    `voiceRank`; check on a phone when the combined app is built.
+6. Owner question (sweep 2026-12-03): counted nouns after 3–10 are mixed (~120 places show -in, ~200 text places
+   incl. seg copies do not; R12-47 requires it only after 11–99). Suggested: leave as is (pause form is correct);
+   alternative: one counted-replace pass adding -in/-a everywhere.
 
 ## Decisions
 - Cast names are Arabic (owner): Faisal (American student from Chicago, internal speaker key still `daniel`), his
