@@ -103,6 +103,7 @@
    - Suggested answer: **"leave as is"**, because the pause form is correct.
    - Alternative: **"one pass"**, a single counted-replace round that adds -in or -a to every counted noun
      after 3–10.
+   - **Decided 4 Dec 2026: the owner chose "leave as is".** Nothing changes in the course.
 2. Nothing else needs a decision.
 
 ## Files

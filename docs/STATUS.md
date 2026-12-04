@@ -81,11 +81,11 @@ https://ar-journey.german-journey.workers.dev · unlocked https://ar-journey-unl
    village = Russia, garden = Loire); honest credits, but swapping them for Arab-world photos would fit better.
 5. Android voice ranking: Android TTS voice ids (e.g. `ar-xa-x-…-network`) are not ranked as "online" by
    `voiceRank`; check on a phone when the combined app is built.
-6. Owner question (sweep 2026-12-03): counted nouns after 3–10 are mixed (~120 places show -in, ~200 text places
-   incl. seg copies do not; R12-47 requires it only after 11–99). Suggested: leave as is (pause form is correct);
-   alternative: one counted-replace pass adding -in/-a everywhere.
 
 ## Decisions
+- Counted nouns after 3–10 (sweep 2026-12-03 owner question), decided 4 Dec 2026: keep as they are. About 120 places
+  show -in and about 200 text places (incl. seg copies) do not; both are correct (the pause form is correct, and
+  R12-47 requires the ending only after 11–99). No counted-replace pass.
 - Cast names are Arabic (owner): Faisal (American student from Chicago, internal speaker key still `daniel`), his
   sister Lubna (key `emma`). Never reintroduce English names in dialogues.
 - All speech goes through `tts` (src/services/tts.ts): it applies the chosen voice; stop on route change is global.
